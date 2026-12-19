@@ -1,10 +1,10 @@
 {
  "_readme": "Black-hole impostors: systems published as hosting a BH that later turned out not to. 'claim' is the first paper proposing a BH; 'refuted' is the first paper that knocked it down (its date sets the lifespan); 'later' lists further papers. Each paper has an arxiv id where one exists, otherwise a url. reason is one of: stripped, rotator, triple, orbit.",
  "reasons": {
-  "stripped": "A donor that was recently stripped by mass transfer is puffed up and much more luminous than a normal star of its mass, so single-star tracks overestimate its mass and therefore the companion's.",
-  "rotator": "A rapidly rotating (often Be) companion has lines so broad that they hide, until spectral disentangling reveals them.",
+  "stripped": "A donor that was recently stripped by mass transfer is puffed up and much more luminous than a normal star of its mass. Single-star tracks overestimate its mass and thus the companion's.",
+  "rotator": "A rapidly rotating (often Be) companion can hide its spectral lines, until spectral disentangling reveals them.",
   "triple": "A third luminous star adds light and spectral lines that do not follow a binary orbit.",
-  "orbit": "The proposed orbit itself does not hold up."
+  "orbit": "The proposed orbit itself was incorrect."
  },
  "systems": [
   {
