@@ -61,8 +61,15 @@ for pop in ("BH", "NS"):
             pts.append({"date": e["date"], **state})
     series[pop] = pts
 
+wb = json.loads((ROOT / "data/walkbacks.json").read_text())
+for w in wb["papers"]:
+    assert w["kind"] in ("withdrawn", "revised", "priority", "rescoped"), w["arxiv"]
+    assert (w["arxiv"] in ids) == w["on_tracker"], f"{w['arxiv']}: on_tracker does not match papers.json"
+    if not w["on_tracker"]:
+        assert w.get("who") and w.get("title"), w["arxiv"]
+
 out = {"papers": papers, "events": events, "baseline": ev["baseline"], "series": series,
-       "impostors": imp}
+       "impostors": imp, "walkbacks": wb["papers"]}
 js = "window.DATA = " + json.dumps(out, ensure_ascii=False) + ";\n"
 (ROOT / "assets/data.js").write_text(js)
 # Stamp the pages with a content hash so browsers fetch new data after an update.

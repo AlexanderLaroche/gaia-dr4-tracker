@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gaia DR4 Compact Object Tracker</title>
 <meta name="description" content="How many black holes and neutron stars has Gaia DR4 found? A running count of candidates, confirmations and retractions from arXiv.">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=10">
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -67,8 +67,8 @@
     bottom chart.</p>
 </div></main>
 <footer><div class="wrap" id="foot"></div></footer>
-<script src="assets/data.js?v=0078f508"></script>
-<script src="assets/chart.js?v=9"></script>
+<script src="assets/data.js?v=87c7674f"></script>
+<script src="assets/chart.js?v=10"></script>
 <script>
 (function () {
   const { stepChart, tableView, t, START, END, DAY, esc } = window.Tracker;
@@ -91,7 +91,10 @@
     ["NS candidates", lastNS.cand + lastNS.conf],
     ["Demoted candidates", retractions],
     ["Number of papers", D.papers.length],
-  ].map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+    ["Walked-back papers", D.walkbacks.length, "papers.html#walked-back"],
+  ].map(([k, v, href]) => href
+    ? `<a class="tile" href="${href}"><div class="k">${k}</div><div class="v">${v}</div></a>`
+    : `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
 
   legend("leg-bh"); legend("leg-ns");
   const evBH = D.events.filter((e) => e.pop === "BH");

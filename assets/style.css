@@ -111,3 +111,8 @@ ul.refs li b { display: inline-block; margin-top: 6px; }
 ul.refs .date { color: var(--text-secondary); font-variant-numeric: tabular-nums; margin-right: 4px; }
 #reasons ul { max-width: 780px; padding-left: 20px; margin: 0 0 20px; }
 #reasons li { margin: 4px 0; }
+
+.b-wb { color: var(--text-primary); border-color: var(--text-secondary); border-style: dashed; margin-left: 4px; }
+.b-wb::before { background: var(--text-secondary); }
+a.tile { color: inherit; text-decoration: none; }
+a.tile:hover { border-color: var(--text-secondary); }

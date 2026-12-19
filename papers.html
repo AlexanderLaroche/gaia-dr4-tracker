@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Papers · Gaia DR4 Compact Object Tracker</title>
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=10">
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -14,6 +14,12 @@
 <main><div class="wrap">
   <h1>Papers</h1>
   <p class="lede" id="lede"></p>
+  <section class="card" id="walked-back">
+    <div class="card-head"><h3>Walked back</h3></div>
+    <p class="small muted" style="margin:4px 0 8px">Papers withdrawn or revised on arXiv after release. Counts follow the object, not the paper,
+      unless the authors say the result itself may change.</p>
+    <ul class="refs small" id="wb"></ul>
+  </section>
   <div class="filters controls" role="group" aria-label="Filter by category" id="filters"></div>
   <table>
     <thead><tr><th>Date</th><th>Paper</th><th>Category</th><th class="num">Moved a count</th></tr></thead>
@@ -21,23 +27,31 @@
   </table>
 </div></main>
 <footer><div class="wrap">Found with the arXiv API (<code>scripts/fetch_arxiv.py</code>) and sorted by hand.</div></footer>
-<script src="assets/data.js?v=0078f508"></script>
-<script src="assets/chart.js?v=9"></script>
+<script src="assets/data.js?v=87c7674f"></script>
+<script src="assets/chart.js?v=10"></script>
 <script>
 (function () {
-  const D = window.DATA, { esc } = window.Tracker;
+  const D = window.DATA, { esc, wbBadge, WB_LABEL } = window.Tracker;
+  const byId = Object.fromEntries(D.papers.map((p) => [p.arxiv, p]));
+  document.getElementById("wb").innerHTML = D.walkbacks.slice().sort((a, b) => a.date.localeCompare(b.date)).map((w) => {
+    const p = byId[w.arxiv];
+    const who = p ? p.authors[0].trim() + (p.authors.length > 1 ? " et al." : "") : w.who;
+    const title = p ? p.title : w.title;
+    return `<li><span class="date">${w.date}</span> <span class="badge b-wb">${WB_LABEL[w.kind]}</span>
+      <a href="https://arxiv.org/abs/${w.arxiv}">${esc(who)}</a> (${w.version}): ${esc(title)}<div class="muted">${esc(w.note)}</div></li>`;
+  }).join("");
   const moved = new Set(D.events.filter((e) => e.moves.length).map((e) => e.arxiv));
   const cats = ["All", ...new Set(D.papers.map((p) => p.category))];
   document.getElementById("lede").textContent =
     `${D.papers.length} arXiv papers on black holes and neutron stars in Gaia DR4, from the last predictions before the release to today. ` +
-    `${moved.size} of them changed a count on the front page.`;
+    `${D.papers.filter((p) => moved.has(p.arxiv)).length} of them changed a count on the front page.`;
   const authors = (a) => esc(a.length > 3 ? a.slice(0, 3).map((s) => s.trim()).join(", ") + " et al." : a.map((s) => s.trim()).join(", "));
   function render(c) {
     const list = D.papers.slice().reverse().filter((p) => c === "All" || p.category === c);
     document.getElementById("rows").innerHTML = list.map((p) => `
       <tr>
         <td class="date">${p.date}</td>
-        <td><a href="https://arxiv.org/abs/${p.arxiv}">${esc(p.title)}</a>
+        <td><a href="https://arxiv.org/abs/${p.arxiv}">${esc(p.title)}</a>${wbBadge(p.arxiv)}
           <div class="small muted">${authors(p.authors)} · arXiv:${p.arxiv}</div></td>
         <td class="small">${esc(p.category)}</td>
         <td class="num">${moved.has(p.arxiv) ? `<a href="systems.html">yes</a>` : ""}</td>

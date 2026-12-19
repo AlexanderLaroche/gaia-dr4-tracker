@@ -47,21 +47,6 @@
    "note": "Second Gaia DR3 BH, confirmed with RVs."
   },
   {
-   "date": "2024-04-16",
-   "arxiv": "2404.10486",
-   "who": "Gaia Collaboration",
-   "pop": "BH",
-   "label": "Gaia BH3: a 33 Msun BH in pre-release data",
-   "moves": [
-    {
-     "n": 1,
-     "from": null,
-     "to": "conf"
-    }
-   ],
-   "note": "Found in pre-release DR4 astrometry and published early."
-  },
-  {
    "date": "2024-02-09",
    "arxiv": "2402.06722",
    "who": "El-Badry et al.",
@@ -75,6 +60,21 @@
     }
    ],
    "note": "First NS candidate from Gaia DR3 astrometry, with RV follow-up."
+  },
+  {
+   "date": "2024-04-16",
+   "arxiv": "2404.10486",
+   "who": "Gaia Collaboration",
+   "pop": "BH",
+   "label": "Gaia BH3: a 33 Msun BH in pre-release data",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "Found in pre-release DR4 astrometry and published early."
   },
   {
    "date": "2024-04-30",
@@ -440,6 +440,20 @@
     }
    ],
    "note": "27 WD + NS candidates; the 2 DR3 candidates from 2611.36976 are confirmed, so 15 are new strong candidates."
+  },
+  {
+   "date": "2026-12-14",
+   "arxiv": "2612.13669",
+   "pop": "BH",
+   "label": "Nine OB + BH confirmations on hold (v2)",
+   "moves": [
+    {
+     "n": 9,
+     "from": "conf",
+     "to": "cand"
+    }
+   ],
+   "note": "Version 2 says community feedback calls for changes that may affect the conclusion, so the nine are back to uncertain until the revision appears."
   },
   {
    "date": "2026-12-15",

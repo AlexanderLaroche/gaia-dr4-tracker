@@ -221,5 +221,11 @@
     });
   }
 
-  window.Tracker = { stepChart, lifespanChart, life, tableView, t, fmt, esc, START, END, DAY };
+  // Papers withdrawn or walked back on arXiv.
+  const WB_LABEL = { withdrawn: "withdrawn", revised: "under revision", priority: "priority claim withdrawn", rescoped: "rescoped" };
+  const walkback = Object.fromEntries((D.walkbacks || []).map((w) => [w.arxiv, w]));
+  const wbBadge = (id) => walkback[id]
+    ? ` <span class="badge b-wb" title="${esc(walkback[id].note)}">${WB_LABEL[walkback[id].kind]}</span>` : "";
+
+  window.Tracker = { walkback, wbBadge, WB_LABEL, stepChart, lifespanChart, life, tableView, t, fmt, esc, START, END, DAY };
 })();
