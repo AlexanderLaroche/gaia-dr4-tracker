@@ -131,3 +131,9 @@ th[aria-sort="ascending"] .sort-ind, th[aria-sort="descending"] .sort-ind { opac
   .table-scroll th[aria-sort] { padding: 0; }
   .table-scroll button.sort { padding: 8px 9px; }
 }
+
+header.site .home-link { margin-left: auto; align-self: center; font-size: 14px; font-weight: 600; text-decoration: none;
+  color: var(--text-primary); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; background: var(--surface-1); }
+header.site .home-link:hover { border-color: var(--text-secondary); }
+footer .byline { margin-top: 8px; }
+@media (max-width: 600px) { header.site .home-link { margin-left: 0; } }
