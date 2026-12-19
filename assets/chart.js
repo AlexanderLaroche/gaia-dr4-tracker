@@ -33,8 +33,21 @@
    * opts: { points, keys:[{key,label,color}], events:[...], log:boolean, eventsFor(ms) }
    */
   function stepChart(container, opts) {
+    // Draw at the container's real width so 12px text stays 12px on phones;
+    // redraw when the width changes.
+    if (!container._ro) {
+      container._ro = new ResizeObserver(() => {
+        if (Math.abs(container.clientWidth - container._w) > 4) stepChart(container, container._opts);
+      });
+      container._ro.observe(container);
+    }
+    container._opts = opts;
+    container._w = container.clientWidth;
     container.innerHTML = "";
-    const W = 960, H = opts.height || 300, m = { l: 44, r: 150, t: 12, b: 46 };
+    const W = Math.max(300, container.clientWidth || 960);
+    const narrow = W < 600;
+    const H = (opts.height || 300) - (narrow ? 40 : 0);
+    const m = { l: 36, r: narrow ? 96 : 150, t: 12, b: narrow ? 30 : 46 };
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "" }, container);
     const x = (ms) => m.l + ((ms - START) / (END - START)) * iw;
@@ -56,7 +69,7 @@
       el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = v;
     }
     // x ticks: weekly
-    for (let ms = START; ms <= END; ms += 7 * DAY) {
+    for (let ms = START; ms <= END; ms += (narrow ? 14 : 7) * DAY) {
       el("line", { x1: x(ms), x2: x(ms), y1: m.t + ih, y2: m.t + ih + 4, stroke: "var(--text-secondary)" }, svg);
       el("text", { x: x(ms), y: m.t + ih + 18, "text-anchor": "middle" }, svg).textContent = fmt(ms);
     }
@@ -66,8 +79,8 @@
     el("text", { x: x(rel) - 6, y: m.t + 10, "text-anchor": "end" }, svg).textContent = "DR4 release";
     // event ticks on the baseline
     const evDays = [...new Set((opts.events || []).map((e) => e.date))];
-    for (const d of evDays) el("circle", { cx: x(t(d) + DAY / 2), cy: m.t + ih + 32, r: 3, fill: "var(--text-secondary)" }, svg);
-    if (evDays.length) el("text", { x: m.l + iw + 8, y: m.t + ih + 36 }, svg).textContent = opts.eventCaption || "count changed";
+    if (!narrow) for (const d of evDays) el("circle", { cx: x(t(d) + DAY / 2), cy: m.t + ih + 32, r: 3, fill: "var(--text-secondary)" }, svg);
+    if (evDays.length && !narrow) el("text", { x: m.l + iw + 8, y: m.t + ih + 36 }, svg).textContent = opts.eventCaption || "count changed";
 
     // step lines
     const ends = [];
@@ -97,10 +110,10 @@
     container.appendChild(tip);
     const cross = el("line", { y1: m.t, y2: m.t + ih, stroke: "var(--text-secondary)", "stroke-width": 1, visibility: "hidden" }, svg);
     const dots = opts.keys.map((k) => el("circle", { r: 4, fill: k.color, stroke: "var(--surface-1)", "stroke-width": 2, visibility: "hidden" }, svg));
-    const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih + 40, fill: "transparent" }, svg);
+    const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih + m.b - 6, fill: "transparent" }, svg);
     const hide = () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dots.forEach((d) => d.setAttribute("visibility", "hidden")); };
-    hit.addEventListener("mouseleave", hide);
-    hit.addEventListener("mousemove", (ev) => {
+    hit.addEventListener("pointerleave", hide);
+    hit.addEventListener("pointermove", (ev) => {
       const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
       const p = pt.matrixTransform(svg.getScreenCTM().inverse());
       const ms = START + Math.floor(((p.x - m.l) / iw) * (END - START) / DAY) * DAY;

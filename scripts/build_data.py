@@ -3,7 +3,9 @@
 
 The site loads data.js as a script, so it also works when opened from disk.
 """
+import hashlib
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,7 +37,13 @@ for pop in ("BH", "NS"):
     series[pop] = pts
 
 out = {"papers": papers, "events": ev["events"], "baseline": ev["baseline"], "series": series}
-(ROOT / "assets/data.js").write_text("window.DATA = " + json.dumps(out, ensure_ascii=False) + ";\n")
+js = "window.DATA = " + json.dumps(out, ensure_ascii=False) + ";\n"
+(ROOT / "assets/data.js").write_text(js)
+# Stamp the pages with a content hash so browsers fetch new data after an update.
+ver = hashlib.sha1(js.encode()).hexdigest()[:8]
+for page in ("index.html", "systems.html", "papers.html"):
+    f = ROOT / page
+    f.write_text(re.sub(r'assets/data\.js(\?v=\w+)?"', f'assets/data.js?v={ver}"', f.read_text()))
 for pop, pts in series.items():
     print(pop, pts[-1])
 print(len(papers), "papers,", len(ev["events"]), "events")
