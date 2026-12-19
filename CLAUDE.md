@@ -18,7 +18,8 @@ candidates from Gaia DR4 on arXiv: confirmed, uncertain and refuted, plus pre-DR
 - `scripts/check_versions.py [--update]`: prints tracked papers with a new arXiv version (v2, v3, ...), with the comment and abstract; `--update` records the latest versions.
   Read each new version. Counts follow the object, not the paper, and the site does not list withdrawn papers. Add an event only when the new version changes a result
   (a count, an orbit, a mass), or when the authors say the result itself may change; use a neutral label (e.g. "back to uncertain pending revision").
-- `scripts/build_data.py`: validates the data and writes `assets/data.js`, stamping the HTML pages with a version. Run it after any data change and commit the result.
+- `scripts/build_data.py`: validates the data and writes `assets/data.js`, stamping the HTML pages with a version and `sitemap.xml` with the newest paper's date. Run it after any data change and commit the result.
+- Each page's `<head>` has a description, canonical link and Open Graph / Twitter tags; `assets/og.png` is the social preview, built from `scripts/og_image.html` (command in that file). Rebuild it now and then so its counts stay close.
 
 ## Counting rules
 - Count a paper if it is about BHs or NSs (or mass-gap / unclassified compact companions) found, tested or modelled with Gaia DR4 data,

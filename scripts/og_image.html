@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- Source of assets/og.png, the social preview image. Rebuild it from the repo root with:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+    --force-device-scale-factor=1 --window-size=1200,630 --screenshot=assets/og.png "file://$PWD/scripts/og_image.html"
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  /* Dark palette, whatever the system theme. */
+  :root { color-scheme: dark; --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e; --grid: #262626;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--surface-0); }
+  .og { box-sizing: border-box; width: 1200px; height: 630px; padding: 44px 56px 28px; display: flex; flex-direction: column; }
+  .og h1 { margin: 0; font-size: 50px; line-height: 1.1; color: var(--text-primary); }
+  .og p { margin: 10px 0 18px; font-size: 24px; color: var(--text-secondary); }
+  .og .card { flex: 1; margin: 0; padding: 18px 20px 8px; }
+  .og .legend { font-size: 17px; }
+  .og .url { margin-top: 12px; font-size: 18px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<div class="og">
+  <h1>Gaia DR4 Compact Object Tracker</h1>
+  <p>Black hole candidates from Gaia DR4 on arXiv: confirmed, uncertain and refuted</p>
+  <section class="card">
+    <div class="legend" id="leg"></div>
+    <div class="chart" id="chart"></div>
+  </section>
+  <div class="url">alexanderlaroche.github.io/gaia-dr4-tracker</div>
+</div>
+<script src="../assets/data.js"></script>
+<script src="../assets/chart.js"></script>
+<script>
+  const KEYS = [
+    { key: "conf", label: "Confirmed", color: "var(--conf)" },
+    { key: "cand", label: "Uncertain", color: "var(--cand)" },
+    { key: "ref", label: "Refuted", color: "var(--ref)" },
+  ];
+  document.getElementById("leg").innerHTML =
+    KEYS.map((k) => `<span><span class="sw" style="background:${k.color}"></span>${k.label}</span>`).join("");
+  const D = window.DATA;
+  window.Tracker.stepChart(document.getElementById("chart"),
+    { points: D.series.BH, keys: KEYS, events: D.events.filter((e) => e.pop === "BH"), height: 330, aria: "Black hole counts over time" });
+</script>
+</body>
+</html>
