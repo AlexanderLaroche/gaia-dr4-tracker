@@ -70,6 +70,10 @@ ver = hashlib.sha1(js.encode()).hexdigest()[:8]
 for page in ("index.html", "systems.html", "papers.html", "impostors.html"):
     f = ROOT / page
     f.write_text(re.sub(r'assets/data\.js(\?v=\w+)?"', f'assets/data.js?v={ver}"', f.read_text()))
+# Date the sitemap by the newest paper, so search engines recrawl after a data update.
+newest = max(p["date"] for p in papers)
+sm = ROOT / "sitemap.xml"
+sm.write_text(re.sub(r"<lastmod>[\d-]+</lastmod>", f"<lastmod>{newest}</lastmod>", sm.read_text()))
 for pop, pts in series.items():
     print(pop, pts[-1])
 print(len(papers), "papers,", len(ev["events"]), "events")
