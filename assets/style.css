@@ -114,3 +114,20 @@ ul.refs .date { color: var(--text-secondary); font-variant-numeric: tabular-nums
 
 a.tile { color: inherit; text-decoration: none; }
 a.tile:hover { border-color: var(--text-secondary); }
+
+th[aria-sort] { padding: 0; }
+button.sort { all: unset; box-sizing: border-box; display: flex; gap: 6px; align-items: center; width: 100%;
+  padding: 9px 12px; cursor: pointer; font: inherit; color: inherit; white-space: nowrap; }
+th.num button.sort { justify-content: flex-end; }
+button.sort:hover, th[aria-sort="ascending"], th[aria-sort="descending"] { color: var(--text-primary); }
+button.sort:focus-visible { outline: 2px solid var(--text-secondary); outline-offset: -2px; }
+.sort-ind { font-size: 10px; opacity: .6; min-width: 10px; }
+th[aria-sort="ascending"] .sort-ind, th[aria-sort="descending"] .sort-ind { opacity: 1; }
+
+.table-scroll { overflow-x: auto; border-radius: 10px; -webkit-overflow-scrolling: touch; }
+@media (max-width: 600px) {
+  .table-scroll table { min-width: 560px; font-size: 13.5px; }
+  .table-scroll th, .table-scroll td { padding: 8px 9px; }
+  .table-scroll th[aria-sort] { padding: 0; }
+  .table-scroll button.sort { padding: 8px 9px; }
+}

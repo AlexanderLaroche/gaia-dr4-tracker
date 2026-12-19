@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Status changes · Gaia DR4 Compact Object Tracker</title>
-<link rel="stylesheet" href="assets/style.css?v=11">
+<link rel="stylesheet" href="assets/style.css?v=14">
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -22,19 +22,19 @@
     <button type="button" data-f="NS" aria-pressed="false">Neutron stars</button>
     <button type="button" data-f="ref" aria-pressed="false">Only refutations</button>
   </div>
-  <table>
-    <thead><tr><th>Date</th><th>Type</th><th>What changed</th><th>Paper</th></tr></thead>
+  <div class="table-scroll"><table id="tbl">
+    <thead><tr><th>Date</th><th>Type</th><th title="Sort by how many systems moved">What changed</th><th title="Sort by first author">Paper</th></tr></thead>
     <tbody id="rows"></tbody>
-  </table>
+  </table></div>
   <h2>Starting point</h2>
   <p id="baseline" class="muted"></p>
 </div></main>
 <footer><div class="wrap">Counts are read from arXiv abstracts by hand. Spotted a mistake? Edit <code>data/events.json</code>.</div></footer>
 <script src="assets/data.js?v=55744187"></script>
-<script src="assets/chart.js?v=11"></script>
+<script src="assets/chart.js?v=12"></script>
 <script>
 (function () {
-  const D = window.DATA, { esc } = window.Tracker;
+  const D = window.DATA, { esc, sortable, sortRows } = window.Tracker;
   const NAME = { conf: "confirmed", cand: "uncertain", ref: "refuted" };
   const byId = Object.fromEntries(D.papers.map((p) => [p.arxiv, p]));
   const badge = (s) => s ? `<span class="badge b-${s}">${NAME[s]}</span>` : `<span class="badge b-new">new</span>`;
@@ -45,9 +45,18 @@
     const href = e.arxiv ? `https://arxiv.org/abs/${e.arxiv}` : e.url;
     return `<a href="${esc(href)}">${esc(who)}</a>${e.arxiv ? `<div class="small muted">arXiv:${e.arxiv}</div>` : ""}`;
   };
-  function render(f) {
-    const evs = D.events.filter((e) =>
-      f === "all" ? true : f === "ref" ? e.moves.some((m) => m.to === "ref") : e.pop === f);
+  const firstAuthor = (e) => { const p = byId[e.arxiv]; return (p ? p.authors[0] : e.who || "").trim(); };
+  const KEYS = {
+    date: (e) => e.date,
+    pop: (e) => e.pop,
+    size: (e) => e.moves.reduce((s, m) => s + m.n, 0),
+    paper: firstAuthor,
+  };
+  let filter = "all", sort;
+  function render(f = filter) {
+    filter = f;
+    const evs = sortRows(D.events.filter((e) =>
+      f === "all" ? true : f === "ref" ? e.moves.some((m) => m.to === "ref") : e.pop === f), KEYS[sort.key], sort.dir);
     document.getElementById("rows").innerHTML = evs.map((e) => `
       <tr>
         <td class="date">${e.date}</td>
@@ -59,6 +68,9 @@
     document.querySelectorAll("[data-f]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.f === f)));
   }
   document.querySelectorAll("[data-f]").forEach((b) => b.addEventListener("click", () => render(b.dataset.f)));
+  sort = sortable(document.getElementById("tbl"),
+    [{ key: "date", dir: 1 }, { key: "pop", dir: 1 }, { key: "size", dir: -1 }, { key: "paper", dir: 1 }],
+    { key: "date", dir: 1 }, (s) => { sort = s; render(); });
   render("all");
   const B = D.baseline;
   document.getElementById("baseline").textContent =

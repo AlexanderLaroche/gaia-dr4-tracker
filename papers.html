@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Papers · Gaia DR4 Compact Object Tracker</title>
-<link rel="stylesheet" href="assets/style.css?v=11">
+<link rel="stylesheet" href="assets/style.css?v=14">
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -15,25 +15,33 @@
   <h1>Papers</h1>
   <p class="lede" id="lede"></p>
   <div class="filters controls" role="group" aria-label="Filter by category" id="filters"></div>
-  <table>
-    <thead><tr><th>Date</th><th>Paper</th><th>Category</th><th class="num">Moved a count</th></tr></thead>
+  <div class="table-scroll"><table id="tbl">
+    <thead><tr><th>Date</th><th title="Sort by first author">Paper</th><th>Category</th><th class="num" title="Papers that moved a count first">Moved count</th></tr></thead>
     <tbody id="rows"></tbody>
-  </table>
+  </table></div>
 </div></main>
 <footer><div class="wrap">Found with the arXiv API (<code>scripts/fetch_arxiv.py</code>) and sorted by hand.</div></footer>
 <script src="assets/data.js?v=55744187"></script>
-<script src="assets/chart.js?v=11"></script>
+<script src="assets/chart.js?v=12"></script>
 <script>
 (function () {
-  const D = window.DATA, { esc } = window.Tracker;
+  const D = window.DATA, { esc, sortable, sortRows } = window.Tracker;
   const moved = new Set(D.events.filter((e) => e.moves.length).map((e) => e.arxiv));
   const cats = ["All", ...new Set(D.papers.map((p) => p.category))];
   document.getElementById("lede").textContent =
     `${D.papers.length} arXiv papers on black holes and neutron stars in Gaia DR4, from the last predictions before the release to today. ` +
     `${D.papers.filter((p) => moved.has(p.arxiv)).length} of them changed a count on the front page.`;
   const authors = (a) => esc(a.length > 3 ? a.slice(0, 3).map((s) => s.trim()).join(", ") + " et al." : a.map((s) => s.trim()).join(", "));
-  function render(c) {
-    const list = D.papers.slice().reverse().filter((p) => c === "All" || p.category === c);
+  const KEYS = {
+    date: (p) => p.date,
+    author: (p) => p.authors[0].trim(),
+    cat: (p) => p.category,
+    moved: (p) => (moved.has(p.arxiv) ? 1 : 0),
+  };
+  let cat = "All", sort;
+  function render(c = cat) {
+    cat = c;
+    const list = sortRows(D.papers.filter((p) => c === "All" || p.category === c), KEYS[sort.key], sort.dir);
     document.getElementById("rows").innerHTML = list.map((p) => `
       <tr>
         <td class="date">${p.date}</td>
@@ -46,6 +54,9 @@
   }
   document.getElementById("filters").innerHTML = cats.map((c) => `<button type="button" data-c="${esc(c)}">${esc(c)}</button>`).join("");
   document.querySelectorAll("[data-c]").forEach((b) => b.addEventListener("click", () => render(b.dataset.c)));
+  sort = sortable(document.getElementById("tbl"),
+    [{ key: "date", dir: -1 }, { key: "author", dir: 1 }, { key: "cat", dir: 1 }, { key: "moved", dir: -1 }],
+    { key: "date", dir: -1 }, (s) => { sort = s; render(); });
   render("All");
 })();
 </script>

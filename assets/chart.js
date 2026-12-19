@@ -221,5 +221,37 @@
     });
   }
 
-  window.Tracker = { stepChart, lifespanChart, life, tableView, t, fmt, esc, START, END, DAY };
+  // Clickable column headings. cols[i] = { key, dir } (dir: first-click direction, 1 or -1) or null.
+  // onSort(state) is called with { key, dir } on every change; returns the initial state.
+  function sortable(table, cols, init, onSort) {
+    let state = { ...init };
+    const ths = table.querySelectorAll("thead th");
+    const paint = () => cols.forEach((c, i) => {
+      if (!c) return;
+      const on = c.key === state.key;
+      ths[i].setAttribute("aria-sort", on ? (state.dir > 0 ? "ascending" : "descending") : "none");
+      ths[i].querySelector(".sort-ind").textContent = on ? (state.dir > 0 ? "▲" : "▼") : "↕";
+    });
+    cols.forEach((c, i) => {
+      if (!c) return;
+      ths[i].innerHTML = `<button type="button" class="sort">${ths[i].innerHTML}<span class="sort-ind" aria-hidden="true"></span></button>`;
+      ths[i].querySelector("button").addEventListener("click", () => {
+        state = state.key === c.key ? { key: c.key, dir: -state.dir } : { key: c.key, dir: c.dir };
+        paint(); onSort(state);
+      });
+    });
+    paint();
+    return state;
+  }
+  // Stable sort by a key function, then by date (oldest first) to break ties.
+  const sortRows = (list, keyFn, dir) => list
+    .map((x, i) => [x, i])
+    .sort(([a, i], [b, j]) => {
+      const ka = keyFn(a), kb = keyFn(b);
+      const c = typeof ka === "number" ? ka - kb : String(ka).localeCompare(String(kb));
+      return dir * c || a.date.localeCompare(b.date) || i - j;
+    })
+    .map(([x]) => x);
+
+  window.Tracker = { sortable, sortRows, stepChart, lifespanChart, life, tableView, t, fmt, esc, START, END, DAY };
 })();
