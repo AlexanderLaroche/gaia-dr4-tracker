@@ -13,11 +13,11 @@
   <nav><a href="index.html" aria-current="page">Graph</a><a href="systems.html">Status changes</a><a href="papers.html">Papers</a><a href="impostors.html">Impostors</a></nav>
 </div></header>
 <main><div class="wrap">
-  <h1>How many black holes has Gaia DR4 found? It depends on the day.</h1>
-  <p class="lede">Gaia's fourth data release (2 December 2026) set off a flood of arXiv papers claiming,
-    confirming and retracting dark companions. Each line below counts systems in one state.
-    A paper can add candidates, promote them to confirmed, or refute them.
-    Hover over a chart to see which papers moved the numbers on a given day.</p>
+  <h1>How many compact objects has Gaia DR4 found? Depends on the day!</h1>
+  <p class="lede">Gaia DR4 (2 December 2026) lit the match for a cacophony of arXiv eprints claiming,
+    confirming and retracting dark companions. Plots below count these systems. A paper can add candidates,
+    promote them to confirmed, or demote them to refuted. Hover over a chart to see which papers moved the
+    numbers on a given day.</p>
 
   <div class="tiles" id="tiles"></div>
 
@@ -55,16 +55,16 @@
     <div class="chart" id="chart-impostors"></div>
   </section>
 
-  <h2>How the counting works</h2>
-  <p><b>Confirmed / high-confidence</b>: the discovery paper calls it robust (e.g. the Gaia
-    Collaboration's 26 dormant BHs), or a follow-up paper confirms the orbit or mass with independent data.
-    <b>Uncertain</b>: a published candidate that has not been confirmed or killed yet.
-    <b>Refuted</b>: rejected by the Gaia pipeline itself, or by a later paper (luminous companion, wrong
-    orbit, stripped star, and so on). This also covers older BH claims (LB-1, MWC 656) that DR4 data argue against.</p>
-  <p>Counts are read off arXiv abstracts by hand, so treat them as approximate. Large lists, such as the
-    ~300 neutron-star candidates from the GAMS triage, can overlap with smaller ones. The
-    <a href="systems.html">status changes</a> page lists every move and its source, and the
-    <a href="papers.html">papers</a> page lists every paper counted in the bottom chart.</p>
+  <h2>What are the counts?</h2>
+  <p><b>Confirmed / high-confidence</b>: robust systems in discovery papers (e.g. the Gaia Collaboration's
+    26 dormant BHs), or follow-up papers confirm orbits/masses with independent data.
+    <b>Uncertain</b>: a published candidate that has not been confirmed or demoted yet.
+    <b>Refuted</b>: rejected by the Gaia pipeline itself, or by a later paper (luminous companion, incorrect
+    orbit, stripped star, etc.). This also covers older BH claims (LB-1, MWC 656) that DR4 data argue against.</p>
+  <p>Counts are read off arXiv abstracts by hand, so they are approximate. Large samples, such as the ~300 NS
+    candidates from the GAMS triage, can overlap with smaller ones. <a href="systems.html">Status changes</a>
+    lists every update and its source, and <a href="papers.html">papers</a> lists every paper counted in the
+    bottom chart.</p>
 </div></main>
 <footer><div class="wrap" id="foot"></div></footer>
 <script src="assets/data.js?v=8aeb657e"></script>
@@ -85,12 +85,12 @@
   const lastBH = bh[bh.length - 1], lastNS = ns[ns.length - 1];
   const retractions = D.events.reduce((n, e) => n + e.moves.filter((m) => m.from && m.to === "ref").reduce((a, m) => a + m.n, 0), 0);
   document.getElementById("tiles").innerHTML = [
-    ["Confirmed black holes", lastBH.conf],
-    ["Uncertain black holes", lastBH.cand],
-    ["Neutron-star candidates", lastNS.cand + lastNS.conf],
-    ["DR4 candidates later refuted", retractions],
-    ["Papers counted", D.papers.length],
-    ["Pre-DR4 BH impostors", D.impostors.systems.length],
+    ["Confirmed BHs", lastBH.conf],
+    ["Uncertain BHs", lastBH.cand],
+    ["Refuted BHs", lastBH.ref],
+    ["NS candidates", lastNS.cand + lastNS.conf],
+    ["Demoted candidates", retractions],
+    ["Number of papers", D.papers.length],
   ].map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
 
   legend("leg-bh"); legend("leg-ns");
