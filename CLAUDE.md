@@ -14,8 +14,7 @@ candidates from Gaia DR4 on arXiv: confirmed, uncertain and refuted, plus pre-DR
   build_data.py adds each to the counts (claim: null -> cand; refutation: cand -> ref), so never add separate events for them.
 - The charts start in 2014: time before DR4 is drawn on a log scale, after DR4 linearly (`assets/chart.js`).
 - `scripts/fetch_arxiv.py [YYYY-MM-DD]`: prints arXiv papers since that date that are not yet in papers.json (it over-matches; judge each).
-- `data/walkbacks.json`: papers withdrawn or walked back on arXiv (kind: withdrawn, revised, priority, rescoped), with a paraphrased note. Counts follow the object, not the paper: keep a withdrawn paper's count unless the authors say the result itself may change; then add an event (e.g. `conf -> cand`).
-- `scripts/check_withdrawn.py`: prints tracked papers whose latest arXiv comment looks like a withdrawal or revision that is not yet in walkbacks.json.
+- `scripts/check_withdrawn.py`: prints tracked papers whose latest arXiv comment looks like a withdrawal or revision. The site does not list withdrawn papers; counts follow the object, not the paper. Only if the authors say the result itself may change, add an event with a neutral label (e.g. "back to uncertain pending revision").
 - `scripts/build_data.py`: validates the data and writes `assets/data.js`, stamping the HTML pages with a version. Run it after any data change and commit the result.
 
 ## Counting rules

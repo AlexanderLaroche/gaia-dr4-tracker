@@ -445,7 +445,7 @@
    "date": "2026-12-14",
    "arxiv": "2612.13669",
    "pop": "BH",
-   "label": "Nine OB + BH confirmations on hold (v2)",
+   "label": "Nine OB + BH binaries back to uncertain pending revision",
    "moves": [
     {
      "n": 9,
@@ -453,7 +453,7 @@
      "to": "cand"
     }
    ],
-   "note": "Version 2 says community feedback calls for changes that may affect the conclusion, so the nine are back to uncertain until the revision appears."
+   "note": "The authors have announced a revision that may change the conclusion, so the nine are uncertain until it appears."
   },
   {
    "date": "2026-12-15",

@@ -3,9 +3,9 @@
 
 Checks every arXiv id in data/papers.json, data/events.json and
 data/impostors.json, and prints the ones whose latest arXiv comment mentions a
-withdrawal or revision and that are not yet in data/walkbacks.json. Read each
-flagged paper's comment and decide whether to add it to walkbacks.json (and,
-if the authors say the result itself may change, an event in events.json).
+withdrawal or revision. For your own use: the site does not list withdrawals.
+Only if the authors say the result itself may change, add an event to
+data/events.json (e.g. conf -> cand) with a neutral label.
 
     python3 scripts/check_withdrawn.py
 """
@@ -32,7 +32,6 @@ def tracked_ids():
 
 
 def main():
-    known = {w["arxiv"]: w for w in json.loads((ROOT / "data/walkbacks.json").read_text())["papers"]}
     ids = tracked_ids()
     for i in range(0, len(ids), 100):
         if i:
@@ -48,11 +47,7 @@ def main():
             comment = " ".join(c.text.split()) if c is not None and c.text else ""
             if not FLAGS.search(comment):
                 continue
-            w = known.get(aid)
-            if w and w["version"] == "v" + ver:
-                continue
-            status = "NEW" if not w else f"UPDATED (walkbacks.json has {w['version']})"
-            print(f"{status}: {aid}v{ver} updated {e.find('a:updated', NS).text[:10]}\n  {comment}\n")
+            print(f"{aid}v{ver} updated {e.find('a:updated', NS).text[:10]}\n  {comment}\n")
 
 
 if __name__ == "__main__":
