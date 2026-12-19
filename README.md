@@ -1,12 +1,12 @@
 # Gaia DR4 Compact Object Tracker
 
-A static site that tracks how many black-hole and neutron-star candidates from Gaia DR4
+A static site that tracks how many black hole and neutron star candidates from Gaia DR4
 are confirmed, uncertain or refuted over time, based on arXiv papers.
 
 - `index.html`: the graph (BH, NS and cumulative paper count) with a short explanation
 - `systems.html`: every status change and the paper behind it
 - `papers.html`: every paper counted
-- `impostors.html`: pre-DR4 black-hole impostors (claimed, then refuted)
+- `impostors.html`: pre-DR4 black hole impostors (claimed, then refuted)
 
 ## Updating
 

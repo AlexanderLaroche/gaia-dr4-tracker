@@ -1,5 +1,5 @@
 {
- "_readme": "Black-hole impostors: systems published as hosting a BH that later turned out not to. 'claim' is the first paper proposing a BH; 'refuted' is the first paper that knocked it down (its date sets the lifespan); 'later' lists further papers. Each paper has an arxiv id where one exists, otherwise a url. reason is one of: stripped, rotator, triple, orbit.",
+ "_readme": "Black hole impostors: systems published as hosting a BH that later turned out not to. 'claim' is the first paper proposing a BH; 'refuted' is the first paper that knocked it down (its date sets the lifespan); 'later' lists further papers. Each paper has an arxiv id where one exists, otherwise a url. reason is one of: stripped, rotator, triple, orbit.",
  "reasons": {
   "stripped": "A donor that was recently stripped by mass transfer is puffed up and much more luminous than a normal star of its mass. Single-star tracks overestimate its mass and thus the companion's.",
   "rotator": "A rapidly rotating (often Be) companion can hide its spectral lines, until spectral disentangling reveals them.",

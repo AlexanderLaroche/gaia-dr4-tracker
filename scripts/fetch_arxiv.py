@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search arXiv for new Gaia DR4 black-hole / neutron-star papers.
+"""Search arXiv for new Gaia DR4 black hole / neutron star papers.
 
 Prints the papers that are not yet in data/papers.json. Read each one, then
 add it to data/papers.json (with a category) and, if it changes any system's

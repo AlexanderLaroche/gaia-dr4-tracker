@@ -1,131 +1,523 @@
 {
-  "_readme": "Hand-curated status changes. Each move takes n systems from one state to another. States: null (not yet claimed), cand (uncertain candidate), conf (confirmed / high-confidence), ref (refuted / withdrawn / demoted). pop is BH or NS (NS also holds mass-gap and unclassified compact companions). Counts are read from abstracts and are approximate where the paper is.",
-  "baseline": {
-    "date": "2026-11-15",
-    "BH": {"conf": 3, "cand": 0, "ref": 0, "note": "Gaia BH1, BH2 and BH3, found before DR4 (DR3 and pre-release data)."},
-    "NS": {"conf": 0, "cand": 0, "ref": 0, "note": "Counting starts at zero: DR3-era NS candidates are not tracked here unless a DR4-era paper revisits them."}
+ "_readme": "Hand-curated status changes. Each move takes n systems from one state to another. States: null (not yet claimed), cand (uncertain candidate), conf (confirmed / high-confidence), ref (refuted / withdrawn / demoted). pop is BH or NS (NS also holds mass-gap and unclassified compact companions). Counts are read from abstracts and are approximate where the paper is. Events before DR4 cite papers that are not in papers.json; they carry a 'who' field instead. BH impostors (data/impostors.json) are added to the counts by build_data.py: claim = null -> cand, first refutation = cand -> ref.",
+ "baseline": {
+  "date": "2014-01-01",
+  "BH": {
+   "conf": 0,
+   "cand": 0,
+   "ref": 0,
+   "note": "Counts start in 2014, before the first impostor claim (MWC 656)."
   },
-  "events": [
-    {"date": "2026-11-27", "arxiv": "2611.36976", "pop": "NS", "label": "2 WD + NS candidates (DR3)",
-     "moves": [{"n": 2, "from": null, "to": "cand"}],
-     "note": "Astrometric Companion Mass Function finds two white dwarfs with likely NS companions, just before DR4."},
-
-    {"date": "2026-12-01", "arxiv": "2612.01367", "pop": "NS", "label": "J0008+0128: 'need not be a supermassive NS'",
-     "moves": [],
-     "note": "Argues the giant is lighter, so the dark companion is ~1.9 Msun, not ~2.2. Opens a back-and-forth (see 2612.12685)."},
-
-    {"date": "2026-12-02", "arxiv": "2612.04279", "pop": "BH", "label": "Gaia DR4: 26 dormant BHs (+29 uncertain, 71 rejected)",
-     "moves": [{"n": 23, "from": null, "to": "conf"}, {"n": 29, "from": null, "to": "cand"}, {"n": 71, "from": null, "to": "ref"}],
-     "note": "26 high-confidence BH binaries, 23 new (BH1-3 included). The gaiadr4.bh_two_body_orbit table lists 126 systems: 26 solid, 29 confidence-level-2, 71 rejected (breakdown as quoted by An et al., 2612.09953)."},
-
-    {"date": "2026-12-02", "arxiv": "2612.04724", "pop": "BH", "label": "LB-1 fit favours stripped star, not BH",
-     "moves": [{"n": 1, "from": null, "to": "ref"}],
-     "note": "Legacy candidate. The DR4 orbit plus the spectroscopic mass ratio gives M2 ~3.3 Msun, consistent with a stripped primary + Be star."},
-
-    {"date": "2026-12-02", "arxiv": "2612.04725", "pop": "BH", "label": "AS 386: ~22 Msun BH candidate",
-     "moves": [{"n": 1, "from": null, "to": "cand"}],
-     "note": "Legacy candidate revived: DR4 astrometry + RVs give a 95% lower bound of 6.6 Msun."},
-
-    {"date": "2026-12-02", "arxiv": "2612.04044", "pop": "BH", "label": "Microlensing: 11 BH lens candidates",
-     "moves": [{"n": 11, "from": null, "to": "cand"}],
-     "note": "DR4 microlensing catalogue: 1360 events, 11 BH-mass lenses."},
-    {"date": "2026-12-02", "arxiv": "2612.04044", "pop": "NS", "label": "Microlensing: 17 NS lens candidates",
-     "moves": [{"n": 17, "from": null, "to": "cand"}],
-     "note": "DR4 microlensing catalogue: 17 NS-mass lenses."},
-
-    {"date": "2026-12-03", "arxiv": "2612.05617", "pop": "BH", "label": "Gaia BH27: nearest BH (129 pc)",
-     "moves": [{"n": 1, "from": null, "to": "conf"}],
-     "note": "16-yr orbit around a magnetic WD; 8.9 Msun, mass confirmed independently with WD spin timing."},
-
-    {"date": "2026-12-03", "arxiv": "2612.06217", "pop": "BH", "label": "Microlensing re-analysis: 1 confirmed, 7 BH lenses dropped",
-     "moves": [{"n": 1, "from": "cand", "to": "conf"}, {"n": 7, "from": "cand", "to": "ref"}],
-     "note": "GaiaDR4-ULENS-0826 ('Izanamisia') confirmed as a 5.4 Msun isolated BH; 3 'silver' BH candidates kept. Our assumption: the other lenses that are not in the silver or bronze samples count as demoted."},
-    {"date": "2026-12-03", "arxiv": "2612.06217", "pop": "NS", "label": "Microlensing re-analysis: 13 NS lenses dropped",
-     "moves": [{"n": 13, "from": "cand", "to": "ref"}],
-     "note": "Four 'bronze' NS/BH lenses (1.9-4.9 Msun) kept; the rest of the 28 dark-remnant lenses are not retained."},
-
-    {"date": "2026-12-05", "arxiv": "2612.09075", "pop": "NS", "label": "33 compact-object candidates from RVs + DR4",
-     "moves": [{"n": 33, "from": null, "to": "cand"}],
-     "note": "Minimum companion mass > 1 Msun; 2 above 2 Msun (supermassive NS or mass-gap BH)."},
-
-    {"date": "2026-12-06", "arxiv": "2612.09854", "pop": "BH", "label": "Gaia BHOI-027 is not a BH (LAMOST)",
-     "moves": [{"n": 1, "from": "cand", "to": "ref"}],
-     "note": "LAMOST RVs vary by only ~30 km/s, against the catalogue's K1 = 260 km/s; the joint fit gives M2 ~0.5 Msun."},
-
-    {"date": "2026-12-06", "arxiv": "2612.09953", "pop": "BH", "label": "RV check: 5 level-2 candidates upgraded, 2 rejected",
-     "moves": [{"n": 5, "from": "cand", "to": "conf"}, {"n": 2, "from": "cand", "to": "ref"}],
-     "note": "Orbits of BHOI-042, 043, 098, 109 confirmed and 104 consistent; BHOI-107 and BHOI-075 show dilution by a luminous companion."},
-
-    {"date": "2026-12-06", "arxiv": "2612.10109", "pop": "BH", "label": "23 OB + BH candidates",
-     "moves": [{"n": 23, "from": null, "to": "cand"}],
-     "note": "From about 14 000 massive stars in ALS III."},
-
-    {"date": "2026-12-08", "arxiv": "2612.12685", "pop": "NS", "label": "J0008+0128 reply: 'remains a strong supermassive NS candidate'",
-     "moves": [],
-     "note": "Original authors respond: a DR4 joint fit gives 2.0 +/- 0.1 Msun."},
-
-    {"date": "2026-12-08", "arxiv": "2612.13669", "pop": "BH", "label": "9 of the OB + BH candidates confirmed with RVs",
-     "moves": [{"n": 9, "from": "cand", "to": "conf"}],
-     "note": "BH masses mostly 10-13.5 Msun, plus one 5 Msun and one 27 Msun system."},
-
-    {"date": "2026-12-09", "arxiv": "2612.15447", "pop": "BH", "label": "MWC 656: BH companion disfavoured",
-     "moves": [{"n": 1, "from": null, "to": "ref"}],
-     "note": "Legacy Be + BH candidate. The DR4 upper limit on the photocentre orbit rules out the representative BH model."},
-
-    {"date": "2026-12-09", "arxiv": "2612.15890", "pop": "NS", "label": "GAMS triage: ~300 NS candidates",
-     "moves": [{"n": 300, "from": null, "to": "cand"}],
-     "note": "Companion masses 1.2-2.5 Msun within 2 kpc, about 10x DR3. Approximate number; may overlap other lists."},
-
-    {"date": "2026-12-12", "arxiv": "2612.20262", "pop": "NS", "label": "Salina 1 / HD 165353: nearest NS candidate (77 pc)",
-     "moves": [{"n": 1, "from": null, "to": "cand"}],
-     "note": "1.43 Msun dark companion on a 9.7-yr orbit."},
-
-    {"date": "2026-12-13", "arxiv": "2612.20889", "pop": "NS", "label": "3 pulsar orbits seen by Gaia",
-     "moves": [{"n": 3, "from": null, "to": "conf"}],
-     "note": "PSR J2032+4127, J2108+4516 (new) and J1302-6350. These NSs are known pulsars."},
-
-    {"date": "2026-12-13", "arxiv": "2612.21116", "pop": "BH", "label": "BHOI-059: 'probable' 8.5 Msun BH",
-     "moves": [],
-     "note": "Stays a candidate: P(BH) = 0.85-0.89, down to 0.24 with sceptical priors."},
-
-    {"date": "2026-12-14", "arxiv": "2612.21534", "pop": "BH", "label": "6 high-priority BH candidates (SDSS-V hot stars)",
-     "moves": [{"n": 6, "from": null, "to": "cand"}],
-     "note": "Geometric lower limit on companion mass > 5 Msun."},
-
-    {"date": "2026-12-14", "arxiv": "2612.23196", "pop": "BH", "label": "4.6 Msun mass-gap BH candidate",
-     "moves": [{"n": 1, "from": null, "to": "cand"}],
-     "note": "63-day binary; a pair of rapidly rotating stars remains viable."},
-
-    {"date": "2026-12-14", "arxiv": "2612.21716", "pop": "NS", "label": "17 priorities: 9 kept, 8 diluted",
-     "moves": [{"n": 9, "from": null, "to": "cand"}, {"n": 8, "from": null, "to": "ref"}],
-     "note": "Tier 1: 4 mass-gap (2.7-3.1 Msun) and 5 NS-mass systems. All 8 Tier 2 priorities show photocentre dilution: proposed and shot down in the same paper."},
-
-    {"date": "2026-12-14", "arxiv": "2612.22381", "pop": "NS", "label": "WD + NS: 17 strong, 10 likely double WDs",
-     "moves": [{"n": 15, "from": null, "to": "cand"}, {"n": 10, "from": null, "to": "ref"}],
-     "note": "27 WD + NS candidates; the 2 DR3 candidates from 2611.36976 are confirmed, so 15 are new strong candidates."},
-
-    {"date": "2026-12-15", "arxiv": "2612.24397", "pop": "NS", "label": "PSR B1259-63 weighed: 1.37 Msun",
-     "moves": [{"n": 1, "from": null, "to": "conf"}],
-     "note": "Gaia DR4 + VLBI + timing gives both masses."},
-
-    {"date": "2026-12-16", "arxiv": "2612.25937", "pop": "NS", "label": "G8707: 2.2 Msun massive NS candidate",
-     "moves": [{"n": 1, "from": null, "to": "cand"}],
-     "note": "192-day eccentric orbit."},
-
-    {"date": "2026-12-16", "arxiv": "2612.27051", "pop": "NS", "label": "HD 165353 again ('we reported it first, Dec 11')",
-     "moves": [],
-     "note": "Same object as Salina 1: an independent analysis that claims priority through a Zenodo post. Not counted twice."},
-
-    {"date": "2026-12-16", "arxiv": "2612.27483", "pop": "NS", "label": "Ellipsoidal variables: 3 standout compact candidates",
-     "moves": [{"n": 3, "from": null, "to": "cand"}],
-     "note": "From 6224 high-amplitude ellipsoidals (366 in the strictest cut); only the 3 highlighted systems are counted."},
-
-    {"date": "2026-12-17", "arxiv": "2612.29017", "pop": "NS", "label": "LAMOST candidates: 7 with too little light",
-     "moves": [{"n": 7, "from": null, "to": "cand"}],
-     "note": "47 joint orbits; 7 companions fainter than a main-sequence star of their mass (J061923: 2.47 Msun)."},
-
-    {"date": "2026-12-17", "arxiv": "2612.29369", "pop": "BH", "label": "6 BHs the pipeline missed",
-     "moves": [{"n": 6, "from": null, "to": "cand"}],
-     "note": "Unseen companions > 5.4 Msun at 99%; one with e = 0.96 and one host with [Fe/H] ~ -3."}
-  ]
+  "NS": {
+   "conf": 0,
+   "cand": 0,
+   "ref": 0,
+   "note": "Counts start in 2014."
+  }
+ },
+ "events": [
+  {
+   "date": "2022-09-14",
+   "arxiv": "2209.06833",
+   "who": "El-Badry et al.",
+   "pop": "BH",
+   "label": "Gaia BH1: a Sun-like star orbiting a BH",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "First dormant BH from Gaia (DR3) astrometry, confirmed with RVs."
+  },
+  {
+   "date": "2023-02-15",
+   "arxiv": "2302.07880",
+   "who": "El-Badry et al.",
+   "pop": "BH",
+   "label": "Gaia BH2: a red giant orbiting a BH",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "Second Gaia DR3 BH, confirmed with RVs."
+  },
+  {
+   "date": "2024-04-16",
+   "arxiv": "2404.10486",
+   "who": "Gaia Collaboration",
+   "pop": "BH",
+   "label": "Gaia BH3: a 33 Msun BH in pre-release data",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "Found in pre-release DR4 astrometry and published early."
+  },
+  {
+   "date": "2024-02-09",
+   "arxiv": "2402.06722",
+   "who": "El-Badry et al.",
+   "pop": "NS",
+   "label": "Gaia NS1: a 1.9 Msun NS candidate in a 2-year orbit",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "First NS candidate from Gaia DR3 astrometry, with RV follow-up."
+  },
+  {
+   "date": "2024-04-30",
+   "arxiv": "2405.00089",
+   "who": "El-Badry et al.",
+   "pop": "NS",
+   "label": "21 NS candidates in wide orbits (Gaia DR3)",
+   "moves": [
+    {
+     "n": 20,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Dark companions near 1.4 Msun around solar-type stars, validated with RVs. Ultramassive WDs or WD+WD pairs are not fully excluded. Our assumption: the 21 include Gaia NS1, so 20 are new here."
+  },
+  {
+   "date": "2026-11-27",
+   "arxiv": "2611.36976",
+   "pop": "NS",
+   "label": "2 WD + NS candidates (DR3)",
+   "moves": [
+    {
+     "n": 2,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Astrometric Companion Mass Function finds two white dwarfs with likely NS companions, just before DR4."
+  },
+  {
+   "date": "2026-12-01",
+   "arxiv": "2612.01367",
+   "pop": "NS",
+   "label": "J0008+0128: 'need not be a supermassive NS'",
+   "moves": [],
+   "note": "Argues the giant is lighter, so the dark companion is ~1.9 Msun, not ~2.2. Opens a back-and-forth (see 2612.12685)."
+  },
+  {
+   "date": "2026-12-02",
+   "arxiv": "2612.04279",
+   "pop": "BH",
+   "label": "Gaia DR4: 26 dormant BHs (+29 uncertain, 71 rejected)",
+   "moves": [
+    {
+     "n": 23,
+     "from": null,
+     "to": "conf"
+    },
+    {
+     "n": 29,
+     "from": null,
+     "to": "cand"
+    },
+    {
+     "n": 71,
+     "from": null,
+     "to": "ref"
+    }
+   ],
+   "note": "26 high-confidence BH binaries, 23 new (BH1-3 included). The gaiadr4.bh_two_body_orbit table lists 126 systems: 26 solid, 29 confidence-level-2, 71 rejected (breakdown as quoted by An et al., 2612.09953)."
+  },
+  {
+   "date": "2026-12-02",
+   "arxiv": "2612.04724",
+   "pop": "BH",
+   "label": "LB-1 again: DR4 orbit favours a stripped star",
+   "moves": [],
+   "note": "Already counted as a refuted impostor (claimed 2019, refuted 2019). The DR4 orbit plus the spectroscopic mass ratio gives M2 ~3.3 Msun, consistent with a stripped primary + Be star."
+  },
+  {
+   "date": "2026-12-02",
+   "arxiv": "2612.04725",
+   "pop": "BH",
+   "label": "AS 386: ~22 Msun BH candidate",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Legacy candidate revived: DR4 astrometry + RVs give a 95% lower bound of 6.6 Msun."
+  },
+  {
+   "date": "2026-12-02",
+   "arxiv": "2612.04044",
+   "pop": "BH",
+   "label": "Microlensing: 11 BH lens candidates",
+   "moves": [
+    {
+     "n": 11,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "DR4 microlensing catalogue: 1360 events, 11 BH-mass lenses."
+  },
+  {
+   "date": "2026-12-02",
+   "arxiv": "2612.04044",
+   "pop": "NS",
+   "label": "Microlensing: 17 NS lens candidates",
+   "moves": [
+    {
+     "n": 17,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "DR4 microlensing catalogue: 17 NS-mass lenses."
+  },
+  {
+   "date": "2026-12-03",
+   "arxiv": "2612.05617",
+   "pop": "BH",
+   "label": "Gaia BH27: nearest BH (129 pc)",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "16-yr orbit around a magnetic WD; 8.9 Msun, mass confirmed independently with WD spin timing."
+  },
+  {
+   "date": "2026-12-03",
+   "arxiv": "2612.06217",
+   "pop": "BH",
+   "label": "Microlensing re-analysis: 1 confirmed, 7 BH lenses dropped",
+   "moves": [
+    {
+     "n": 1,
+     "from": "cand",
+     "to": "conf"
+    },
+    {
+     "n": 7,
+     "from": "cand",
+     "to": "ref"
+    }
+   ],
+   "note": "GaiaDR4-ULENS-0826 ('Izanamisia') confirmed as a 5.4 Msun isolated BH; 3 'silver' BH candidates kept. Our assumption: the other lenses that are not in the silver or bronze samples count as demoted."
+  },
+  {
+   "date": "2026-12-03",
+   "arxiv": "2612.06217",
+   "pop": "NS",
+   "label": "Microlensing re-analysis: 13 NS lenses dropped",
+   "moves": [
+    {
+     "n": 13,
+     "from": "cand",
+     "to": "ref"
+    }
+   ],
+   "note": "Four 'bronze' NS/BH lenses (1.9-4.9 Msun) kept; the rest of the 28 dark-remnant lenses are not retained."
+  },
+  {
+   "date": "2026-12-05",
+   "arxiv": "2612.09075",
+   "pop": "NS",
+   "label": "33 compact-object candidates from RVs + DR4",
+   "moves": [
+    {
+     "n": 33,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Minimum companion mass > 1 Msun; 2 above 2 Msun (supermassive NS or mass-gap BH)."
+  },
+  {
+   "date": "2026-12-06",
+   "arxiv": "2612.09854",
+   "pop": "BH",
+   "label": "Gaia BHOI-027 is not a BH (LAMOST)",
+   "moves": [
+    {
+     "n": 1,
+     "from": "cand",
+     "to": "ref"
+    }
+   ],
+   "note": "LAMOST RVs vary by only ~30 km/s, against the catalogue's K1 = 260 km/s; the joint fit gives M2 ~0.5 Msun."
+  },
+  {
+   "date": "2026-12-06",
+   "arxiv": "2612.09953",
+   "pop": "BH",
+   "label": "RV check: 5 level-2 candidates upgraded, 2 rejected",
+   "moves": [
+    {
+     "n": 5,
+     "from": "cand",
+     "to": "conf"
+    },
+    {
+     "n": 2,
+     "from": "cand",
+     "to": "ref"
+    }
+   ],
+   "note": "Orbits of BHOI-042, 043, 098, 109 confirmed and 104 consistent; BHOI-107 and BHOI-075 show dilution by a luminous companion."
+  },
+  {
+   "date": "2026-12-06",
+   "arxiv": "2612.10109",
+   "pop": "BH",
+   "label": "23 OB + BH candidates",
+   "moves": [
+    {
+     "n": 23,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "From about 14 000 massive stars in ALS III."
+  },
+  {
+   "date": "2026-12-08",
+   "arxiv": "2612.12685",
+   "pop": "NS",
+   "label": "J0008+0128 reply: 'remains a strong supermassive NS candidate'",
+   "moves": [],
+   "note": "Original authors respond: a DR4 joint fit gives 2.0 +/- 0.1 Msun."
+  },
+  {
+   "date": "2026-12-08",
+   "arxiv": "2612.13669",
+   "pop": "BH",
+   "label": "9 of the OB + BH candidates confirmed with RVs",
+   "moves": [
+    {
+     "n": 9,
+     "from": "cand",
+     "to": "conf"
+    }
+   ],
+   "note": "BH masses mostly 10-13.5 Msun, plus one 5 Msun and one 27 Msun system."
+  },
+  {
+   "date": "2026-12-09",
+   "arxiv": "2612.15447",
+   "pop": "BH",
+   "label": "MWC 656 again: DR4 rules out the BH model",
+   "moves": [],
+   "note": "Already counted as a refuted impostor (claimed 2014, refuted 2023). The DR4 upper limit on the photocentre orbit rules out the representative BH model."
+  },
+  {
+   "date": "2026-12-09",
+   "arxiv": "2612.15890",
+   "pop": "NS",
+   "label": "GAMS triage: ~300 NS candidates",
+   "moves": [
+    {
+     "n": 300,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Companion masses 1.2-2.5 Msun within 2 kpc, about 10x DR3. Approximate number; may overlap other lists."
+  },
+  {
+   "date": "2026-12-12",
+   "arxiv": "2612.20262",
+   "pop": "NS",
+   "label": "Salina 1 / HD 165353: nearest NS candidate (77 pc)",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "1.43 Msun dark companion on a 9.7-yr orbit."
+  },
+  {
+   "date": "2026-12-13",
+   "arxiv": "2612.20889",
+   "pop": "NS",
+   "label": "3 pulsar orbits seen by Gaia",
+   "moves": [
+    {
+     "n": 3,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "PSR J2032+4127, J2108+4516 (new) and J1302-6350. These NSs are known pulsars."
+  },
+  {
+   "date": "2026-12-13",
+   "arxiv": "2612.21116",
+   "pop": "BH",
+   "label": "BHOI-059: 'probable' 8.5 Msun BH",
+   "moves": [],
+   "note": "Stays a candidate: P(BH) = 0.85-0.89, down to 0.24 with sceptical priors."
+  },
+  {
+   "date": "2026-12-14",
+   "arxiv": "2612.21534",
+   "pop": "BH",
+   "label": "6 high-priority BH candidates (SDSS-V hot stars)",
+   "moves": [
+    {
+     "n": 6,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Geometric lower limit on companion mass > 5 Msun."
+  },
+  {
+   "date": "2026-12-14",
+   "arxiv": "2612.23196",
+   "pop": "BH",
+   "label": "4.6 Msun mass-gap BH candidate",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "63-day binary; a pair of rapidly rotating stars remains viable."
+  },
+  {
+   "date": "2026-12-14",
+   "arxiv": "2612.21716",
+   "pop": "NS",
+   "label": "17 priorities: 9 kept, 8 diluted",
+   "moves": [
+    {
+     "n": 9,
+     "from": null,
+     "to": "cand"
+    },
+    {
+     "n": 8,
+     "from": null,
+     "to": "ref"
+    }
+   ],
+   "note": "Tier 1: 4 mass-gap (2.7-3.1 Msun) and 5 NS-mass systems. All 8 Tier 2 priorities show photocentre dilution: proposed and shot down in the same paper."
+  },
+  {
+   "date": "2026-12-14",
+   "arxiv": "2612.22381",
+   "pop": "NS",
+   "label": "WD + NS: 17 strong, 10 likely double WDs",
+   "moves": [
+    {
+     "n": 15,
+     "from": null,
+     "to": "cand"
+    },
+    {
+     "n": 10,
+     "from": null,
+     "to": "ref"
+    }
+   ],
+   "note": "27 WD + NS candidates; the 2 DR3 candidates from 2611.36976 are confirmed, so 15 are new strong candidates."
+  },
+  {
+   "date": "2026-12-15",
+   "arxiv": "2612.24397",
+   "pop": "NS",
+   "label": "PSR B1259-63 weighed: 1.37 Msun",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "Gaia DR4 + VLBI + timing gives both masses."
+  },
+  {
+   "date": "2026-12-16",
+   "arxiv": "2612.25937",
+   "pop": "NS",
+   "label": "G8707: 2.2 Msun massive NS candidate",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "192-day eccentric orbit."
+  },
+  {
+   "date": "2026-12-16",
+   "arxiv": "2612.27051",
+   "pop": "NS",
+   "label": "HD 165353 again ('we reported it first, Dec 11')",
+   "moves": [],
+   "note": "Same object as Salina 1: an independent analysis that claims priority through a Zenodo post. Not counted twice."
+  },
+  {
+   "date": "2026-12-16",
+   "arxiv": "2612.27483",
+   "pop": "NS",
+   "label": "Ellipsoidal variables: 3 standout compact candidates",
+   "moves": [
+    {
+     "n": 3,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "From 6224 high-amplitude ellipsoidals (366 in the strictest cut); only the 3 highlighted systems are counted."
+  },
+  {
+   "date": "2026-12-17",
+   "arxiv": "2612.29017",
+   "pop": "NS",
+   "label": "LAMOST candidates: 7 with too little light",
+   "moves": [
+    {
+     "n": 7,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "47 joint orbits; 7 companions fainter than a main-sequence star of their mass (J061923: 2.47 Msun)."
+  },
+  {
+   "date": "2026-12-17",
+   "arxiv": "2612.29369",
+   "pop": "BH",
+   "label": "6 BHs the pipeline missed",
+   "moves": [
+    {
+     "n": 6,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Unseen companions > 5.4 Msun at 99%; one with e = 0.96 and one host with [Fe/H] ~ -3."
+  }
+ ]
 }

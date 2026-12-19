@@ -7,6 +7,11 @@
   const START = t(D.baseline.date);
   const lastDate = [...D.papers.map((p) => p.date), ...D.events.map((e) => e.date)].sort().pop();
   const END = t(lastDate) + 2 * DAY;
+  const DR4 = t("2026-12-02");
+  // Time before DR4 is on a log scale, log10(1 + days / TAU), so years spread out and the
+  // last weeks before the release stay compact; time after DR4 is linear.
+  const TAU = 365;
+  const LOGSPAN = Math.log10(1 + (DR4 - START) / DAY / TAU);
   const NS = "http://www.w3.org/2000/svg";
   const el = (tag, attrs = {}, parent) => {
     const n = document.createElementNS(NS, tag);
@@ -50,7 +55,13 @@
     const m = { l: 36, r: narrow ? 96 : 150, t: 12, b: narrow ? 30 : 46 };
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "" }, container);
-    const x = (ms) => m.l + ((ms - START) / (END - START)) * iw;
+    const preW = iw * (narrow ? 0.5 : 0.45), postW = iw - preW;
+    const x = (ms) => ms < DR4
+      ? m.l + preW * (1 - Math.log10(1 + (DR4 - ms) / DAY / TAU) / LOGSPAN)
+      : m.l + preW + ((ms - DR4) / (END - DR4)) * postW;
+    const xinv = (px) => px < m.l + preW
+      ? DR4 - (Math.pow(10, (1 - (px - m.l) / preW) * LOGSPAN) - 1) * TAU * DAY
+      : DR4 + ((px - m.l - preW) / postW) * (END - DR4);
     const maxV = Math.max(1, ...opts.points.flatMap((p) => opts.keys.map((k) => p[k.key])));
     let y, ticks;
     if (opts.log) {
@@ -68,15 +79,24 @@
       el("line", { x1: m.l, x2: m.l + iw, y1: y(v), y2: y(v), stroke: "var(--grid)", "stroke-width": 1 }, svg);
       el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = v;
     }
-    // x ticks: weekly
-    for (let ms = START; ms <= END; ms += (narrow ? 14 : 7) * DAY) {
+    // shade the log-time region before DR4
+    el("rect", { x: m.l, y: m.t, width: preW, height: ih, fill: "var(--text-secondary)", opacity: 0.06 }, svg);
+    el("text", { x: m.l + 4, y: m.t + 10 }, svg).textContent = narrow ? "log time" : "before DR4 (log time)";
+    // x ticks: years/months before DR4, then weekly dates after it
+    const tick = (ms, label) => {
       el("line", { x1: x(ms), x2: x(ms), y1: m.t + ih, y2: m.t + ih + 4, stroke: "var(--text-secondary)" }, svg);
-      el("text", { x: x(ms), y: m.t + ih + 18, "text-anchor": "middle" }, svg).textContent = fmt(ms);
+      el("text", { x: x(ms), y: m.t + ih + 18, "text-anchor": "middle" }, svg).textContent = label;
+    };
+    for (const yr of narrow ? [2020] : [2015, 2020, 2023, 2025, 2026]) {
+      const ms = t(`${yr}-01-01`);
+      if (ms >= START) tick(ms, String(yr));
     }
+    if (!narrow) tick(DR4, "2 Dec");
+    for (let ms = DR4 + (narrow ? 14 : 7) * DAY; ms <= END; ms += (narrow ? 14 : 7) * DAY) tick(ms, fmt(ms));
     // DR4 release marker
-    const rel = t("2026-12-02");
+    const rel = DR4;
     el("line", { x1: x(rel), x2: x(rel), y1: m.t, y2: m.t + ih, stroke: "var(--text-secondary)", "stroke-dasharray": "3 4", "stroke-width": 1 }, svg);
-    el("text", { x: x(rel) - 6, y: m.t + 10, "text-anchor": "end" }, svg).textContent = "DR4 release";
+    el("text", { x: x(rel) + 6, y: m.t + 10 }, svg).textContent = "DR4 release";
     // event ticks on the baseline
     const evDays = [...new Set((opts.events || []).map((e) => e.date))];
     if (!narrow) for (const d of evDays) el("circle", { cx: x(t(d) + DAY / 2), cy: m.t + ih + 32, r: 3, fill: "var(--text-secondary)" }, svg);
@@ -116,7 +136,14 @@
     hit.addEventListener("pointermove", (ev) => {
       const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
       const p = pt.matrixTransform(svg.getScreenCTM().inverse());
-      const ms = START + Math.floor(((p.x - m.l) / iw) * (END - START) / DAY) * DAY;
+      if (p.x < m.l || p.x > m.l + iw) return hide();
+      // snap to the nearest day with an event if one is within 8px (the log region is dense)
+      let ms = START + Math.floor((xinv(p.x) - START) / DAY) * DAY;
+      let best = 8;
+      for (const d of evDays) {
+        const dx = Math.abs(x(t(d) + DAY / 2) - p.x);
+        if (dx < best) { best = dx; ms = t(d); }
+      }
       if (ms < START || ms > END) return hide();
       const cx = x(ms + DAY / 2);
       cross.setAttribute("x1", cx); cross.setAttribute("x2", cx); cross.setAttribute("visibility", "visible");
@@ -129,7 +156,8 @@
       const day = new Date(ms).toISOString().slice(0, 10);
       const evs = (opts.events || []).filter((e) => e.date === day);
       const evHtml = evs.length ? `<div class="ev">${evs.map((e) => `<div>${esc(e.label)}</div>`).join("")}</div>` : "";
-      tip.innerHTML = `<div class="d">${fmt(ms)}</div>${rows}${evHtml}`;
+      const yr = new Date(ms).getUTCFullYear();
+      tip.innerHTML = `<div class="d">${fmt(ms)}${yr !== 2026 ? " " + yr : ""}</div>${rows}${evHtml}`;
       tip.style.display = "block";
       const box = container.getBoundingClientRect();
       const px = (cx / W) * box.width;
@@ -170,7 +198,7 @@
     const H = m.t + rows.length * rh + m.b, iw = W - m.l - m.r;
     const y0 = t("2014-01-01"), y1 = t("2027-01-01");
     const x = (ms) => m.l + ((ms - y0) / (y1 - y0)) * iw;
-    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "How long each black-hole impostor lasted" }, container);
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "How long each black hole impostor lasted" }, container);
     for (let yr = 2014; yr <= 2027; yr += narrow ? 4 : 2) {
       const ms = t(`${yr}-01-01`);
       el("line", { x1: x(ms), x2: x(ms), y1: m.t, y2: H - m.b, stroke: "var(--grid)" }, svg);

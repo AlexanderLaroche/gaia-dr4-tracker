@@ -1,16 +1,18 @@
 # Gaia DR4 Compact Object Tracker
 
-Static site (GitHub Pages from `main`, no build step) tracking black-hole (BH) and neutron-star (NS)
+Static site (GitHub Pages from `main`, no build step) tracking black hole (BH) and neutron star (NS)
 candidates from Gaia DR4 on arXiv: confirmed, uncertain and refuted, plus pre-DR4 BH impostors.
 
 ## Files
 - `data/papers.json`: every counted paper: `arxiv` (no version), `date` (first submission, YYYY-MM-DD), `title`, `authors`, `category`.
   Categories: `Discovery / catalogue`, `Follow-up / vetting`, `Theory & population`, `Methods`.
-- `data/events.json`: status changes. Each event has `date` (the paper's date), `arxiv` (must be in papers.json), `pop` (`BH` or `NS`),
+- `data/events.json`: status changes. Each event has `date` (the paper's date), `arxiv` (must be in papers.json, except pre-DR4 events, which add `who`), `pop` (`BH` or `NS`),
   `label` (short, plain), `moves` (list of `{n, from, to}`) and `note` (one or two sentences of what the paper found).
   States: `null` (not yet claimed), `cand` (uncertain), `conf` (confirmed / high-confidence), `ref` (refuted).
   An event with empty `moves` records a notable claim that changes no count (a rebuttal, a second paper on a known object).
 - `data/impostors.json`: pre-DR4 BH impostors (claimed as a BH, later refuted), with `claim`, `refuted` and `later` papers.
+  build_data.py adds each to the counts (claim: null -> cand; refutation: cand -> ref), so never add separate events for them.
+- The charts start in 2014: time before DR4 is drawn on a log scale, after DR4 linearly (`assets/chart.js`).
 - `scripts/fetch_arxiv.py [YYYY-MM-DD]`: prints arXiv papers since that date that are not yet in papers.json (it over-matches; judge each).
 - `scripts/build_data.py`: validates the data and writes `assets/data.js`, stamping the HTML pages with a version. Run it after any data change and commit the result.
 
@@ -29,3 +31,4 @@ candidates from Gaia DR4 on arXiv: confirmed, uncertain and refuted, plus pre-DR
 
 ## Writing
 Plain, short and neutral. Labels like "6 BHs the pipeline missed" or "Gaia BHOI-027 is not a BH (LAMOST)". No em dashes.
+- Write "black hole" and "neutron star" without hyphens, also as modifiers ("black hole candidates"). Paper titles stay as published.
