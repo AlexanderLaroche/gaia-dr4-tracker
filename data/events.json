@@ -89,7 +89,7 @@
      "to": "cand"
     }
    ],
-   "note": "Dark companions near 1.4 Msun around solar-type stars, validated with RVs. Ultramassive WDs or WD+WD pairs are not fully excluded. Our assumption: the 21 include Gaia NS1, so 20 are new here."
+   "note": "Dark companions near 1.4 Msun around solar-type stars, validated with RVs. Ultramassive WDs or WD+WD pairs are not fully excluded. Gaia NS1 is already counted from its own paper, so 20 are new here."
   },
   {
    "date": "2026-11-27",
