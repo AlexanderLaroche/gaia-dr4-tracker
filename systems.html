@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Status changes · Gaia DR4 Compact Object Tracker</title>
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="index.html">Gaia DR4 Compact Object Tracker</a>
-  <nav><a href="index.html">Graph</a><a href="systems.html" aria-current="page">Status changes</a><a href="papers.html">Papers</a></nav>
+  <nav><a href="index.html">Graph</a><a href="systems.html" aria-current="page">Status changes</a><a href="papers.html">Papers</a><a href="impostors.html">Impostors</a></nav>
 </div></header>
 <main><div class="wrap">
   <h1>Status changes</h1>
@@ -20,7 +20,7 @@
     <button type="button" data-f="all" aria-pressed="true">All</button>
     <button type="button" data-f="BH" aria-pressed="false">Black holes</button>
     <button type="button" data-f="NS" aria-pressed="false">Neutron stars</button>
-    <button type="button" data-f="ref" aria-pressed="false">Only knock-downs</button>
+    <button type="button" data-f="ref" aria-pressed="false">Only refutations</button>
   </div>
   <table>
     <thead><tr><th>Date</th><th>Type</th><th>What changed</th><th>Paper</th></tr></thead>
@@ -30,8 +30,8 @@
   <p id="baseline" class="muted"></p>
 </div></main>
 <footer><div class="wrap">Counts are read from arXiv abstracts by hand. Spotted a mistake? Edit <code>data/events.json</code>.</div></footer>
-<script src="assets/data.js?v=86ade5bb"></script>
-<script src="assets/chart.js?v=2"></script>
+<script src="assets/data.js?v=8aeb657e"></script>
+<script src="assets/chart.js?v=4"></script>
 <script>
 (function () {
   const D = window.DATA, { esc } = window.Tracker;

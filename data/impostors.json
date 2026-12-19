@@ -1,0 +1,310 @@
+{
+ "_readme": "Black-hole impostors: systems published as hosting a BH that later turned out not to. 'claim' is the first paper proposing a BH; 'refuted' is the first paper that knocked it down (its date sets the lifespan); 'later' lists further papers. Each paper has an arxiv id where one exists, otherwise a url. reason is one of: stripped, rotator, triple, orbit.",
+ "reasons": {
+  "stripped": "A donor that was recently stripped by mass transfer is puffed up and much more luminous than a normal star of its mass, so single-star tracks overestimate its mass and therefore the companion's.",
+  "rotator": "A rapidly rotating (often Be) companion has lines so broad that they hide, until spectral disentangling reveals them.",
+  "triple": "A third luminous star adds light and spectral lines that do not follow a binary orbit.",
+  "orbit": "The proposed orbit itself does not hold up."
+ },
+ "systems": [
+  {
+   "name": "MWC 656",
+   "reasons": [
+    "stripped"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2014-01-15",
+    "arxiv": "1401.3711",
+    "who": "Casares et al.",
+    "title": "A Be-type star with a black hole companion"
+   },
+   "refuted": {
+    "date": "2023-08-16",
+    "arxiv": "2308.08642",
+    "who": "Janssens et al.",
+    "title": "MWC 656 is unlikely to contain a black hole"
+   },
+   "later": [
+    {
+     "date": "2026-01-20",
+     "arxiv": "2601.14403",
+     "who": "Müller-Horn et al.",
+     "title": "Ultraviolet spectroscopy reveals a hot and luminous companion to the Be star+black hole candidate MWC 656"
+    },
+    {
+     "date": "2026-12-09",
+     "arxiv": "2612.15447",
+     "who": "Gandhi et al.",
+     "title": "The environment and nature of MWC 656 in Gaia DR4"
+    }
+   ],
+   "note": "Billed as the first Be + BH binary. Ultraviolet spectroscopy then revealed the companion to be a hot, compact stripped star."
+  },
+  {
+   "name": "LB-1",
+   "reasons": [
+    "stripped",
+    "rotator"
+   ],
+   "mass": "~70 Msun",
+   "claim": {
+    "date": "2019-11-27",
+    "arxiv": "1911.11989",
+    "who": "Liu et al.",
+    "title": "A wide star-black-hole binary system from radial-velocity measurements"
+   },
+   "refuted": {
+    "date": "2019-12-09",
+    "arxiv": "1912.04185",
+    "who": "El-Badry & Quataert",
+    "title": "Not so fast: LB-1 is unlikely to contain a 70 Msun black hole"
+   },
+   "later": [
+    {
+     "date": "2019-12-09",
+     "arxiv": "1912.04092",
+     "who": "Abdul-Masih et al.",
+     "title": "No signature of the orbital motion of a putative 70 solar mass black hole in LB-1"
+    },
+    {
+     "date": "2019-12-16",
+     "arxiv": "1912.07255",
+     "who": "Simón-Díaz et al.",
+     "title": "A detailed non-LTE analysis of LB-1: Revised parameters and surface abundances"
+    },
+    {
+     "date": "2020",
+     "url": "https://ui.adsabs.harvard.edu/search/q=author%3A%22Irrgang%2C%20A%22%20year%3A2020%20abs%3A%22LB-1%22",
+     "who": "Irrgang et al.",
+     "title": "A stripped helium star in the potential black hole binary LB-1 (ADS search)"
+    },
+    {
+     "date": "2020-04-27",
+     "arxiv": "2004.12882",
+     "who": "Shenar et al.",
+     "title": "The 'hidden' companion in LB-1 unveiled by spectral disentangling"
+    },
+    {
+     "date": "2020-06-22",
+     "arxiv": "2006.11974",
+     "who": "El-Badry & Quataert",
+     "title": "A stripped-companion origin for Be stars: clues from the putative black holes HR 6819 and LB-1"
+    },
+    {
+     "date": "2026-12-02",
+     "arxiv": "2612.04724",
+     "who": "Wen et al.",
+     "title": "Revisiting the Orbit and Companion Mass of LB-1 with Gaia DR4 Epoch Astrometry"
+    }
+   ],
+   "note": "A 70 Msun black hole at solar metallicity. Rebuttals appeared within 12 days; the system is a stripped star with a Be companion."
+  },
+  {
+   "name": "HR 6819",
+   "reasons": [
+    "stripped",
+    "rotator"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2020-05-06",
+    "arxiv": "2005.02541",
+    "who": "Rivinius et al.",
+    "title": "A naked-eye triple system with a nonaccreting black hole in the inner binary"
+   },
+   "refuted": {
+    "date": "2020-06-18",
+    "arxiv": "2006.10770",
+    "who": "Bodensteiner et al.",
+    "title": "Is HR 6819 a triple system containing a black hole? An alternative explanation"
+   },
+   "later": [
+    {
+     "date": "2020-06-22",
+     "arxiv": "2006.11974",
+     "who": "El-Badry & Quataert",
+     "title": "A stripped-companion origin for Be stars: clues from the putative black holes HR 6819 and LB-1"
+    },
+    {
+     "date": "2022-03-02",
+     "arxiv": "2203.01359",
+     "who": "Frost et al.",
+     "title": "HR 6819 is a binary system with no black hole"
+    }
+   ],
+   "note": "Announced as the nearest black hole, in a system visible to the naked eye. It is a stripped star with a Be companion."
+  },
+  {
+   "name": "V723 Mon (the \"Unicorn\")",
+   "reasons": [
+    "stripped"
+   ],
+   "mass": "~3 Msun",
+   "claim": {
+    "date": "2021-01-06",
+    "arxiv": "2101.02212",
+    "who": "Jayasinghe et al.",
+    "title": "A Unicorn in Monoceros: the 3 Msun dark companion to the bright, nearby red giant V723 Mon"
+   },
+   "refuted": {
+    "date": "2022-03-12",
+    "arxiv": "2203.06348",
+    "who": "El-Badry et al.",
+    "title": "Unicorns and Giraffes in the binary zoo: stripped giants with subgiant companions"
+   },
+   "later": [],
+   "note": "A mass-gap BH candidate. The red giant is stripped and the companion is a subgiant.",
+   "short": "V723 Mon (Unicorn)"
+  },
+  {
+   "name": "NGC 1850 BH1",
+   "reasons": [
+    "stripped"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2021-11-12",
+    "arxiv": "2111.06506",
+    "who": "Saracino et al.",
+    "title": "A black hole detected in the young massive LMC cluster NGC 1850"
+   },
+   "refuted": {
+    "date": "2021-11-15",
+    "arxiv": "2111.07925",
+    "who": "El-Badry & Burdge",
+    "title": "NGC 1850 BH1 is another stripped-star binary masquerading as a black hole"
+   },
+   "later": [
+    {
+     "date": "2021-11-30",
+     "arxiv": "2112.00015",
+     "who": "Stevance et al.",
+     "title": "To be or not to be a black hole: detailed binary population models as a sanity check"
+    }
+   ],
+   "note": "Rebutted three days after the claim."
+  },
+  {
+   "name": "NGC 2004#115",
+   "reasons": [
+    "triple"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2021-11-23",
+    "arxiv": "2111.12173",
+    "who": "Lennon et al.",
+    "title": "NGC2004#115: A triple system hosting a possible short period B+BH binary"
+   },
+   "refuted": {
+    "date": "2021-12-09",
+    "arxiv": "2112.05030",
+    "who": "El-Badry et al.",
+    "title": "NGC 2004 #115: a black hole imposter containing three luminous stars"
+   },
+   "later": [],
+   "note": "Three luminous stars and no black hole."
+  },
+  {
+   "name": "2M04123153+6738486 (the \"Giraffe\")",
+   "reasons": [
+    "stripped"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2022-01-26",
+    "arxiv": "2201.11131",
+    "who": "Jayasinghe et al.",
+    "title": "The \"Giraffe\": Discovery of a stripped red giant in an interacting binary with a ~2 Msun lower giant"
+   },
+   "refuted": {
+    "date": "2022-01-26",
+    "arxiv": "2201.11131",
+    "who": "Jayasinghe et al.",
+    "title": "The \"Giraffe\": Discovery of a stripped red giant in an interacting binary with a ~2 Msun lower giant"
+   },
+   "later": [
+    {
+     "date": "2022-03-12",
+     "arxiv": "2203.06348",
+     "who": "El-Badry et al.",
+     "title": "Unicorns and Giraffes in the binary zoo: stripped giants with subgiant companions"
+    }
+   ],
+   "note": "Picked up as a dark-companion candidate in a radial-velocity search; the discovery paper itself found a stripped red giant with a luminous companion.",
+   "short": "The Giraffe"
+  },
+  {
+   "name": "HD 96670",
+   "reasons": [
+    "stripped"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2022-11-08",
+    "arxiv": "2211.04518",
+    "who": "Gomez & Grindlay",
+    "title": "Optical Analysis and Modeling of HD96670, a new Black Hole X-ray Binary Candidate"
+   },
+   "refuted": {
+    "date": "2025-03-11",
+    "arxiv": "2503.08190",
+    "who": "Nazé et al.",
+    "title": "Another one (BH+OB pair) bites the dust"
+   },
+   "later": [
+    {
+     "date": "2026-12-02",
+     "arxiv": "2612.04200",
+     "who": "Işsever et al.",
+     "title": "The black hole impostor HD 96670 has a variable radio counterpart"
+    }
+   ],
+   "note": "An O star with an intermediate-mass stripped helium star; its colliding winds mimic a weakly accreting BH in X-rays and radio."
+  },
+  {
+   "name": "ALS 8814",
+   "reasons": [
+    "rotator",
+    "triple"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2025-05-29",
+    "arxiv": "2505.23151",
+    "who": "An et al.",
+    "title": "A Be star-black hole binary with a wide orbit from LAMOST time-domain survey"
+   },
+   "refuted": {
+    "date": "2025-09-01",
+    "arxiv": "2509.01545",
+    "who": "El-Badry et al.",
+    "title": "Complex spectral variability and hints of a luminous companion in the Be star + black hole binary candidate ALS 8814"
+   },
+   "later": [],
+   "note": "A Be + BH candidate with hints of a luminous companion, probably in a triple."
+  },
+  {
+   "name": "BE Lyncis",
+   "reasons": [
+    "orbit"
+   ],
+   "mass": "",
+   "claim": {
+    "date": "2026-01-19",
+    "arxiv": "2601.12999",
+    "who": "Niu et al.",
+    "title": "BE Lyncis: A Pulsating Star in the Most Eccentric Binary with a Massive Unseen Companion"
+   },
+   "refuted": {
+    "date": "2026-01-29",
+    "arxiv": "2601.22071",
+    "who": "Nagarajan et al.",
+    "title": "BE Lyncis is not a Black Hole Binary: Lessons From Gaia and Hipparcos Astrometry"
+   },
+   "later": [],
+   "note": "Orbit from delta Scuti pulsation timing; Hipparcos and Gaia astrometry rule it out. Lasted ten days."
+  }
+ ]
+}

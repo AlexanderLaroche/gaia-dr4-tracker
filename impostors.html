@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black-hole impostors · Gaia DR4 Compact Object Tracker</title>
+<link rel="stylesheet" href="assets/style.css?v=4">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Gaia DR4 Compact Object Tracker</a>
+  <nav><a href="index.html">Graph</a><a href="systems.html">Status changes</a><a href="papers.html">Papers</a><a href="impostors.html" aria-current="page">Impostors</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Black-hole impostors</h1>
+  <p class="lede">Before Gaia DR4, a string of systems were announced as hosting black holes and later shown not to.
+    Most were misread for one of three reasons, and one had the wrong orbit altogether.</p>
+  <div id="reasons"></div>
+
+  <section class="card">
+    <div class="card-head"><h3>From claim to refutation</h3></div>
+    <div class="legend"><span><span class="sw" style="background:var(--cand)"></span>Claimed as a BH</span><span><span class="sw" style="background:var(--ref)"></span>First refutation</span></div>
+    <div class="chart" id="life"></div>
+  </section>
+
+  <div id="list"></div>
+</div></main>
+<footer><div class="wrap">Edit <code>data/impostors.json</code> to add a system.</div></footer>
+<script src="assets/data.js?v=8aeb657e"></script>
+<script src="assets/chart.js?v=4"></script>
+<script>
+(function () {
+  const { lifespanChart, life, esc } = window.Tracker;
+  const I = window.DATA.impostors;
+  const LABEL = { stripped: "Stripped star", rotator: "Fast rotator", triple: "Triple", orbit: "Wrong orbit" };
+  document.getElementById("reasons").innerHTML = "<ul>" + Object.entries(I.reasons)
+    .map(([k, v]) => `<li><b>${LABEL[k]}.</b> ${esc(v)}</li>`).join("") + "</ul>";
+  const slug = (s) => s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  lifespanChart(document.getElementById("life"), I.systems, { href: (s) => "#" + slug(s) });
+  const link = (p) => {
+    const href = p.arxiv ? `https://arxiv.org/abs/${p.arxiv}` : p.url;
+    return `<li><span class="date">${esc(p.date)}</span> <a href="${esc(href)}">${esc(p.who)}</a>: ${esc(p.title)}</li>`;
+  };
+  const rows = I.systems.slice().sort((a, b) => a.claim.date.localeCompare(b.claim.date));
+  document.getElementById("list").innerHTML = rows.map((s) => `
+    <section class="card" id="${slug(s)}">
+      <div class="card-head"><h3>${esc(s.name)}</h3><span class="muted small">lasted ${life(s)}</span></div>
+      <div class="moves">${s.reasons.map((r) => `<span class="badge b-ref">${LABEL[r]}</span>`).join("")}${s.mass ? `<span class="badge b-new">claimed ${esc(s.mass)}</span>` : ""}</div>
+      <p class="small">${esc(s.note)}</p>
+      <ul class="refs small">
+        <li><b>Claimed:</b></li>${link(s.claim)}
+        <li><b>Refuted:</b></li>${s.refuted.arxiv === s.claim.arxiv ? "<li>Same paper.</li>" : link(s.refuted)}
+        ${s.later.length ? "<li><b>Further work:</b></li>" + s.later.map(link).join("") : ""}
+      </ul>
+    </section>`).join("");
+})();
+</script>
+</body>
+</html>

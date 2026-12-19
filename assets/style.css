@@ -104,3 +104,10 @@ details.table-view { margin-top: 6px; font-size: 13.5px; }
 details.table-view summary { cursor: pointer; color: var(--text-secondary); }
 details.table-view table { margin-top: 8px; font-size: 13px; }
 footer { border-top: 1px solid var(--border); padding: 18px 0 40px; color: var(--text-secondary); font-size: 13.5px; }
+
+ul.refs { list-style: none; padding: 0; margin: 6px 0 4px; }
+ul.refs li { margin: 2px 0; }
+ul.refs li b { display: inline-block; margin-top: 6px; }
+ul.refs .date { color: var(--text-secondary); font-variant-numeric: tabular-nums; margin-right: 4px; }
+#reasons ul { max-width: 780px; padding-left: 20px; margin: 0 0 20px; }
+#reasons li { margin: 4px 0; }

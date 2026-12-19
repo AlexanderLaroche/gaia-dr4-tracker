@@ -146,5 +146,52 @@
     return `<details class="table-view"><summary>Show as table</summary><table>${head}${rows}</table></details>`;
   }
 
-  window.Tracker = { stepChart, tableView, t, fmt, esc, START, END, DAY };
+
+  // How long each BH impostor survived: claim date -> first refutation.
+  function life(sys) {
+    const d = Math.round((t(sys.refuted.date) - t(sys.claim.date)) / DAY);
+    if (d === 0) return "same paper";
+    if (d < 60) return `${d} days`;
+    if (d < 730) return `${Math.round(d / 30.4)} months`;
+    return `${(d / 365.25).toFixed(1)} years`;
+  }
+  function lifespanChart(container, systems, opts = {}) {
+    if (!container._ro) {
+      container._ro = new ResizeObserver(() => {
+        if (Math.abs(container.clientWidth - container._w) > 4) lifespanChart(container, systems, opts);
+      });
+      container._ro.observe(container);
+    }
+    container._w = container.clientWidth;
+    container.innerHTML = "";
+    const W = Math.max(300, container.clientWidth || 960), narrow = W < 600;
+    const rows = systems.slice().sort((a, b) => t(a.claim.date) - t(b.claim.date));
+    const rh = 28, m = { l: narrow ? 104 : 190, r: narrow ? 76 : 100, t: 6, b: 26 };
+    const H = m.t + rows.length * rh + m.b, iw = W - m.l - m.r;
+    const y0 = t("2014-01-01"), y1 = t("2027-01-01");
+    const x = (ms) => m.l + ((ms - y0) / (y1 - y0)) * iw;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "How long each black-hole impostor lasted" }, container);
+    for (let yr = 2014; yr <= 2027; yr += narrow ? 4 : 2) {
+      const ms = t(`${yr}-01-01`);
+      el("line", { x1: x(ms), x2: x(ms), y1: m.t, y2: H - m.b, stroke: "var(--grid)" }, svg);
+      el("text", { x: x(ms), y: H - m.b + 16, "text-anchor": "middle" }, svg).textContent = yr;
+    }
+    rows.forEach((s, i) => {
+      const cy = m.t + i * rh + rh / 2;
+      const short = narrow ? (s.short || s.name).replace(/\s*\(.*\)/, "") : (s.short || s.name);
+      const lab = el("text", { x: m.l - 10, y: cy + 4, "text-anchor": "end", class: "end-label" }, svg);
+      lab.textContent = short;
+      const a = x(t(s.claim.date)), b = x(t(s.refuted.date));
+      el("line", { x1: a, x2: b, y1: cy, y2: cy, stroke: "var(--text-secondary)", "stroke-width": 2 }, svg);
+      el("circle", { cx: a, cy, r: 5, fill: "var(--cand)", stroke: "var(--surface-1)", "stroke-width": 2 }, svg);
+      el("circle", { cx: b, cy, r: 5, fill: "var(--ref)", stroke: "var(--surface-1)", "stroke-width": 2 }, svg);
+      el("text", { x: Math.max(a, b) + 10, y: cy + 4 }, svg).textContent = life(s);
+      const hit = el("rect", { x: 0, y: cy - rh / 2, width: W, height: rh, fill: "transparent" }, svg);
+      const title = el("title", {}, hit);
+      title.textContent = `${s.name}: claimed by ${s.claim.who} (${s.claim.date}), refuted by ${s.refuted.who} (${s.refuted.date})`;
+      if (opts.href) { hit.style.cursor = "pointer"; hit.addEventListener("click", () => (location.href = opts.href(s))); }
+    });
+  }
+
+  window.Tracker = { stepChart, lifespanChart, life, tableView, t, fmt, esc, START, END, DAY };
 })();

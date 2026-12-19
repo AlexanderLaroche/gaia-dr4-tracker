@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gaia DR4 Compact Object Tracker</title>
 <meta name="description" content="How many black holes and neutron stars has Gaia DR4 found? A running count of candidates, confirmations and retractions from arXiv.">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="index.html">Gaia DR4 Compact Object Tracker</a>
-  <nav><a href="index.html" aria-current="page">Graph</a><a href="systems.html">Status changes</a><a href="papers.html">Papers</a></nav>
+  <nav><a href="index.html" aria-current="page">Graph</a><a href="systems.html">Status changes</a><a href="papers.html">Papers</a><a href="impostors.html">Impostors</a></nav>
 </div></header>
 <main><div class="wrap">
   <h1>How many black holes has Gaia DR4 found? It depends on the day.</h1>
   <p class="lede">Gaia's fourth data release (2 December 2026) set off a flood of arXiv papers claiming,
     confirming and retracting dark companions. Each line below counts systems in one state.
-    A paper can add candidates, promote them to confirmed, or knock them down to refuted.
+    A paper can add candidates, promote them to confirmed, or refute them.
     Hover over a chart to see which papers moved the numbers on a given day.</p>
 
   <div class="tiles" id="tiles"></div>
@@ -47,6 +47,14 @@
     <div id="tbl-papers"></div>
   </section>
 
+  <section class="card">
+    <div class="card-head"><h3>Before DR4: black-hole impostors</h3><a class="small" href="impostors.html">All impostors and references →</a></div>
+    <p class="small muted" style="margin:4px 0 10px">Systems announced as black holes that turned out to be stripped stars, hidden fast rotators, triples or bad orbits.
+      Each row runs from the first claim to the first refutation.</p>
+    <div class="legend"><span><span class="sw" style="background:var(--cand)"></span>Claimed as a BH</span><span><span class="sw" style="background:var(--ref)"></span>First refutation</span></div>
+    <div class="chart" id="chart-impostors"></div>
+  </section>
+
   <h2>How the counting works</h2>
   <p><b>Confirmed / high-confidence</b>: the discovery paper calls it robust (e.g. the Gaia
     Collaboration's 26 dormant BHs), or a follow-up paper confirms the orbit or mass with independent data.
@@ -59,8 +67,8 @@
     <a href="papers.html">papers</a> page lists every paper counted in the bottom chart.</p>
 </div></main>
 <footer><div class="wrap" id="foot"></div></footer>
-<script src="assets/data.js?v=86ade5bb"></script>
-<script src="assets/chart.js?v=2"></script>
+<script src="assets/data.js?v=8aeb657e"></script>
+<script src="assets/chart.js?v=4"></script>
 <script>
 (function () {
   const { stepChart, tableView, t, START, END, DAY, esc } = window.Tracker;
@@ -80,8 +88,9 @@
     ["Confirmed black holes", lastBH.conf],
     ["Uncertain black holes", lastBH.cand],
     ["Neutron-star candidates", lastNS.cand + lastNS.conf],
-    ["Candidates later knocked down", retractions],
+    ["DR4 candidates later refuted", retractions],
     ["Papers counted", D.papers.length],
+    ["Pre-DR4 BH impostors", D.impostors.systems.length],
   ].map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
 
   legend("leg-bh"); legend("leg-ns");
@@ -112,6 +121,10 @@
   const PK = [{ key: "papers", label: "Papers", color: "var(--papers)" }];
   stepChart(document.getElementById("chart-papers"), { points: pts, keys: PK, events: paperEvents, height: 240, eventCaption: "new paper", aria: "Cumulative number of papers" });
   document.getElementById("tbl-papers").innerHTML = tableView(pts, PK);
+
+  window.Tracker.lifespanChart(document.getElementById("chart-impostors"), D.impostors.systems, {
+    href: (s) => "impostors.html#" + s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
+  });
 
   document.getElementById("foot").innerHTML =
     `Data from <a href="https://arxiv.org">arXiv</a>, last updated ${esc(D.papers[D.papers.length - 1].date)}. ` +
