@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Combine data/papers.json and data/events.json into assets/data.js.
+
+The site loads data.js as a script, so it also works when opened from disk.
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+papers = json.loads((ROOT / "data/papers.json").read_text())
+ev = json.loads((ROOT / "data/events.json").read_text())
+
+ids = {p["arxiv"] for p in papers}
+for e in ev["events"]:
+    assert e["arxiv"] in ids, f"event cites {e['arxiv']}, which is missing from papers.json"
+    assert e["pop"] in ("BH", "NS")
+    for m in e["moves"]:
+        assert m["from"] in (None, "cand", "conf", "ref") and m["to"] in ("cand", "conf", "ref")
+
+# Cumulative counts per population, one point per date with a change.
+series = {}
+for pop in ("BH", "NS"):
+    state = {k: ev["baseline"][pop][k] for k in ("conf", "cand", "ref")}
+    pts = [{"date": ev["baseline"]["date"], **state}]
+    for e in sorted((e for e in ev["events"] if e["pop"] == pop), key=lambda e: e["date"]):
+        for m in e["moves"]:
+            if m["from"]:
+                state[m["from"]] -= m["n"]
+            state[m["to"]] += m["n"]
+        assert min(state.values()) >= 0, f"negative count after {e['arxiv']}"
+        if pts[-1]["date"] == e["date"]:
+            pts[-1].update(state)
+        else:
+            pts.append({"date": e["date"], **state})
+    series[pop] = pts
+
+out = {"papers": papers, "events": ev["events"], "baseline": ev["baseline"], "series": series}
+(ROOT / "assets/data.js").write_text("window.DATA = " + json.dumps(out, ensure_ascii=False) + ";\n")
+for pop, pts in series.items():
+    print(pop, pts[-1])
+print(len(papers), "papers,", len(ev["events"]), "events")

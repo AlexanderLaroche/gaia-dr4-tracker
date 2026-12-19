@@ -1,0 +1,137 @@
+// Dependency-free SVG step charts for the DR4 compact-object tracker.
+(function () {
+  const D = window.DATA;
+  const DAY = 864e5;
+  const t = (s) => Date.parse(s + "T00:00:00Z");
+  const fmt = (ms) => new Date(ms).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  const START = t(D.baseline.date);
+  const lastDate = [...D.papers.map((p) => p.date), ...D.events.map((e) => e.date)].sort().pop();
+  const END = t(lastDate) + 2 * DAY;
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (tag, attrs = {}, parent) => {
+    const n = document.createElementNS(NS, tag);
+    for (const k in attrs) n.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(n);
+    return n;
+  };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  // Value of a step series at a given day: the last point on or before it.
+  function valueAt(points, key, ms) {
+    let v = 0;
+    for (const p of points) { if (t(p.date) <= ms) v = p[key]; else break; }
+    return v;
+  }
+
+  function niceMax(v) {
+    if (v <= 5) return 5;
+    const mag = Math.pow(10, Math.floor(Math.log10(v)));
+    for (const m of [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) if (m * mag >= v) return m * mag;
+  }
+
+  /**
+   * opts: { points, keys:[{key,label,color}], events:[...], log:boolean, eventsFor(ms) }
+   */
+  function stepChart(container, opts) {
+    container.innerHTML = "";
+    const W = 960, H = opts.height || 300, m = { l: 44, r: 150, t: 12, b: 46 };
+    const iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "" }, container);
+    const x = (ms) => m.l + ((ms - START) / (END - START)) * iw;
+    const maxV = Math.max(1, ...opts.points.flatMap((p) => opts.keys.map((k) => p[k.key])));
+    let y, ticks;
+    if (opts.log) {
+      const top = Math.pow(10, Math.ceil(Math.log10(maxV + 1)));
+      const f = (v) => Math.log10(v + 1) / Math.log10(top + 1);
+      y = (v) => m.t + ih - f(v) * ih;
+      ticks = [0, 1, 10, 100, 1000].filter((v) => v <= top);
+    } else {
+      const top = niceMax(maxV);
+      y = (v) => m.t + ih - (v / top) * ih;
+      ticks = [0, 0.25, 0.5, 0.75, 1].map((f) => Math.round(f * top));
+    }
+    // grid + y labels
+    for (const v of ticks) {
+      el("line", { x1: m.l, x2: m.l + iw, y1: y(v), y2: y(v), stroke: "var(--grid)", "stroke-width": 1 }, svg);
+      el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = v;
+    }
+    // x ticks: weekly
+    for (let ms = START; ms <= END; ms += 7 * DAY) {
+      el("line", { x1: x(ms), x2: x(ms), y1: m.t + ih, y2: m.t + ih + 4, stroke: "var(--text-secondary)" }, svg);
+      el("text", { x: x(ms), y: m.t + ih + 18, "text-anchor": "middle" }, svg).textContent = fmt(ms);
+    }
+    // DR4 release marker
+    const rel = t("2026-12-02");
+    el("line", { x1: x(rel), x2: x(rel), y1: m.t, y2: m.t + ih, stroke: "var(--text-secondary)", "stroke-dasharray": "3 4", "stroke-width": 1 }, svg);
+    el("text", { x: x(rel) - 6, y: m.t + 10, "text-anchor": "end" }, svg).textContent = "DR4 release";
+    // event ticks on the baseline
+    const evDays = [...new Set((opts.events || []).map((e) => e.date))];
+    for (const d of evDays) el("circle", { cx: x(t(d) + DAY / 2), cy: m.t + ih + 32, r: 3, fill: "var(--text-secondary)" }, svg);
+    if (evDays.length) el("text", { x: m.l + iw + 8, y: m.t + ih + 36 }, svg).textContent = opts.eventCaption || "count changed";
+
+    // step lines
+    const ends = [];
+    for (const k of opts.keys) {
+      let d = "";
+      opts.points.forEach((p, i) => {
+        const px = x(t(p.date)), py = y(p[k.key]);
+        d += i === 0 ? `M${px},${py}` : `H${px}V${py}`;
+      });
+      const last = opts.points[opts.points.length - 1];
+      d += `H${x(END)}`;
+      el("path", { d, fill: "none", stroke: k.color, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+      ends.push({ k, v: last[k.key], y: y(last[k.key]) });
+    }
+    // direct end labels, nudged apart
+    ends.sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 16) ends[i].y = ends[i - 1].y + 16;
+    for (const e of ends) {
+      el("circle", { cx: x(END), cy: y(e.v), r: 4, fill: e.k.color, stroke: "var(--surface-1)", "stroke-width": 2 }, svg);
+      const tx = el("text", { x: x(END) + 10, y: e.y + 4, class: "end-label" }, svg);
+      tx.textContent = `${e.v} ${e.k.label.toLowerCase()}`;
+    }
+
+    // hover layer
+    const tip = document.createElement("div");
+    tip.className = "tip";
+    container.appendChild(tip);
+    const cross = el("line", { y1: m.t, y2: m.t + ih, stroke: "var(--text-secondary)", "stroke-width": 1, visibility: "hidden" }, svg);
+    const dots = opts.keys.map((k) => el("circle", { r: 4, fill: k.color, stroke: "var(--surface-1)", "stroke-width": 2, visibility: "hidden" }, svg));
+    const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih + 40, fill: "transparent" }, svg);
+    const hide = () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dots.forEach((d) => d.setAttribute("visibility", "hidden")); };
+    hit.addEventListener("mouseleave", hide);
+    hit.addEventListener("mousemove", (ev) => {
+      const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+      const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+      const ms = START + Math.floor(((p.x - m.l) / iw) * (END - START) / DAY) * DAY;
+      if (ms < START || ms > END) return hide();
+      const cx = x(ms + DAY / 2);
+      cross.setAttribute("x1", cx); cross.setAttribute("x2", cx); cross.setAttribute("visibility", "visible");
+      let rows = "";
+      opts.keys.forEach((k, i) => {
+        const v = valueAt(opts.points, k.key, ms);
+        dots[i].setAttribute("cx", cx); dots[i].setAttribute("cy", y(v)); dots[i].setAttribute("visibility", "visible");
+        rows += `<div class="row"><span><span class="sw" style="background:${k.color}"></span> ${esc(k.label)}</span><b>${v}</b></div>`;
+      });
+      const day = new Date(ms).toISOString().slice(0, 10);
+      const evs = (opts.events || []).filter((e) => e.date === day);
+      const evHtml = evs.length ? `<div class="ev">${evs.map((e) => `<div>${esc(e.label)}</div>`).join("")}</div>` : "";
+      tip.innerHTML = `<div class="d">${fmt(ms)}</div>${rows}${evHtml}`;
+      tip.style.display = "block";
+      const box = container.getBoundingClientRect();
+      const px = (cx / W) * box.width;
+      tip.style.left = Math.min(px + 14, box.width - tip.offsetWidth - 4) + "px";
+      tip.style.top = "10px";
+      if (px + 14 + tip.offsetWidth > box.width) tip.style.left = Math.max(0, px - tip.offsetWidth - 14) + "px";
+    });
+  }
+
+  // Table view used under each chart.
+  function tableView(points, keys) {
+    const head = `<tr><th>Date</th>${keys.map((k) => `<th class="num">${esc(k.label)}</th>`).join("")}</tr>`;
+    const rows = points.map((p) => `<tr><td class="date">${p.date}</td>${keys.map((k) => `<td class="num">${p[k.key]}</td>`).join("")}</tr>`).join("");
+    return `<details class="table-view"><summary>Show as table</summary><table>${head}${rows}</table></details>`;
+  }
+
+  window.Tracker = { stepChart, tableView, t, fmt, esc, START, END, DAY };
+})();

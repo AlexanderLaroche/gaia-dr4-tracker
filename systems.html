@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status changes · Gaia DR4 Compact Object Tracker</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Gaia DR4 Compact Object Tracker</a>
+  <nav><a href="index.html">Graph</a><a href="systems.html" aria-current="page">Status changes</a><a href="papers.html">Papers</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Status changes</h1>
+  <p class="lede">Every paper that moved a count on the front page, in date order. A row can add new
+    candidates, promote them, or demote them. Rows with no badges are notable claims that did not change a count,
+    such as a rebuttal or a second paper on the same object.</p>
+  <div class="filters controls" role="group" aria-label="Filter">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="BH" aria-pressed="false">Black holes</button>
+    <button type="button" data-f="NS" aria-pressed="false">Neutron stars</button>
+    <button type="button" data-f="ref" aria-pressed="false">Only knock-downs</button>
+  </div>
+  <table>
+    <thead><tr><th>Date</th><th>Type</th><th>What changed</th><th>Paper</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <h2>Starting point</h2>
+  <p id="baseline" class="muted"></p>
+</div></main>
+<footer><div class="wrap">Counts are read from arXiv abstracts by hand. Spotted a mistake? Edit <code>data/events.json</code>.</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/chart.js"></script>
+<script>
+(function () {
+  const D = window.DATA, { esc } = window.Tracker;
+  const NAME = { conf: "confirmed", cand: "uncertain", ref: "refuted" };
+  const byId = Object.fromEntries(D.papers.map((p) => [p.arxiv, p]));
+  const badge = (s) => s ? `<span class="badge b-${s}">${NAME[s]}</span>` : `<span class="badge b-new">new</span>`;
+  const move = (m) => `<span class="moves"><b>${m.n}</b>&nbsp;${badge(m.from)} <span class="arrow">→</span> ${badge(m.to)}</span>`;
+  const cite = (id) => {
+    const p = byId[id];
+    const a = p.authors[0].trim() + (p.authors.length > 1 ? " et al." : "");
+    return `<a href="https://arxiv.org/abs/${id}">${esc(a)}</a><div class="small muted">arXiv:${id}</div>`;
+  };
+  function render(f) {
+    const evs = D.events.filter((e) =>
+      f === "all" ? true : f === "ref" ? e.moves.some((m) => m.to === "ref") : e.pop === f);
+    document.getElementById("rows").innerHTML = evs.map((e) => `
+      <tr>
+        <td class="date">${e.date}</td>
+        <td>${e.pop}</td>
+        <td><b>${esc(e.label)}</b>${e.moves.length ? `<div class="moves">${e.moves.map(move).join("")}</div>` : ""}
+          <div class="small muted">${esc(e.note)}</div></td>
+        <td>${cite(e.arxiv)}</td>
+      </tr>`).join("");
+    document.querySelectorAll("[data-f]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.f === f)));
+  }
+  document.querySelectorAll("[data-f]").forEach((b) => b.addEventListener("click", () => render(b.dataset.f)));
+  render("all");
+  const B = D.baseline;
+  document.getElementById("baseline").textContent =
+    `Counts start on ${B.date}. Black holes: ${B.BH.conf} confirmed (${B.BH.note}) Neutron stars: ${B.NS.note}`;
+})();
+</script>
+</body>
+</html>

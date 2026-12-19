@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaia DR4 Compact Object Tracker</title>
+<meta name="description" content="How many black holes and neutron stars has Gaia DR4 found? A running count of candidates, confirmations and retractions from arXiv.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Gaia DR4 Compact Object Tracker</a>
+  <nav><a href="index.html" aria-current="page">Graph</a><a href="systems.html">Status changes</a><a href="papers.html">Papers</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>How many black holes has Gaia DR4 found? It depends on the day.</h1>
+  <p class="lede">Gaia's fourth data release (2 December 2026) set off a flood of arXiv papers claiming,
+    confirming and retracting dark companions. Each line below counts systems in one state.
+    A paper can add candidates, promote them to confirmed, or knock them down to refuted.
+    Hover over a chart to see which papers moved the numbers on a given day.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card">
+    <div class="card-head"><h3>Black holes</h3></div>
+    <div class="legend" id="leg-bh"></div>
+    <div class="chart" id="chart-bh"></div>
+    <div id="tbl-bh"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h3>Neutron stars, mass-gap and other compact companions</h3>
+      <div class="controls" role="group" aria-label="Y-axis scale">
+        <button type="button" data-scale="lin" aria-pressed="false">Linear</button>
+        <button type="button" data-scale="log" aria-pressed="true">Log</button>
+      </div>
+    </div>
+    <div class="legend" id="leg-ns"></div>
+    <div class="chart" id="chart-ns"></div>
+    <div id="tbl-ns"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h3>Papers on DR4 black holes and neutron stars (cumulative)</h3></div>
+    <div class="chart" id="chart-papers"></div>
+    <div id="tbl-papers"></div>
+  </section>
+
+  <h2>How the counting works</h2>
+  <p><b>Confirmed / high-confidence</b>: the discovery paper calls it robust (e.g. the Gaia
+    Collaboration's 26 dormant BHs), or a follow-up paper confirms the orbit or mass with independent data.
+    <b>Uncertain</b>: a published candidate that has not been confirmed or killed yet.
+    <b>Refuted</b>: rejected by the Gaia pipeline itself, or by a later paper (luminous companion, wrong
+    orbit, stripped star, and so on). This also covers older BH claims (LB-1, MWC 656) that DR4 data argue against.</p>
+  <p>Counts are read off arXiv abstracts by hand, so treat them as approximate. Large lists, such as the
+    ~300 neutron-star candidates from the GAMS triage, can overlap with smaller ones. The
+    <a href="systems.html">status changes</a> page lists every move and its source, and the
+    <a href="papers.html">papers</a> page lists every paper counted in the bottom chart.</p>
+</div></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/chart.js"></script>
+<script>
+(function () {
+  const { stepChart, tableView, t, START, END, DAY, esc } = window.Tracker;
+  const D = window.DATA;
+  const KEYS = [
+    { key: "conf", label: "Confirmed", color: "var(--conf)" },
+    { key: "cand", label: "Uncertain", color: "var(--cand)" },
+    { key: "ref", label: "Refuted", color: "var(--ref)" },
+  ];
+  const legend = (id) => document.getElementById(id).innerHTML =
+    KEYS.map((k) => `<span><span class="sw" style="background:${k.color}"></span>${k.label}</span>`).join("");
+
+  const bh = D.series.BH, ns = D.series.NS;
+  const lastBH = bh[bh.length - 1], lastNS = ns[ns.length - 1];
+  const retractions = D.events.reduce((n, e) => n + e.moves.filter((m) => m.from && m.to === "ref").reduce((a, m) => a + m.n, 0), 0);
+  document.getElementById("tiles").innerHTML = [
+    ["Confirmed black holes", lastBH.conf],
+    ["Uncertain black holes", lastBH.cand],
+    ["Neutron-star candidates", lastNS.cand + lastNS.conf],
+    ["Candidates later knocked down", retractions],
+    ["Papers counted", D.papers.length],
+  ].map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+
+  legend("leg-bh"); legend("leg-ns");
+  const evBH = D.events.filter((e) => e.pop === "BH");
+  const evNS = D.events.filter((e) => e.pop === "NS");
+  stepChart(document.getElementById("chart-bh"), { points: bh, keys: KEYS, events: evBH, aria: "Black hole counts over time" });
+  document.getElementById("tbl-bh").innerHTML = tableView(bh, KEYS);
+
+  function drawNS(log) {
+    stepChart(document.getElementById("chart-ns"), { points: ns, keys: KEYS, events: evNS, log, aria: "Neutron star counts over time" });
+    document.querySelectorAll("[data-scale]").forEach((b) => b.setAttribute("aria-pressed", String((b.dataset.scale === "log") === log)));
+  }
+  document.querySelectorAll("[data-scale]").forEach((b) => b.addEventListener("click", () => drawNS(b.dataset.scale === "log")));
+  drawNS(true);
+  document.getElementById("tbl-ns").innerHTML = tableView(ns, KEYS);
+
+  // cumulative papers
+  const pts = [];
+  let n = 0;
+  for (let ms = START; ms < END - DAY; ms += DAY) {
+    const day = new Date(ms).toISOString().slice(0, 10);
+    const today = D.papers.filter((p) => p.date === day);
+    n += today.length;
+    if (!pts.length || today.length) pts.push({ date: day, papers: n });
+  }
+  const paperEvents = [];
+  for (const p of D.papers) paperEvents.push({ date: p.date, label: `${p.authors[0].trim()}${p.authors.length > 1 ? " et al." : ""}: ${p.title.length > 70 ? p.title.slice(0, 68) + "…" : p.title}` });
+  const PK = [{ key: "papers", label: "Papers", color: "var(--papers)" }];
+  stepChart(document.getElementById("chart-papers"), { points: pts, keys: PK, events: paperEvents, height: 240, eventCaption: "new paper", aria: "Cumulative number of papers" });
+  document.getElementById("tbl-papers").innerHTML = tableView(pts, PK);
+
+  document.getElementById("foot").innerHTML =
+    `Data from <a href="https://arxiv.org">arXiv</a>, last updated ${esc(D.papers[D.papers.length - 1].date)}. ` +
+    `Counts are hand-curated from abstracts; see <a href="systems.html">status changes</a> for sources.`;
+})();
+</script>
+</body>
+</html>
