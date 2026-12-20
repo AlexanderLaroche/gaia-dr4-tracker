@@ -211,28 +211,28 @@
    "reasons": [
     "stripped"
    ],
-   "mass": "",
+   "mass": "2-3 Msun",
    "claim": {
     "date": "2022-01-26",
     "arxiv": "2201.11131",
     "who": "Jayasinghe et al.",
-    "title": "The \"Giraffe\": Discovery of a stripped red giant in an interacting binary with a ~2 Msun lower giant"
+    "title": "The \"Giraffe\": Discovery of a 2-3 Msun dark companion to a stripped red giant (v1)"
    },
    "refuted": {
-    "date": "2022-01-26",
-    "arxiv": "2201.11131",
-    "who": "Jayasinghe et al.",
-    "title": "The \"Giraffe\": Discovery of a stripped red giant in an interacting binary with a ~2 Msun lower giant"
+    "date": "2022-03-12",
+    "arxiv": "2203.06348",
+    "who": "El-Badry et al.",
+    "title": "Unicorns and Giraffes in the binary zoo: stripped giants with subgiant companions"
    },
    "later": [
     {
-     "date": "2022-03-12",
-     "arxiv": "2203.06348",
-     "who": "El-Badry et al.",
-     "title": "Unicorns and Giraffes in the binary zoo: stripped giants with subgiant companions"
+     "date": "2022-04-16",
+     "arxiv": "2201.11131",
+     "who": "Jayasinghe et al. (v2)",
+     "title": "The \"Giraffe\": Discovery of a stripped red giant in an interacting binary with a ~2 Msun lower giant"
     }
    ],
-   "note": "Picked up as a dark-companion candidate in a radial-velocity search; the discovery paper itself found a stripped red giant with a luminous companion.",
+   "note": "Version 1 proposed a mass-gap black hole or heavy neutron star. Spectral disentangling then found a luminous subgiant companion, and version 2 of the discovery paper agreed.",
    "short": "The Giraffe"
   },
   {
