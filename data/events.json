@@ -235,6 +235,14 @@
    "note": "Four 'bronze' NS/BH lenses (1.9-4.9 Msun) kept; the rest of the 28 dark-remnant lenses are not retained."
   },
   {
+   "date": "2026-12-03",
+   "arxiv": "2612.06390",
+   "pop": "BH",
+   "label": "14 proposed black hole binaries refit with DR4",
+   "moves": [],
+   "note": "DR4 astrometry is consistent with Gaia BH1 to BH3 and lowers the V723 Mon companion to about 2.6 Msun when its light is allowed; most other systems are poorly constrained. No count changes."
+  },
+  {
    "date": "2026-12-05",
    "arxiv": "2612.09075",
    "pop": "NS",
