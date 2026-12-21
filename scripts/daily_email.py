@@ -64,17 +64,37 @@ def main():
                  "or the scheduled run failed: see https://claude.ai/code/routines"]
     body = "\n\n---\n\n".join(parts) + f"\n\n---\n\nCounts on main now:\n{counts()}\n\n{SITE}\n"
 
-    user, password, to = (os.environ.get(k) for k in ("MAIL_USERNAME", "MAIL_PASSWORD", "MAIL_TO"))
+    user, password, to = ((os.environ.get(k) or "").strip() for k in ("MAIL_USERNAME", "MAIL_PASSWORD", "MAIL_TO"))
+    password = "".join(password.split())  # app passwords are shown with spaces
     if not (user and password and to):
         print("Mail secrets not set; the email would be:\n\nSubject:", subject, "\n\n" + body)
         return
     msg = EmailMessage()
     msg["Subject"], msg["From"], msg["To"] = subject, user, to
     msg.set_content(body)
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
-        s.login(user, password)
-        s.send_message(msg)
-    print("Sent:", subject)
+    if "@" not in user:
+        raise SystemExit("MAIL_USERNAME must be the full Gmail address (name@gmail.com).")
+    if len(password) != 16:
+        print(f"Warning: MAIL_PASSWORD is {len(password)} characters; a Gmail app password is 16 letters.")
+    errors = []
+    for port in (465, 587):
+        try:
+            if port == 465:
+                s = smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30)
+            else:
+                s = smtplib.SMTP("smtp.gmail.com", 587, timeout=30)
+                s.starttls()
+            with s:
+                s.login(user, password)
+                s.send_message(msg)
+            print("Sent:", subject)
+            return
+        except smtplib.SMTPAuthenticationError as e:
+            raise SystemExit(f"Gmail refused the login ({e.smtp_code}): check MAIL_USERNAME and the app password.")
+        except (smtplib.SMTPException, OSError) as e:
+            errors.append(f"port {port}: {type(e).__name__}: {e}")
+    raise SystemExit("Could not send through Gmail. " + "; ".join(errors)
+                     + ". Usually the app password is wrong or was revoked: make a new one and set MAIL_PASSWORD again.")
 
 
 if __name__ == "__main__":
