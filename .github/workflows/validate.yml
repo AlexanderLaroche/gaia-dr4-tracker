@@ -1,0 +1,22 @@
+# Runs on every pull request to main. The daily update PR merges itself only
+# when this passes (auto-merge + branch protection on main).
+name: validate
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data and rebuild
+        run: |
+          python3 scripts/build_data.py
+          if [ -n "$(ls data/extract/*.json 2>/dev/null)" ]; then python3 scripts/build_systems.py; fi
+      - name: Generated files must be committed
+        run: git diff --exit-code -- assets/ '*.html' sitemap.xml data/systems.json

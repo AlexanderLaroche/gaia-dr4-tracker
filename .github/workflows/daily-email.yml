@@ -1,0 +1,24 @@
+# Emails a summary of the last day's tracker update every morning.
+# Needs repository secrets MAIL_USERNAME (a Gmail address), MAIL_PASSWORD
+# (a Gmail app password) and MAIL_TO (where to send it).
+name: daily-email
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 12:00 UTC = 7:00 Toronto (8:00 in summer)
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compose and send the summary
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python3 scripts/daily_email.py
