@@ -1,0 +1,30 @@
+{
+ "arxiv": "2612.24397",
+ "title": "Weighing a young pulsar and its Be companion with Gaia DR4, VLBI, and pulsar timing",
+ "source": "Abstract, Sect. 2 (DR4 id) and Table tab:solution (barycentric position at MJD 57000, timing period, derived masses) of the arXiv source. DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 claim-conf (PSR B1259-63). Matches the tracker event (1 NS null -> conf), but the same pulsar (PSR J1302-6350) is also counted in the 2612.20889 event (3 null -> conf), so the tracker counts it twice. The paper notes that Li et al. (arXiv 2612.15999, not on the tracker) independently analysed the same Gaia data first.",
+ "systems": [
+  {
+   "name": "PSR B1259-63 / LS 2883",
+   "pop": "NS",
+   "verdict": "claim-conf",
+   "gaia_dr3": "5862299960127967488",
+   "gaia_dr4": "5862299960127967488",
+   "ra": 195.698493129,
+   "dec": -63.8357311855,
+   "other_ids": [
+    "PSR J1302-6350",
+    "LS 2883",
+    "CPD-63 2495",
+    "TIC 439164152",
+    "TYC 8997-1597-1",
+    "2MASS J13024765-6350085"
+   ],
+   "m2": 1.37,
+   "m2_err": "+0.15/-0.14",
+   "period_d": 1236.724526,
+   "note": "Joint fit of Gaia DR4 epoch astrometry of LS 2883 and VLBI pulsar positions gives Mp = 1.37 Msun and M* = 13.8 Msun at 2.23 kpc."
+  }
+ ]
+}

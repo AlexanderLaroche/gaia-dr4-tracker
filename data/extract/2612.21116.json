@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.21116",
+ "title": "Gaia-BHOI-059: A Hot Young Star Orbiting a Probable 8.5-Solar-Mass Black Hole",
+ "source": "arXiv source (paper.tex, numbers.tex)",
+ "complete": true,
+ "count_check": "1 system, mention. Matches the tracker event (no moves): BHOI-059 stays a candidate (P(BH)=0.85-0.89, 0.24 with every sceptical choice).",
+ "systems": [
+  {
+   "name": "Gaia BHOI-059",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2232326539342829056",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 8.5,
+   "m2_err": "+0.7/-0.6",
+   "period_d": 141.57,
+   "note": "B6 V host; 12 HERMES spectra give an RV amplitude matching a dark companion, but the period rests on Gaia alone; stays a probable, unconfirmed BH (systematic +1.8/-0.5 Msun on M2)."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.05617",
+ "title": "A magnetic white dwarf merger product orbiting the nearest known black hole",
+ "source": "arXiv source of v1 (manuscript.tex, Table 2). v2 (7 Dec 2026) is a withdrawal: \"Temporarily withdrawn pending consultation with collaborators\".",
+ "complete": true,
+ "count_check": "1 system, claim-conf. Matches the tracker event (1 null -> conf). Flag: the latest arXiv version (v2, 7 Dec 2026) withdraws the paper, and the tracker has no event for this, while CLAUDE.md says the site does not list withdrawn papers. Gaia BH27 is not in the DR4 bh_two_body_orbit catalogue (it has only a single-star solution, RUWE 6.2); 2612.09854 cites it as the nearest BH.",
+ "systems": [
+  {
+   "name": "Gaia BH27",
+   "pop": "BH",
+   "verdict": "claim-conf",
+   "gaia_dr3": null,
+   "gaia_dr4": "4557629495620225792",
+   "ra": 264.28527987,
+   "dec": 24.33983412,
+   "other_ids": [],
+   "m2": 8.88,
+   "m2_err": "+0.26/-0.26",
+   "period_d": 5945.0,
+   "note": "16.3-yr orbit of a magnetic DQ white dwarf (1.1 Msun) at 129 pc from Gaia + 26 yr of ground astrometry; WD spin timing independently confirms the orbit (7.7 Msun from ground + timing alone). Coordinates J2017.5."
+  }
+ ]
+}

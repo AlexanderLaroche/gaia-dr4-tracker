@@ -1,0 +1,461 @@
+{
+ "arxiv": "2612.22381",
+ "title": "Identification of 1 white dwarf -- black hole and 27 white dwarf -- neutron star binary candidates in Gaia DR4",
+ "source": "Table tab:candidates (WD fits, orbits, companion masses) and Appendix Table A.1 (names, DR4 source_ids, positions) of the arXiv source; strong/weak split from Section \"WD + NS candidates\".",
+ "complete": true,
+ "count_check": "17 strong WD + NS candidates: 15 claim-cand NS plus 2 mention NS (ids 53 and 122 = the DR3 candidates of 2611.36976); 10 reject-same-paper NS (likely double WDs: ids 60, 133, 146, 162, 172, 221, 239, 347, 361, 477); 1 mention BH (id 52 = Gaia BH21). Matches the event (NS 15 null->cand, 10 null->ref). The paper's 10 \"more likely double WD\" systems are inferred as the 27 minus the 17 named strong ones (id 172 has no mass fit). The 32 OrbitalAlternative solutions (Table A.2) are not listed. Note: the BH21 mass is 10.50 +/- 0.80 Msun in the table and 10.45 +/- 0.81 in the text.",
+ "systems": [
+  {
+   "name": "WDJ002434.69+041311.50",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2548947538376055808",
+   "ra": 6.144867,
+   "dec": 4.220322,
+   "other_ids": [
+    "2612.22381 id 14"
+   ],
+   "m2": 1.3,
+   "m2_err": "+0.12/-0.12",
+   "period_d": 1014.7,
+   "note": "Strong WD + NS candidate; WD mass 0.94 Msun."
+  },
+  {
+   "name": "WDJ004025.89+305718.20",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2858635674218727552",
+   "ra": 10.107721,
+   "dec": 30.954918,
+   "other_ids": [
+    "2612.22381 id 19"
+   ],
+   "m2": 1.38,
+   "m2_err": "+0.30/-0.30",
+   "period_d": 680.9,
+   "note": "Strong WD + NS candidate; WD mass 0.57 Msun."
+  },
+  {
+   "name": "WDJ020915.51+380425.92",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "332248057157474176",
+   "gaia_dr4": "332248057157474176",
+   "ra": 32.314604,
+   "dec": 38.073705,
+   "other_ids": [
+    "2612.22381 id 53",
+    "2611.36976 id 3"
+   ],
+   "m2": 1.29,
+   "m2_err": "+0.02/-0.02",
+   "period_d": 274.3,
+   "note": "Strong WD + NS candidate; WD mass 0.67 Msun. Recovers the DR3 candidate of 2611.36976 (paper calls it a confirmation); the tracker keeps it as uncertain, so no new count."
+  },
+  {
+   "name": "WDJ021959.94+034237.27",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2514890646742095872",
+   "ra": 34.99969,
+   "dec": 3.71027,
+   "other_ids": [
+    "2612.22381 id 57"
+   ],
+   "m2": 1.36,
+   "m2_err": "+0.28/-0.28",
+   "period_d": 1519.5,
+   "note": "Strong WD + NS candidate; WD mass 0.52 Msun."
+  },
+  {
+   "name": "WDJ060042.75-293041.36",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "2909342818326298112",
+   "gaia_dr4": "2909342818326298112",
+   "ra": 90.177935,
+   "dec": -29.511671,
+   "other_ids": [
+    "2612.22381 id 122",
+    "2611.36976 id 10"
+   ],
+   "m2": 1.49,
+   "m2_err": "+0.03/-0.03",
+   "period_d": 920.8,
+   "note": "Strong WD + NS candidate; WD mass 0.8 Msun. Recovers the DR3 candidate of 2611.36976 (paper calls it a confirmation); the tracker keeps it as uncertain, so no new count."
+  },
+  {
+   "name": "WDJ083938.29-525145.90",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5318560124080300544",
+   "ra": 129.909067,
+   "dec": -52.862519,
+   "other_ids": [
+    "2612.22381 id 178"
+   ],
+   "m2": 1.19,
+   "m2_err": "+0.13/-0.13",
+   "period_d": 1607.7,
+   "note": "Strong WD + NS candidate; WD mass 0.8 Msun."
+  },
+  {
+   "name": "WDJ103912.88+173913.08",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3985781052856829440",
+   "ra": 159.804039,
+   "dec": 17.653766,
+   "other_ids": [
+    "2612.22381 id 213"
+   ],
+   "m2": 1.64,
+   "m2_err": "+0.22/-0.22",
+   "period_d": 719.5,
+   "note": "Strong WD + NS candidate; WD mass 0.4 Msun."
+  },
+  {
+   "name": "WDJ122903.78-555557.40",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "6072725418843217664",
+   "ra": 187.265042,
+   "dec": -55.932604,
+   "other_ids": [
+    "2612.22381 id 244"
+   ],
+   "m2": 1.13,
+   "m2_err": "+0.15/-0.15",
+   "period_d": 234.6,
+   "note": "Strong WD + NS candidate; WD mass 0.89 Msun."
+  },
+  {
+   "name": "WDJ161239.12+091548.77",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4453059858143432960",
+   "ra": 243.16291,
+   "dec": 9.263529,
+   "other_ids": [
+    "2612.22381 id 305"
+   ],
+   "m2": 1.29,
+   "m2_err": "+0.18/-0.18",
+   "period_d": 2036.5,
+   "note": "Strong WD + NS candidate; WD mass 0.55 Msun."
+  },
+  {
+   "name": "WDJ161520.88-641426.62",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5828832612883219200",
+   "ra": 243.836838,
+   "dec": -64.240674,
+   "other_ids": [
+    "2612.22381 id 307"
+   ],
+   "m2": 1.2,
+   "m2_err": "+0.22/-0.22",
+   "period_d": 286.3,
+   "note": "Strong WD + NS candidate; WD mass 1.02 Msun."
+  },
+  {
+   "name": "WDJ180709.40-702543.32",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "6432302833928230912",
+   "ra": 271.789139,
+   "dec": -70.428741,
+   "other_ids": [
+    "2612.22381 id 343"
+   ],
+   "m2": 1.43,
+   "m2_err": "+0.44/-0.44",
+   "period_d": 899.0,
+   "note": "Strong WD + NS candidate; WD mass 0.55 Msun."
+  },
+  {
+   "name": "WDJ183527.59+100717.01",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4480561186576873856",
+   "ra": 278.864993,
+   "dec": 10.121477,
+   "other_ids": [
+    "2612.22381 id 353"
+   ],
+   "m2": 1.55,
+   "m2_err": "+0.14/-0.14",
+   "period_d": 245.7,
+   "note": "Strong WD + NS candidate; WD mass 1.0 Msun."
+  },
+  {
+   "name": "WDJ202107.06-404225.35",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "6680502220800907904",
+   "ra": 305.279493,
+   "dec": -40.707354,
+   "other_ids": [
+    "2612.22381 id 396"
+   ],
+   "m2": 1.14,
+   "m2_err": "+0.22/-0.22",
+   "period_d": 1317.4,
+   "note": "Strong WD + NS candidate; WD mass 0.72 Msun."
+  },
+  {
+   "name": "WDJ113841.85-241423.43",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3539865659716746240",
+   "ra": 174.674227,
+   "dec": -24.239848,
+   "other_ids": [
+    "2612.22381 id 231"
+   ],
+   "m2": 1.17,
+   "m2_err": "+0.29/-0.29",
+   "period_d": 2365.8,
+   "note": "Strong WD + NS candidate; WD mass 0.8 Msun. Lower orbital significance (7-10)."
+  },
+  {
+   "name": "WDJ210552.18-471822.94",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "6480059498710590208",
+   "ra": 316.467866,
+   "dec": -47.306555,
+   "other_ids": [
+    "2612.22381 id 421"
+   ],
+   "m2": 1.56,
+   "m2_err": "+0.54/-0.54",
+   "period_d": 1672.2,
+   "note": "Strong WD + NS candidate; WD mass 0.69 Msun. Lower orbital significance (7-10). Poorly constrained WD fit; best fit gives 1.56 Msun companion."
+  },
+  {
+   "name": "WDJ235717.94+394738.61",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2882030708973014016",
+   "ra": 359.325047,
+   "dec": 39.793961,
+   "other_ids": [
+    "2612.22381 id 480"
+   ],
+   "m2": 1.41,
+   "m2_err": "+0.37/-0.37",
+   "period_d": 272.3,
+   "note": "Strong WD + NS candidate; WD mass 0.75 Msun. Lower orbital significance (7-10)."
+  },
+  {
+   "name": "Gaia DR4 3431656505612377856",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3431656505612377856",
+   "ra": 90.147366,
+   "dec": 29.248578,
+   "other_ids": [
+    "2612.22381 id 121"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 951.4,
+   "note": "Strong WD + NS candidate on A2 = 0.95; very cool WD (<4500 K), mass not fitted."
+  },
+  {
+   "name": "WDJ023108.93-634609.34",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "4700190279192315520",
+   "ra": 37.787381,
+   "dec": -63.769151,
+   "other_ids": [
+    "2612.22381 id 60"
+   ],
+   "m2": 0.9,
+   "m2_err": "+0.13/-0.13",
+   "period_d": 408.6,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.49 Msun."
+  },
+  {
+   "name": "WDJ062716.80+042434.55",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "3131252091902025856",
+   "ra": 96.819994,
+   "dec": 4.409559,
+   "other_ids": [
+    "2612.22381 id 133"
+   ],
+   "m2": 0.97,
+   "m2_err": "+0.15/-0.15",
+   "period_d": 1140.8,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.55 Msun."
+  },
+  {
+   "name": "WDJ081902.05+355935.11",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "904448889095016704",
+   "ra": 124.758273,
+   "dec": 35.992909,
+   "other_ids": [
+    "2612.22381 id 172"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 338.3,
+   "note": "In the WD + NS A2 range but photometry unreliable, no WD fit; not among the 17 strong candidates (counted with the likely double WDs)."
+  },
+  {
+   "name": "WDJ110134.70-401502.48",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "5390582185849093248",
+   "ra": 165.394589,
+   "dec": -40.250723,
+   "other_ids": [
+    "2612.22381 id 221"
+   ],
+   "m2": 1.1,
+   "m2_err": "+0.12/-0.12",
+   "period_d": 1056.9,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.43 Msun."
+  },
+  {
+   "name": "WDJ121754.98+040321.35",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "3893966162580541184",
+   "ra": 184.478859,
+   "dec": 4.055618,
+   "other_ids": [
+    "2612.22381 id 239"
+   ],
+   "m2": 0.88,
+   "m2_err": "+0.05/-0.05",
+   "period_d": 818.7,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.35 Msun."
+  },
+  {
+   "name": "WDJ181519.65+302306.75",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "4590223899350200064",
+   "ra": 273.831716,
+   "dec": 30.385088,
+   "other_ids": [
+    "2612.22381 id 347"
+   ],
+   "m2": 0.97,
+   "m2_err": "+0.16/-0.16",
+   "period_d": 584.8,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.4 Msun."
+  },
+  {
+   "name": "WDJ185807.80-701322.31",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": "6421088124566374912",
+   "gaia_dr4": "6421088124566374912",
+   "ra": 284.532479,
+   "dec": -70.223147,
+   "other_ids": [
+    "2612.22381 id 361",
+    "2611.36976 id 27"
+   ],
+   "m2": 0.9,
+   "m2_err": "+0.03/-0.03",
+   "period_d": 929.3,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.35 Msun. Same system as 2611.36976 id 27 (WD + massive WD there)."
+  },
+  {
+   "name": "WDJ234817.90+164717.14",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "2771962413847257728",
+   "ra": 357.074451,
+   "dec": 16.788113,
+   "other_ids": [
+    "2612.22381 id 477"
+   ],
+   "m2": 1.07,
+   "m2_err": "+0.12/-0.12",
+   "period_d": 566.9,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.4 Msun."
+  },
+  {
+   "name": "WDJ065911.55+623902.35",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "1099393086678887680",
+   "ra": 104.798049,
+   "dec": 62.650622,
+   "other_ids": [
+    "2612.22381 id 146"
+   ],
+   "m2": 0.88,
+   "m2_err": "+0.17/-0.17",
+   "period_d": 85.0,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.42 Msun. Lower orbital significance (7-10)."
+  },
+  {
+   "name": "WDJ075526.83-065359.18",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "3043145893001697024",
+   "ra": 118.861791,
+   "dec": -6.899864,
+   "other_ids": [
+    "2612.22381 id 162"
+   ],
+   "m2": 0.93,
+   "m2_err": "+0.26/-0.26",
+   "period_d": 927.1,
+   "note": "In the WD + NS A2 range but the inferred companion mass places it in the group the paper reads as likely double WDs; WD mass 0.43 Msun. Lower orbital significance (7-10)."
+  },
+  {
+   "name": "WDJ020835.48-372232.67",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4967649197068254080",
+   "ra": 32.14816,
+   "dec": -37.375847,
+   "other_ids": [
+    "2612.22381 id 52",
+    "Gaia BH21"
+   ],
+   "m2": 10.5,
+   "m2_err": "+0.80/-0.80",
+   "period_d": 172.8,
+   "note": "Clear WD + BH system (A2 = 2.15), already reported by the Gaia collaboration as Gaia BH21; BH mass 10.5 +/- 0.8 Msun, WD mass 0.33 Msun."
+  }
+ ]
+}

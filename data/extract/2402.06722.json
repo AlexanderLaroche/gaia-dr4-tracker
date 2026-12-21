@@ -1,0 +1,27 @@
+{
+ "arxiv": "2402.06722",
+ "title": "A 1.9 solar-mass neutron star candidate in a 2-year orbit",
+ "source": "Abstract, Sect. 1 (DR3 source id) and Tables tab:star / tab:system (Gaia + RVs, inflated-error fit) of the arXiv source. DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 claim-cand (Gaia NS1). Matches the tracker event (1 NS null -> cand). The paper calls it a candidate: a close pair of massive white dwarfs is disfavoured but not excluded.",
+ "systems": [
+  {
+   "name": "Gaia NS1",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "6328149636482597888",
+   "gaia_dr4": "6328149636482597888",
+   "ra": 218.0862,
+   "dec": -10.36635,
+   "other_ids": [
+    "J1432-1021",
+    "TIC 23750040",
+    "2MASS J14322069-1021572"
+   ],
+   "m2": 1.9,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 730.8,
+   "note": "Metal-poor halo turnoff star with a 1.90 Msun dark companion in a 731 d orbit; most likely a massive neutron star."
+  }
+ ]
+}

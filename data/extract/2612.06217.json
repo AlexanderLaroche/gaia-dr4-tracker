@@ -1,0 +1,436 @@
+{
+ "arxiv": "2612.06217",
+ "title": "Microlensing black holes from Gaia Data Release 4",
+ "source": "Table tab:posterior (nested-sampling results for the 28 dark-remnant lens candidates) and Sections on golden/silver/bronze samples of the arXiv source; event numbers, DR4 source_ids and positions matched to 2612.04044 by DR4 source_id.",
+ "complete": true,
+ "count_check": "Listed: 1 confirm (BH, 0826); 3 silver (BH, mention) and 4 bronze (NS, mention) kept as candidates; 20 refute (not retained). By 2612.04044 group: BH pool (11) = 1 confirmed + 2 kept (0263, 0559 bronze) + 8 dropped (0148, 0371, 0664, 0760, 0851, 0866, 0961, 1052); NS pool (17) = 5 kept (silver 0323, 0521, 0648; bronze 0356, 0555) + 9 dropped (0098, 0193, 0352, 0369, 0418, 0665, 0759, 0804, 0858) + 3 not analysed in this paper (0195, 0546, 0981; omitted here). events.json has BH 1 cand->conf + 7 cand->ref and NS 13 cand->ref: the total dropped (20) matches only if the 3 unanalysed NS lenses count as dropped, but the split differs (8 BH and 12 NS by object; the event assumed the silver lenses came from the BH group, while all 3 are NS-mass lenses in 2612.04044). The paper's 28 also include 3 brown-dwarf-mass lenses from 2612.04044 (0002 Navysia 0.70, 0021 Kalmysia 0.056, 0038 Camazosia 0.126 Msun here), not listed. Note: the text calls the 0559 lens both Erebysia and Ereshkysia; the table (used here) gives Ereshkysia = source 5866151549352731648 (0664).",
+ "systems": [
+  {
+   "name": "GaiaDR4-ULENS-0826",
+   "pop": "BH",
+   "verdict": "confirm",
+   "gaia_dr3": null,
+   "gaia_dr4": "4511290951726598656",
+   "ra": 281.488208,
+   "dec": 16.966809,
+   "other_ids": [
+    "GaiaDR4-ULENS-0826L",
+    "Izanamisia",
+    "GaiaDR3-ULENS-197"
+   ],
+   "m2": 5.44,
+   "m2_err": "+0.82/-0.70",
+   "period_d": null,
+   "note": "Golden sample: joint photometry + astrometry fit gives an isolated black hole of 5.44 Msun at 1.51 kpc; dark-lens tests pass."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0648",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5968055622725412736",
+   "ra": 252.37515,
+   "dec": -41.769163,
+   "other_ids": [
+    "GaiaDR4-ULENS-0648L",
+    "Acherysia"
+   ],
+   "m2": 13.1,
+   "m2_err": "+23.6/-8.1",
+   "period_d": null,
+   "note": "Silver sample: strong black hole candidate (13.1 Msun, wide interval); kept as a candidate. Was a NS-mass lens (1.77 Msun) in 2612.04044."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0323",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4055680099471023616",
+   "ra": 268.504058,
+   "dec": -31.367985,
+   "other_ids": [
+    "GaiaDR4-ULENS-0323L",
+    "Velysia",
+    "OGLE-BLG-ELL-010538 (source star)"
+   ],
+   "m2": 12.6,
+   "m2_err": "+8.4/-4.0",
+   "period_d": null,
+   "note": "Silver sample: strong black hole candidate (12.6 Msun, wide interval); kept as a candidate. Was a NS-mass lens (2.75 Msun) in 2612.04044."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0521",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5254312773454650880",
+   "ra": 158.722767,
+   "dec": -60.867996,
+   "other_ids": [
+    "GaiaDR4-ULENS-0521L",
+    "Anubysia"
+   ],
+   "m2": 8.5,
+   "m2_err": "+10.3/-2.9",
+   "period_d": null,
+   "note": "Silver sample: strong black hole candidate (8.5 Msun, wide interval); kept as a candidate. Was a NS-mass lens (1.56 Msun) in 2612.04044."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0356",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5958235373313851904",
+   "ra": 267.189971,
+   "dec": -39.150306,
+   "other_ids": [
+    "GaiaDR4-ULENS-0356L",
+    "Nyxia"
+   ],
+   "m2": 4.9,
+   "m2_err": "+8.0/-2.2",
+   "period_d": null,
+   "note": "Bronze sample: 4.9 Msun, consistent with a black hole or neutron star lens; astrometry flagged as possibly contaminated; kept as a candidate. Was in the NS group of 2612.04044."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0263",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1863548552693642496",
+   "ra": 309.034112,
+   "dec": 32.7209,
+   "other_ids": [
+    "GaiaDR4-ULENS-0263L",
+    "Arawnisia"
+   ],
+   "m2": 4.3,
+   "m2_err": "+5.2/-1.4",
+   "period_d": null,
+   "note": "Bronze sample: 4.3 Msun, consistent with a black hole or neutron star lens; astrometry flagged as possibly contaminated; kept as a candidate. Was in the BH group of 2612.04044."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0555",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4056592213195572736",
+   "ra": 268.750417,
+   "dec": -29.068752,
+   "other_ids": [
+    "GaiaDR4-ULENS-0555L",
+    "Asphodelysia"
+   ],
+   "m2": 2.59,
+   "m2_err": "+0.45/-0.38",
+   "period_d": null,
+   "note": "Bronze sample: 2.59 Msun, consistent with a black hole or neutron star lens; astrometry flagged as possibly contaminated; kept as a candidate. Was in the NS group of 2612.04044."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0559",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5864390372320262144",
+   "ra": 207.509004,
+   "dec": -63.457698,
+   "other_ids": [
+    "GaiaDR4-ULENS-0559L",
+    "Erebysia"
+   ],
+   "m2": 1.86,
+   "m2_err": "+0.39/-0.37",
+   "period_d": null,
+   "note": "Bronze sample: 1.86 Msun, consistent with a black hole or neutron star lens; astrometry flagged as possibly contaminated; kept as a candidate. Was in the BH group of 2612.04044."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0664",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "5866151549352731648",
+   "ra": 211.216596,
+   "dec": -62.195657,
+   "other_ids": [
+    "GaiaDR4-ULENS-0664L",
+    "Ereshkysia"
+   ],
+   "m2": 5.5,
+   "m2_err": "+9.8/-3.3",
+   "period_d": null,
+   "note": "Not retained: theta_E consistent with zero, so the lens nature cannot be determined (median 5.5 Msun). Our assumption (as in events.json): counted as dropped."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0961",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "6727552728557265536",
+   "ra": 273.329946,
+   "dec": -39.138893,
+   "other_ids": [
+    "GaiaDR4-ULENS-0961L",
+    "Osirysia"
+   ],
+   "m2": 2.7,
+   "m2_err": "+8.2/-2.0",
+   "period_d": null,
+   "note": "Not retained: theta_E consistent with zero, so the lens nature cannot be determined (median 2.7 Msun). Our assumption (as in events.json): counted as dropped."
+  },
+  {
+   "name": "GaiaDR4-ULENS-1052",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "5961538886031060480",
+   "ra": 266.057392,
+   "dec": -38.181548,
+   "other_ids": [
+    "GaiaDR4-ULENS-1052L",
+    "Hadysia"
+   ],
+   "m2": 2.4,
+   "m2_err": "+8.9/-1.7",
+   "period_d": null,
+   "note": "Not retained: theta_E consistent with zero, so the lens nature cannot be determined (median 2.4 Msun). Our assumption (as in events.json): counted as dropped."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0759",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4090441747947769856",
+   "ra": 274.7962,
+   "dec": -22.677464,
+   "other_ids": [
+    "GaiaDR4-ULENS-0759L",
+    "Balorysia"
+   ],
+   "m2": 1.84,
+   "m2_err": "+0.36/-0.28",
+   "period_d": null,
+   "note": "Not retained: mass 1.84 Msun is consistent with a neutron star, but the astrometry is from the SEAPipe secondary-source pipeline (blended), so theta_E is not directly interpretable. Our assumption (as in events.json): counted as dropped."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0665",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "6733269879761239168",
+   "ra": 277.675854,
+   "dec": -37.071348,
+   "other_ids": [
+    "GaiaDR4-ULENS-0665L",
+    "Duatysia"
+   ],
+   "m2": 0.84,
+   "m2_err": "+0.32/-0.34",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.84 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0352",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4102914637914720128",
+   "ra": 278.504417,
+   "dec": -15.875873,
+   "other_ids": [
+    "GaiaDR4-ULENS-0352L",
+    "Itzpapalosia"
+   ],
+   "m2": 0.83,
+   "m2_err": "+0.47/-0.39",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.83 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0858",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "5877397384329104896",
+   "ra": 221.574108,
+   "dec": -61.89663,
+   "other_ids": [
+    "GaiaDR4-ULENS-0858L",
+    "Lethysia"
+   ],
+   "m2": 0.77,
+   "m2_err": "+0.34/-0.37",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.77 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0418",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "1827309783335831296",
+   "ra": 299.746454,
+   "dec": 22.895786,
+   "other_ids": [
+    "GaiaDR4-ULENS-0418L",
+    "Manalysia"
+   ],
+   "m2": 0.77,
+   "m2_err": "+0.34/-0.32",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.77 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0193",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "5963748840026276224",
+   "ra": 255.215275,
+   "dec": -44.306519,
+   "other_ids": [
+    "GaiaDR4-ULENS-0193L",
+    "Niflysia"
+   ],
+   "m2": 0.72,
+   "m2_err": "+0.14/-0.15",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.72 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0866",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4258874624245218304",
+   "ra": 283.550025,
+   "dec": -2.551787,
+   "other_ids": [
+    "GaiaDR4-ULENS-0866L",
+    "Donnisia"
+   ],
+   "m2": 0.644,
+   "m2_err": "+0.162/-0.098",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.644 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0760",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4061907492762646912",
+   "ra": 264.931992,
+   "dec": -25.931792,
+   "other_ids": [
+    "GaiaDR4-ULENS-0760L",
+    "Oyasia"
+   ],
+   "m2": 0.6,
+   "m2_err": "+0.83/-0.30",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.6 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0371",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4048864055145726976",
+   "ra": 272.559908,
+   "dec": -31.752623,
+   "other_ids": [
+    "GaiaDR4-ULENS-0371L",
+    "Yamisia"
+   ],
+   "m2": 0.59,
+   "m2_err": "+0.34/-0.30",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.59 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0098",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4041207399653837312",
+   "ra": 264.793683,
+   "dec": -35.955454,
+   "other_ids": [
+    "GaiaDR4-ULENS-0098L",
+    "Moirysia"
+   ],
+   "m2": 0.489,
+   "m2_err": "+0.087/-0.084",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.489 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0804",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "449125318559730176",
+   "ra": 55.197575,
+   "dec": 57.955814,
+   "other_ids": [
+    "GaiaDR4-ULENS-0804L",
+    "Thanatysia"
+   ],
+   "m2": 0.46,
+   "m2_err": "+0.20/-0.19",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.46 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0148",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4117363771228134400",
+   "ra": 265.313429,
+   "dec": -21.486559,
+   "other_ids": [
+    "GaiaDR4-ULENS-0148L",
+    "Tartarysia"
+   ],
+   "m2": 0.156,
+   "m2_err": "+0.116/-0.087",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.156 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0369",
+   "pop": "NS",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4089281071809783424",
+   "ra": 275.839925,
+   "dec": -24.268574,
+   "other_ids": [
+    "GaiaDR4-ULENS-0369L",
+    "Hecatysia"
+   ],
+   "m2": 0.121,
+   "m2_err": "+0.325/-0.054",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.121 Msun (below 1 Msun), no longer a dark remnant candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0851",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "4274948109837878528",
+   "ra": 274.913475,
+   "dec": 0.591032,
+   "other_ids": [
+    "GaiaDR4-ULENS-0851L",
+    "Tuonysia"
+   ],
+   "m2": 0.075,
+   "m2_err": "+0.109/-0.033",
+   "period_d": null,
+   "note": "Not retained: joint fit gives a lens mass of 0.075 Msun (below 1 Msun), no longer a dark remnant candidate."
+  }
+ ]
+}

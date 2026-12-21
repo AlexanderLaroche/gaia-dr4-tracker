@@ -1,0 +1,27 @@
+{
+ "arxiv": "2612.25937",
+ "title": "A Massive Neutron Star Candidate in an Eccentric Binary Revealed by Gaia DR4",
+ "source": "Abstract and Table tab:g8707-parameters (fit including LAMOST RV) of the arXiv source; the paper gives no coordinates, so ra/dec are Gaia DR4 gaia_source (J2017.5). DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 claim-cand (G8707). Matches the tracker event (1 NS null -> cand). The paper notes Kumar et al. (2026, Zenodo) also reported it as a dark-companion candidate.",
+ "systems": [
+  {
+   "name": "G8707",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "870745967190617344",
+   "gaia_dr4": "870745967190617344",
+   "ra": 108.38874,
+   "dec": 24.802749,
+   "other_ids": [
+    "Gaia DR4 870745967190617344",
+    "TIC 101722720",
+    "2MASS J07133329+2448100"
+   ],
+   "m2": 2.217,
+   "m2_err": "+0.189/-0.155",
+   "period_d": 192.13,
+   "note": "Turnoff star with a 2.2 Msun dark companion in a 192 d, e = 0.56 orbit; a massive neutron star is favoured over a close double white dwarf."
+  }
+ ]
+}

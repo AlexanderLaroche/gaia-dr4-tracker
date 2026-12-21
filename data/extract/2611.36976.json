@@ -1,0 +1,60 @@
+{
+ "arxiv": "2611.36976",
+ "title": "The Astrometric Companion Mass Function: Two white dwarf -- neutron star candidates and a tool for finding white dwarf -- black hole binaries",
+ "source": "Table tab:NScandidates and Appendix Table A.1 (names, DR3 source_ids, positions) of the arXiv source.",
+ "complete": true,
+ "count_check": "2 claim-cand NS (ids 3 and 10), matching the event (NS 2 null->cand). id 27 is listed as a mention: it sits in the WD + NS A2 region but the paper concludes it is likely WD + massive WD (a candidate rejected in the same paper; not counted by the tracker). The other 34 objects are likely double WDs and are not listed. Note: the text gives periods of 725 and 935 d, but Table tab:NScandidates (used here) gives 274.5 d for id 3, matching DR4 (274.3 d in 2612.22381).",
+ "systems": [
+  {
+   "name": "WDJ020915.51+380425.92",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "332248057157474176",
+   "gaia_dr4": null,
+   "ra": 32.314607,
+   "dec": 38.073721,
+   "other_ids": [
+    "2611.36976 id 3",
+    "2612.22381 id 53"
+   ],
+   "m2": 1.32,
+   "m2_err": "+0.06/-0.06",
+   "period_d": 274.5,
+   "note": "WD + NS candidate from the ACMF (A2 = 0.82); new NOT spectrum confirms a 0.72 Msun DA WD, supporting a 1.35 +/- 0.04 Msun NS; goodness_of_fit 8.4, orbit needs confirmation."
+  },
+  {
+   "name": "WDJ060042.75-293041.36",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "2909342818326298112",
+   "gaia_dr4": null,
+   "ra": 90.177943,
+   "dec": -29.51165,
+   "other_ids": [
+    "2611.36976 id 10",
+    "2612.22381 id 122"
+   ],
+   "m2": 1.37,
+   "m2_err": "+0.17/-0.17",
+   "period_d": 935.1,
+   "note": "WD + NS candidate from the ACMF (A2 = 0.87), WD mass 0.61 Msun."
+  },
+  {
+   "name": "WDJ185807.80-701322.31",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "6421088124566374912",
+   "gaia_dr4": null,
+   "ra": 284.532488,
+   "dec": -70.223126,
+   "other_ids": [
+    "2611.36976 id 27",
+    "2612.22381 id 361"
+   ],
+   "m2": 0.91,
+   "m2_err": "+0.07/-0.07",
+   "period_d": 969.3,
+   "note": "Third object in the WD + NS A2 range, but its low WD mass (0.30 Msun) gives a 0.91 Msun companion: more likely a massive WD. Not counted."
+  }
+ ]
+}

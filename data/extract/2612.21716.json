@@ -1,0 +1,342 @@
+{
+ "arxiv": "2612.21716",
+ "title": "Dormant Compact-Object Binary Candidates from Gaia DR4, Proper-Motion Anomalies, and LAMOST DR13",
+ "source": "Table tab:priority (17 Priority Candidates) and Sections 3-4 of the arXiv source. Online Tables S1 and S2 (1,211 and 549 systems) were not used; no coordinates are given except via the 2MASS name of G1523.",
+ "complete": true,
+ "count_check": "9 claim-cand NS (Tier 1: 4 mass-gap 2.66-3.08 Msun, 5 NS-mass 1.45-1.82 Msun) and 8 reject-same-paper NS (Tier 2, 3.07-3.60 Msun), matching the event (NS 9 null->cand, 8 null->ref). Note: the paper itself does not reject the Tier 2 systems; it says their R_a values favour a luminous contribution and need follow-up (the tracker reading). 4 benchmark mentions (Gaia BH3, Gaia BH26, J1150-2203, G3425). Two systems excluded for RV conflicts (DR4 1375023957225438976, 505747727855613056) are not listed.",
+ "systems": [
+  {
+   "name": "G5423",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5423318808838345088",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G5423"
+   ],
+   "m2": 3.08,
+   "m2_err": "+0.23/-0.21",
+   "period_d": 3656,
+   "note": "Tier 1 priority candidate: Mass-gap / black hole boundary (3.08 Msun); small positive light contribution (beta ~ 0.048); top follow-up priority; WDS 09267-4414 is a 20\" visual neighbour."
+  },
+  {
+   "name": "G2060",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2060937621765951616",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G2060"
+   ],
+   "m2": 2.84,
+   "m2_err": "+0.49/-0.56",
+   "period_d": 3406,
+   "note": "Tier 1 priority candidate: Mass-gap candidate (2.84 Msun); R_a consistent with a dark companion."
+  },
+  {
+   "name": "G1949",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1949670755867602816",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G1949"
+   ],
+   "m2": 2.68,
+   "m2_err": "+0.28/-0.31",
+   "period_d": 3267,
+   "note": "Tier 1 priority candidate: Mass-gap candidate (2.68 Msun); R_a consistent with a dark companion."
+  },
+  {
+   "name": "G5420",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "542086827660807680",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G5420"
+   ],
+   "m2": 2.66,
+   "m2_err": "+0.30/-0.28",
+   "period_d": 376.3,
+   "note": "Tier 1 priority candidate: Mass-gap candidate (2.66 Msun); RVS-only fit recovers the period; broad lines."
+  },
+  {
+   "name": "G1321",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1321277732916245376",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G1321"
+   ],
+   "m2": 1.82,
+   "m2_err": "+0.30/-0.28",
+   "period_d": 3271,
+   "note": "Tier 1 priority candidate: Neutron star candidate (1.82 Msun) on a thick-disk/halo-like orbit (|Z|max 1.93 kpc)."
+  },
+  {
+   "name": "G1310",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1310905661774275456",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G1310"
+   ],
+   "m2": 1.58,
+   "m2_err": "+0.29/-0.31",
+   "period_d": 1716,
+   "note": "Tier 1 priority candidate: Neutron star candidate (1.58 Msun), |Z|max 1.08 kpc; single-lined in APOGEE."
+  },
+  {
+   "name": "G4574",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4574036236330142464",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G4574"
+   ],
+   "m2": 1.56,
+   "m2_err": "+0.15/-0.17",
+   "period_d": 1107.3,
+   "note": "Tier 1 priority candidate: Neutron star candidate (1.56 Msun), e = 0.68, |Z|max 1.30 kpc."
+  },
+  {
+   "name": "G1523",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1523130200711804800",
+   "ra": 197.95996,
+   "dec": 38.97889,
+   "other_ids": [
+    "G1523",
+    "2MASS J13115039+3858440"
+   ],
+   "m2": 1.46,
+   "m2_err": "+0.19/-0.19",
+   "period_d": 2003,
+   "note": "Tier 1 priority candidate: Neutron star candidate (1.46 Msun), |Z|max 1.94 kpc; single-lined in APOGEE (7 visits). Position from its 2MASS designation."
+  },
+  {
+   "name": "G3823",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3823230082735545856",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G3823"
+   ],
+   "m2": 1.45,
+   "m2_err": "+0.13/-0.13",
+   "period_d": 3142,
+   "note": "Tier 1 priority candidate: Neutron star candidate (1.45 Msun), V_pec 116 km/s; eRASS1 non-detection."
+  },
+  {
+   "name": "G2195",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "2195125078815029632",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G2195"
+   ],
+   "m2": 3.6,
+   "m2_err": "+0.25/-0.26",
+   "period_d": 1431.3,
+   "note": "Tier 2 priority candidate (3.6 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy."
+  },
+  {
+   "name": "G9439",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "943902218159223296",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G9439"
+   ],
+   "m2": 3.57,
+   "m2_err": "+0.64/-0.57",
+   "period_d": 1464,
+   "note": "Tier 2 priority candidate (3.57 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy."
+  },
+  {
+   "name": "G5946",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "5946946957974864768",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G5946"
+   ],
+   "m2": 3.49,
+   "m2_err": "+0.27/-0.27",
+   "period_d": 463.6,
+   "note": "Tier 2 priority candidate (3.49 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy."
+  },
+  {
+   "name": "G2003",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "2003813251046103168",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G2003"
+   ],
+   "m2": 3.38,
+   "m2_err": "+0.42/-0.46",
+   "period_d": 1256.4,
+   "note": "Tier 2 priority candidate (3.38 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy."
+  },
+  {
+   "name": "G4477",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "4477224649837896320",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G4477",
+    "HD 170010",
+    "SB9 2480"
+   ],
+   "m2": 3.31,
+   "m2_err": "+0.16/-0.16",
+   "period_d": 1215.0,
+   "note": "Tier 2 priority candidate (3.31 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy. Known SB9 single-lined orbit (P = 1220 d)."
+  },
+  {
+   "name": "G4304",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "4304248862081046784",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G4304"
+   ],
+   "m2": 3.19,
+   "m2_err": "+0.12/-0.11",
+   "period_d": 1319.9,
+   "note": "Tier 2 priority candidate (3.19 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy."
+  },
+  {
+   "name": "G1998",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "1998956914339387520",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G1998"
+   ],
+   "m2": 3.14,
+   "m2_err": "+0.30/-0.34",
+   "period_d": 725.1,
+   "note": "Tier 2 priority candidate (3.14 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy."
+  },
+  {
+   "name": "G1966",
+   "pop": "NS",
+   "verdict": "reject-same-paper",
+   "gaia_dr3": null,
+   "gaia_dr4": "1966089556849103104",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "G1966"
+   ],
+   "m2": 3.07,
+   "m2_err": "+0.49/-0.53",
+   "period_d": 478.7,
+   "note": "Tier 2 priority candidate (3.07 Msun) but R_a well below 1 favours a luminous contribution (photocentre dilution); needs high-resolution spectroscopy."
+  },
+  {
+   "name": "Gaia BH3",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4318465066420528000",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Benchmark recovered at Tier 1 rank 1 (M2 = 32.7 Msun)."
+  },
+  {
+   "name": "Gaia BH26",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "6905816175086865792",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Published DR4 dormant black hole recovered at Tier 1 rank 2 (M2 = 8.2 Msun); fails the strict cross-validation cut."
+  },
+  {
+   "name": "J1150-2203",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "Gaia J1150-2203"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "El-Badry et al. (2024) neutron star candidate recovered in Tier 1 (benchmark)."
+  },
+  {
+   "name": "G3425",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Mass-gap candidate of Wang et al. (2024) recovered in Tier 2 (benchmark)."
+  }
+ ]
+}

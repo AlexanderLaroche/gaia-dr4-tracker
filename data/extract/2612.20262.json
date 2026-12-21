@@ -1,0 +1,29 @@
+{
+ "arxiv": "2612.20262",
+ "title": "A sodium-rich star orbiting the nearest known neutron star candidate",
+ "source": "arXiv v1 source (v2, 15 Dec 2026, is a withdrawal: 'Temporarily withdrawn pending consultation with the SDSS-V collaboration'): abstract, Sect. 2 (DR4 id) and Table tab:params. DR3 id from gaiadr4.dr3_neighbourhood (same id, probable match). CD-48 12294 is given in 2612.27051. DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 claim-cand (Salina 1). Matches the tracker event (1 NS null -> cand). Caveat: the paper is currently withdrawn on arXiv (v2, temporary); the tracker does not list withdrawn papers, so this event may need review. The object is also analysed in 2612.27051.",
+ "systems": [
+  {
+   "name": "Salina 1 (HD 165353)",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "6706374111666408960",
+   "gaia_dr4": "6706374111666408960",
+   "ra": 272.03714,
+   "dec": -48.85584,
+   "other_ids": [
+    "HD 165353",
+    "CD-48 12294",
+    "TIC 365019343",
+    "TYC 8365-476-1",
+    "2MASS J18080879-4851187"
+   ],
+   "m2": 1.43,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 3541,
+   "note": "Nearby (77 pc) G dwarf with a dark 1.43 Msun companion in a 9.7 yr, e = 0.52 orbit from DR4 epoch astrometry plus RVs; most naturally a neutron star."
+  }
+ ]
+}

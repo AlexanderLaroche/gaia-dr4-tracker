@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.01367",
+ "title": "The dark companion of J0008+0128 need not be a supermassive neutron star",
+ "source": "arXiv source (rnaas_j0008.tex, single RNAAS note); abstract and text",
+ "complete": true,
+ "count_check": "1 system, verdict mention. Matches the tracker event (no moves). J0008+0128 is not counted anywhere on the tracker (no claim event for the 2026 Science Advances discovery), so both this note and the reply 2612.12685 are no-count rows. The note itself uses no DR4 data.",
+ "systems": [
+  {
+   "name": "J0008+0128",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "2546630699873483008",
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 1.89,
+   "m2_err": "+0.27/-0.16",
+   "period_d": 1218.0,
+   "note": "Argues the giant is ~1.25 Msun, so the dark companion is ~1.9 Msun (P(>2.0 Msun)=0.31): a heavy neutron star, not necessarily supermassive."
+  }
+ ]
+}

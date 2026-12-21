@@ -137,3 +137,8 @@ header.site .home-link { margin-left: auto; align-self: center; font-size: 14px;
 header.site .home-link:hover { border-color: var(--text-secondary); }
 footer .byline { margin-top: 8px; }
 @media (max-width: 600px) { header.site .home-link { margin-left: 0; } }
+
+input.search { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); width: min(360px, 100%); }
+tr.sys { cursor: pointer; }
+tr.sys:hover td { background: var(--surface-0); }
+tr.detail td { background: var(--surface-0); }

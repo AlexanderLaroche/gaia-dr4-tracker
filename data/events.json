@@ -205,7 +205,7 @@
    "date": "2026-12-03",
    "arxiv": "2612.06217",
    "pop": "BH",
-   "label": "Microlensing re-analysis: 1 confirmed, 7 BH lenses dropped",
+   "label": "Microlensing re-analysis: 1 confirmed, 8 BH lenses dropped",
    "moves": [
     {
      "n": 1,
@@ -213,26 +213,26 @@
      "to": "conf"
     },
     {
-     "n": 7,
+     "n": 8,
      "from": "cand",
      "to": "ref"
     }
    ],
-   "note": "GaiaDR4-ULENS-0826 ('Izanamisia') confirmed as a 5.4 Msun isolated BH; 3 'silver' BH candidates kept. Our assumption: the other lenses that are not in the silver or bronze samples count as demoted."
+   "note": "GaiaDR4-ULENS-0826 ('Izanamisia') confirmed as a 5.4 Msun isolated BH. Of the 11 BH-mass lenses, 8 are not retained and 2 move to the 'bronze' BH or NS sample. Our assumption: lenses not retained count as refuted."
   },
   {
    "date": "2026-12-03",
    "arxiv": "2612.06217",
    "pop": "NS",
-   "label": "Microlensing re-analysis: 13 NS lenses dropped",
+   "label": "Microlensing re-analysis: 9 NS lenses dropped",
    "moves": [
     {
-     "n": 13,
+     "n": 9,
      "from": "cand",
      "to": "ref"
     }
    ],
-   "note": "Four 'bronze' NS/BH lenses (1.9-4.9 Msun) kept; the rest of the 28 dark-remnant lenses are not retained."
+   "note": "Of the 17 NS-mass lenses, 9 are not retained. Three are now BH-mass 'silver' candidates and 2 are 'bronze' BH or NS lenses; they stay counted as uncertain NSs. Three were not re-analysed and stay uncertain."
   },
   {
    "date": "2026-12-03",
@@ -293,15 +293,15 @@
    "date": "2026-12-06",
    "arxiv": "2612.10109",
    "pop": "BH",
-   "label": "23 OB + BH candidates",
+   "label": "21 OB + BH candidates",
    "moves": [
     {
-     "n": 23,
+     "n": 21,
      "from": null,
      "to": "cand"
     }
    ],
-   "note": "From about 14 000 massive stars in ALS III."
+   "note": "From about 14 000 massive stars in ALS III, 23 candidates. Two (V536 Car = Gaia BHOI-097 and CPD-58 2721 = Gaia BHOI-098) were already DR4 uncertain candidates, so 21 are new."
   },
   {
    "date": "2026-12-08",
@@ -337,15 +337,15 @@
    "date": "2026-12-09",
    "arxiv": "2612.15890",
    "pop": "NS",
-   "label": "GAMS triage: ~300 NS candidates",
+   "label": "GAMS triage: 262 new NS candidates",
    "moves": [
     {
-     "n": 300,
+     "n": 262,
      "from": null,
      "to": "cand"
     }
    ],
-   "note": "Companion masses 1.2-2.5 Msun within 2 kpc, about 10x DR3. Approximate number; may overlap other lists."
+   "note": "280 companions of 1.2-2.5 Msun within 2 kpc, about 10x DR3. 17 are El-Badry et al. 2024 DR3 candidates and 1 is also in 2612.09075, so 262 are new."
   },
   {
    "date": "2026-12-12",
@@ -365,15 +365,15 @@
    "date": "2026-12-13",
    "arxiv": "2612.20889",
    "pop": "NS",
-   "label": "3 pulsar orbits seen by Gaia",
+   "label": "2 new pulsar orbits seen by Gaia",
    "moves": [
     {
-     "n": 3,
+     "n": 2,
      "from": null,
      "to": "conf"
     }
    ],
-   "note": "PSR J2032+4127, J2108+4516 (new) and J1302-6350. These NSs are known pulsars."
+   "note": "PSR J2032+4127 and J2108+4516. The orbit of J1302-6350 (PSR B1259-63) is also detected; it is counted with its own paper (2612.24397)."
   },
   {
    "date": "2026-12-13",
@@ -503,57 +503,86 @@
    "date": "2026-12-16",
    "arxiv": "2612.27483",
    "pop": "NS",
-   "label": "Ellipsoidal variables: 3 standout compact candidates",
+   "label": "Ellipsoidal variables: 1 NS candidate",
    "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "From 6224 high-amplitude ellipsoidals (366 in the strictest cut), 3 standout systems. One has a minimum companion mass of 2.6 Msun; the other two are counted as BH candidates."
+  },
+  {
+   "date": "2026-12-16",
+   "arxiv": "2612.27483",
+   "pop": "BH",
+   "label": "Ellipsoidal variables: 2 BH candidates",
+   "moves": [
+    {
+     "n": 2,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Minimum companion masses of 14.3 and 8.5 Msun. The paper favours an ordinary O+B binary for the first."
+  },
+  {
+   "date": "2026-12-17",
+   "arxiv": "2612.29017",
+   "pop": "NS",
+   "label": "LAMOST candidates: 2 with too little light",
+   "moves": [
+    {
+     "n": 2,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "47 joint orbits; 7 companions fainter than a main-sequence star of their mass. Only J061923 (2.47 Msun) and J060228 (1.41 Msun) are above white dwarf mass; the other 5 (0.7-1.1 Msun) may be white dwarfs and are not counted."
+  },
+  {
+   "date": "2026-12-17",
+   "arxiv": "2612.29369",
+   "pop": "BH",
+   "label": "6 BHs the pipeline missed (3 confirmed)",
+   "moves": [
+    {
+     "n": 3,
+     "from": null,
+     "to": "conf"
+    },
     {
      "n": 3,
      "from": null,
      "to": "cand"
     }
    ],
-   "note": "From 6224 high-amplitude ellipsoidals (366 in the strictest cut); only the 3 highlighted systems are counted."
-  },
-  {
-   "date": "2026-12-17",
-   "arxiv": "2612.29017",
-   "pop": "NS",
-   "label": "LAMOST candidates: 7 with too little light",
-   "moves": [
-    {
-     "n": 7,
-     "from": null,
-     "to": "cand"
-    }
-   ],
-   "note": "47 joint orbits; 7 companions fainter than a main-sequence star of their mass (J061923: 2.47 Msun)."
-  },
-  {
-   "date": "2026-12-17",
-   "arxiv": "2612.29369",
-   "pop": "BH",
-   "label": "6 BHs the pipeline missed",
-   "moves": [
-    {
-     "n": 6,
-     "from": null,
-     "to": "cand"
-    }
-   ],
-   "note": "Unseen companions > 5.4 Msun at 99%; one with e = 0.96 and one host with [Fe/H] ~ -3."
+   "note": "Unseen companions > 5.4 Msun at 99%; one with e = 0.96 and one host with [Fe/H] ~ -3. Gaia RVs (two) and pulsation timing (one) independently confirm three of the orbits."
   },
   {
    "date": "2026-12-18",
    "arxiv": "2612.30798",
    "pop": "BH",
-   "label": "OpenOrbit: 18 new BH candidates",
+   "label": "OpenOrbit: 13 new BH candidates, 1 revived",
    "moves": [
     {
-     "n": 18,
+     "n": 2,
      "from": null,
+     "to": "conf"
+    },
+    {
+     "n": 11,
+     "from": null,
+     "to": "cand"
+    },
+    {
+     "n": 1,
+     "from": "ref",
      "to": "cand"
     }
    ],
-   "note": "New open-source orbit pipeline. Primary search gives 34 BH candidates: 24 of the 26 published in DR4, 3 DR4 uncertain ones and 7 others. A broader search adds 11 more. Our assumption: the 7 + 11 are new and not already on the tracker, since the abstract does not give their DR4 or other-paper status; the 27 overlapping DR4 systems are not counted again."
+   "note": "New open-source orbit pipeline, 45 BH candidates. 26 are DR4 systems and 5 are from 2612.29369. BHOI-079, rejected by DR4, is recovered as a candidate. Of the 13 new, BH 38 and BH 39 have orbits supported by RVS spectra."
   }
  ]
 }

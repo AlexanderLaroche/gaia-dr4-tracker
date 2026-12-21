@@ -1,0 +1,484 @@
+{
+ "arxiv": "2612.04044",
+ "title": "Gaia Data Release 4. Microlensing events from all over the sky with photometry, astrometry, and lens masses",
+ "source": "Appendix table \"Dark-lens candidates\" (tab:dark_lens_candidates) of the arXiv source; DR4 source_ids and positions (epoch J2017.5) from the ancillary file anc/GaiaDR4_microlensing_events.csv joined on event number. Lens names other than Izanamisia, Yamisia, Tartarysia and Balorysia are the Gaia DR4 documentation names as listed in 2612.06217 Table (matched by DR4 source_id).",
+ "complete": true,
+ "count_check": "11 claim-cand BH (M_L >= 3 Msun) and 17 claim-cand NS (1.4 <= M_L < 3 Msun), matching the two events (BH 11 null->cand, NS 17 null->cand). The 8 brown-dwarf lens candidates in the same table are not listed.",
+ "systems": [
+  {
+   "name": "GaiaDR4-ULENS-0148",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4117363771228134400",
+   "ra": 265.313429,
+   "dec": -21.486559,
+   "other_ids": [
+    "GaiaDR4-ULENS-0148L",
+    "Tartarysia"
+   ],
+   "m2": 10.26,
+   "m2_err": "+4.40/-4.32",
+   "period_d": null,
+   "note": "Gaia-only lens mass 10.26 Msun (>= 3 Msun cut): black hole lens candidate. Weak parallax constraint; flagged for priority follow-up."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0371",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4048864055145726976",
+   "ra": 272.559908,
+   "dec": -31.752623,
+   "other_ids": [
+    "GaiaDR4-ULENS-0371L",
+    "Yamisia"
+   ],
+   "m2": 6.45,
+   "m2_err": "+2.16/-2.16",
+   "period_d": null,
+   "note": "Gaia-only lens mass 6.45 Msun (>= 3 Msun cut): black hole lens candidate. Weak parallax constraint; flagged for priority follow-up."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0826",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4511290951726598656",
+   "ra": 281.488208,
+   "dec": 16.966809,
+   "other_ids": [
+    "GaiaDR4-ULENS-0826L",
+    "Izanamisia",
+    "GaiaDR3-ULENS-197"
+   ],
+   "m2": 5.81,
+   "m2_err": "+11.18/-2.71",
+   "period_d": null,
+   "note": "Gaia-only lens mass 5.81 Msun (>= 3 Msun cut): black hole lens candidate. Strongest black hole candidate (Izanamisia), D_L = 1.33 kpc."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0760",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4061907492762646912",
+   "ra": 264.931992,
+   "dec": -25.931792,
+   "other_ids": [
+    "GaiaDR4-ULENS-0760L",
+    "Oyasia"
+   ],
+   "m2": 4.94,
+   "m2_err": "+3.08/-2.76",
+   "period_d": null,
+   "note": "Gaia-only lens mass 4.94 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0559",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5864390372320262144",
+   "ra": 207.509004,
+   "dec": -63.457698,
+   "other_ids": [
+    "GaiaDR4-ULENS-0559L",
+    "Erebysia"
+   ],
+   "m2": 4.36,
+   "m2_err": "+2.62/-1.33",
+   "period_d": null,
+   "note": "Gaia-only lens mass 4.36 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0664",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5866151549352731648",
+   "ra": 211.216596,
+   "dec": -62.195657,
+   "other_ids": [
+    "GaiaDR4-ULENS-0664L",
+    "Ereshkysia"
+   ],
+   "m2": 4.04,
+   "m2_err": "+1.89/-1.84",
+   "period_d": null,
+   "note": "Gaia-only lens mass 4.04 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-1052",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5961538886031060480",
+   "ra": 266.057392,
+   "dec": -38.181548,
+   "other_ids": [
+    "GaiaDR4-ULENS-1052L",
+    "Hadysia"
+   ],
+   "m2": 4.03,
+   "m2_err": "+2.81/-2.41",
+   "period_d": null,
+   "note": "Gaia-only lens mass 4.03 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0866",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4258874624245218304",
+   "ra": 283.550025,
+   "dec": -2.551787,
+   "other_ids": [
+    "GaiaDR4-ULENS-0866L",
+    "Donnisia"
+   ],
+   "m2": 3.44,
+   "m2_err": "+2.11/-0.99",
+   "period_d": null,
+   "note": "Gaia-only lens mass 3.44 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0263",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1863548552693642496",
+   "ra": 309.034112,
+   "dec": 32.7209,
+   "other_ids": [
+    "GaiaDR4-ULENS-0263L",
+    "Arawnisia"
+   ],
+   "m2": 3.43,
+   "m2_err": "+0.74/-0.74",
+   "period_d": null,
+   "note": "Gaia-only lens mass 3.43 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0961",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "6727552728557265536",
+   "ra": 273.329946,
+   "dec": -39.138893,
+   "other_ids": [
+    "GaiaDR4-ULENS-0961L",
+    "Osirysia"
+   ],
+   "m2": 3.43,
+   "m2_err": "+1.61/-1.58",
+   "period_d": null,
+   "note": "Gaia-only lens mass 3.43 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0851",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4274948109837878528",
+   "ra": 274.913475,
+   "dec": 0.591032,
+   "other_ids": [
+    "GaiaDR4-ULENS-0851L",
+    "Tuonysia"
+   ],
+   "m2": 3.23,
+   "m2_err": "+2.08/-1.82",
+   "period_d": null,
+   "note": "Gaia-only lens mass 3.23 Msun (>= 3 Msun cut): black hole lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0323",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4055680099471023616",
+   "ra": 268.504058,
+   "dec": -31.367985,
+   "other_ids": [
+    "GaiaDR4-ULENS-0323L",
+    "Velysia",
+    "OGLE-BLG-ELL-010538 (source star)"
+   ],
+   "m2": 2.75,
+   "m2_err": "+3.23/-1.02",
+   "period_d": null,
+   "note": "Gaia-only lens mass 2.75 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0352",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4102914637914720128",
+   "ra": 278.504417,
+   "dec": -15.875873,
+   "other_ids": [
+    "GaiaDR4-ULENS-0352L",
+    "Itzpapalosia"
+   ],
+   "m2": 2.73,
+   "m2_err": "+0.86/-0.87",
+   "period_d": null,
+   "note": "Gaia-only lens mass 2.73 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0759",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4090441747947769856",
+   "ra": 274.7962,
+   "dec": -22.677464,
+   "other_ids": [
+    "GaiaDR4-ULENS-0759L",
+    "Balorysia"
+   ],
+   "m2": 2.72,
+   "m2_err": "+0.24/-0.24",
+   "period_d": null,
+   "note": "Gaia-only lens mass 2.72 Msun (1.4-3 Msun): neutron star lens candidate. Standout neutron star candidate (Balorysia), D_L = 0.405 kpc."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0356",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5958235373313851904",
+   "ra": 267.189971,
+   "dec": -39.150306,
+   "other_ids": [
+    "GaiaDR4-ULENS-0356L",
+    "Nyxia"
+   ],
+   "m2": 2.57,
+   "m2_err": "+0.59/-0.60",
+   "period_d": null,
+   "note": "Gaia-only lens mass 2.57 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0193",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5963748840026276224",
+   "ra": 255.215275,
+   "dec": -44.306519,
+   "other_ids": [
+    "GaiaDR4-ULENS-0193L",
+    "Niflysia"
+   ],
+   "m2": 2.52,
+   "m2_err": "+3.43/-1.00",
+   "period_d": null,
+   "note": "Gaia-only lens mass 2.52 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0098",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4041207399653837312",
+   "ra": 264.793683,
+   "dec": -35.955454,
+   "other_ids": [
+    "GaiaDR4-ULENS-0098L",
+    "Moirysia"
+   ],
+   "m2": 2.37,
+   "m2_err": "+0.30/-0.30",
+   "period_d": null,
+   "note": "Gaia-only lens mass 2.37 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0418",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1827309783335831296",
+   "ra": 299.746454,
+   "dec": 22.895786,
+   "other_ids": [
+    "GaiaDR4-ULENS-0418L",
+    "Manalysia"
+   ],
+   "m2": 2.11,
+   "m2_err": "+0.65/-0.65",
+   "period_d": null,
+   "note": "Gaia-only lens mass 2.11 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0981",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4060352787652332544",
+   "ra": 263.165892,
+   "dec": -28.79762,
+   "other_ids": [
+    "GaiaDR4-ULENS-0981L"
+   ],
+   "m2": 1.94,
+   "m2_err": "+2.69/-1.05",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.94 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0555",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4056592213195572736",
+   "ra": 268.750417,
+   "dec": -29.068752,
+   "other_ids": [
+    "GaiaDR4-ULENS-0555L",
+    "Asphodelysia"
+   ],
+   "m2": 1.9,
+   "m2_err": "+1.08/-0.54",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.9 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0648",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5968055622725412736",
+   "ra": 252.37515,
+   "dec": -41.769163,
+   "other_ids": [
+    "GaiaDR4-ULENS-0648L",
+    "Acherysia"
+   ],
+   "m2": 1.77,
+   "m2_err": "+0.80/-0.78",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.77 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0858",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5877397384329104896",
+   "ra": 221.574108,
+   "dec": -61.89663,
+   "other_ids": [
+    "GaiaDR4-ULENS-0858L",
+    "Lethysia"
+   ],
+   "m2": 1.75,
+   "m2_err": "+1.44/-0.82",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.75 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0195",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5960669348421847040",
+   "ra": 265.130125,
+   "dec": -40.619989,
+   "other_ids": [
+    "GaiaDR4-ULENS-0195L"
+   ],
+   "m2": 1.71,
+   "m2_err": "+1.10/-0.70",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.71 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0521",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5254312773454650880",
+   "ra": 158.722767,
+   "dec": -60.867996,
+   "other_ids": [
+    "GaiaDR4-ULENS-0521L",
+    "Anubysia"
+   ],
+   "m2": 1.56,
+   "m2_err": "+1.19/-0.51",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.56 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0369",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4089281071809783424",
+   "ra": 275.839925,
+   "dec": -24.268574,
+   "other_ids": [
+    "GaiaDR4-ULENS-0369L",
+    "Hecatysia"
+   ],
+   "m2": 1.5,
+   "m2_err": "+0.34/-0.35",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.5 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0804",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "449125318559730176",
+   "ra": 55.197575,
+   "dec": 57.955814,
+   "other_ids": [
+    "GaiaDR4-ULENS-0804L",
+    "Thanatysia"
+   ],
+   "m2": 1.5,
+   "m2_err": "+1.51/-0.74",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.5 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0546",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5980637059406474624",
+   "ra": 257.980163,
+   "dec": -30.804577,
+   "other_ids": [
+    "GaiaDR4-ULENS-0546L"
+   ],
+   "m2": 1.46,
+   "m2_err": "+1.09/-0.90",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.46 Msun (1.4-3 Msun): neutron star lens candidate."
+  },
+  {
+   "name": "GaiaDR4-ULENS-0665",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "6733269879761239168",
+   "ra": 277.675854,
+   "dec": -37.071348,
+   "other_ids": [
+    "GaiaDR4-ULENS-0665L",
+    "Duatysia"
+   ],
+   "m2": 1.4,
+   "m2_err": "+0.37/-0.37",
+   "period_d": null,
+   "note": "Gaia-only lens mass 1.4 Msun (1.4-3 Msun): neutron star lens candidate."
+  }
+ ]
+}

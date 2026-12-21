@@ -1,0 +1,27 @@
+{
+ "arxiv": "2612.04724",
+ "title": "Revisiting the Orbit and Companion Mass of LB-1 with Gaia DR4 Epoch Astrometry",
+ "source": "Abstract, Sect. 1 (DR4 and DR3 ids, LS V +22 25) and the ast+rv solution table of the arXiv source; ra/dec from Gaia DR4 gaia_source (J2017.5). DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 mention (LB-1). Matches the tracker event (no moves; LB-1 is counted as a refuted impostor).",
+ "systems": [
+  {
+   "name": "LB-1",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "3425096028968232832",
+   "gaia_dr4": "3425096028970503168",
+   "ra": 92.954484,
+   "dec": 22.825737,
+   "other_ids": [
+    "LS V +22 25",
+    "TIC 45796991",
+    "2MASS J06114907+2249326"
+   ],
+   "m2": 3.25,
+   "m2_err": "+1.52/-0.62",
+   "period_d": 78.807,
+   "note": "DR4 astrometry plus RVs: a dark companion would be 7.22 +/- 0.40 Msun, but with the spectroscopic mass ratio M2 = 3.25 Msun, consistent with a stripped primary and a Be star."
+  }
+ ]
+}

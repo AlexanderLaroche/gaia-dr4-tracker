@@ -1,0 +1,71 @@
+{
+ "arxiv": "2612.27483",
+ "title": "Gaia Data Release 4. Search for binaries with compact companions through large-amplitude ellipsoidal modulation",
+ "source": "Tables tab:nss28_summary and tab:nss28_mass_errors and Section on the three highest-K1 sources in the arXiv source. The 6,224-source catalogue is in the Gaia DR4 archive (vari_compact_companion) and is not listed. No coordinates are given.",
+ "complete": true,
+ "count_check": "3 claim-cand (sources no. 1-3) plus 1 mention (Gaia BH4). The event counts 3 NS null->cand; here sources 1 and 2 are given pop BH because their minimum companion masses (14.3 and 8.5 Msun) are in the black hole range (the paper is cautious and favours luminous companions for source 1), and source 3 (2.6 Msun) is NS. So the BH/NS split differs from the event (BH 2 + NS 1 here vs NS 3). The other 25 NSS systems in Table tab:nss28_summary are not listed.",
+ "systems": [
+  {
+   "name": "Gaia DR4 467267432222396544",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "467267432222396544",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "2612.27483 source no. 1"
+   ],
+   "m2": 14.34,
+   "m2_err": "+1.46/-1.46",
+   "period_d": 4.99291,
+   "note": "High-amplitude ellipsoidal SB1 with minimum companion mass 14.3 Msun (nominally black hole range), but the primary is a ~22 Msun star; an O+B or Be binary is called far more probable."
+  },
+  {
+   "name": "Gaia DR4 3401898906303342848",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3401898906303342848",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "2612.27483 source no. 2"
+   ],
+   "m2": 8.52,
+   "m2_err": "+0.33/-0.33",
+   "period_d": 35.6551,
+   "note": "B-type primary (4.7 Msun) with minimum companion mass 8.5 Msun (black hole range); priority follow-up target; in the Jayasinghe et al. (2023) high mass-function SB1 sample."
+  },
+  {
+   "name": "Gaia DR4 4262419694582401920",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4262419694582401920",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "2612.27483 source no. 3"
+   ],
+   "m2": 2.61,
+   "m2_err": "+0.28/-0.27",
+   "period_d": 17.4836,
+   "note": "G/F dwarf (1.15 Msun) with minimum companion mass 2.6 Msun: possibly a very massive neutron star."
+  },
+  {
+   "name": "Gaia BH4",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "6081751760764752640",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 8.76,
+   "m2_err": "+1.29/-0.18",
+   "period_d": 1.877802,
+   "note": "Known DR4 black hole; not in this ellipsoidal sample (classified as solar-like), but its ~1% ellipsoidal signal is recovered."
+  }
+ ]
+}

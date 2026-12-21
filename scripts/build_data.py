@@ -67,7 +67,7 @@ js = "window.DATA = " + json.dumps(out, ensure_ascii=False) + ";\n"
 (ROOT / "assets/data.js").write_text(js)
 # Stamp the pages with a content hash so browsers fetch new data after an update.
 ver = hashlib.sha1(js.encode()).hexdigest()[:8]
-for page in ("index.html", "systems.html", "papers.html", "impostors.html"):
+for page in ("index.html", "systems.html", "papers.html", "impostors.html", "catalogue.html"):
     f = ROOT / page
     f.write_text(re.sub(r'assets/data\.js(\?v=\w+)?"', f'assets/data.js?v={ver}"', f.read_text()))
 # Date the sitemap by the newest paper, so search engines recrawl after a data update.

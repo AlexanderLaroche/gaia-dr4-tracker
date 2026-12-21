@@ -1,0 +1,25 @@
+{
+ "arxiv": "2612.04725",
+ "title": "A potential massive black hole in AS 386",
+ "source": "arXiv source (main.tex): Sect. 1, Table 1 (orbit), Sect. 2.3",
+ "complete": true,
+ "count_check": "1 system, claim-cand. Matches the tracker event (1 null -> cand). AS 386 was a pre-DR4 spectroscopic BH candidate (Khokhlov et al. 2018), but it has no pre-DR4 event or impostor entry on the tracker, so this is its first count. It is not in the DR4 bh_two_body_orbit table. Janssens et al. (2612.10109, Sect. 5.4) also discuss AS 386 (Gaia DR3 2061686870220386816) as a mention, outside their 23.",
+ "systems": [
+  {
+   "name": "AS 386",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2061686870220386816",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "IRAS 20090+3809"
+   ],
+   "m2": 22.22,
+   "m2_err": "+3.16/-2.91",
+   "period_d": 131.259,
+   "note": "DR4 epoch astrometry + published RVs: f_M = 8.69 Msun, 95% lower bound 6.62 Msun; 22-24 Msun with Geneva/MIST primary masses, if the companion is dark."
+  }
+ ]
+}

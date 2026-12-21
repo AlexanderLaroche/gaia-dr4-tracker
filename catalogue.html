@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue · Gaia DR4 Compact Object Tracker</title>
+<meta name="description" content="Every black hole and neutron star claimed with Gaia DR4, one row per system: Gaia and SIMBAD names, mass, period, status and the papers behind it.">
+<link rel="canonical" href="https://alexanderlaroche.github.io/gaia-dr4-tracker/catalogue.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gaia DR4 Compact Object Tracker">
+<meta property="og:title" content="Catalogue · Gaia DR4 Compact Object Tracker">
+<meta property="og:description" content="Every black hole and neutron star claimed with Gaia DR4, one row per system: Gaia and SIMBAD names, mass, period, status and the papers behind it.">
+<meta property="og:url" content="https://alexanderlaroche.github.io/gaia-dr4-tracker/catalogue.html">
+<meta property="og:image" content="https://alexanderlaroche.github.io/gaia-dr4-tracker/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gaia DR4 Compact Object Tracker: counts of Gaia DR4 black hole candidates over time">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Catalogue · Gaia DR4 Compact Object Tracker">
+<meta name="twitter:description" content="Every black hole and neutron star claimed with Gaia DR4, one row per system: Gaia and SIMBAD names, mass, period, status and the papers behind it.">
+<meta name="twitter:image" content="https://alexanderlaroche.github.io/gaia-dr4-tracker/assets/og.png">
+<link rel="stylesheet" href="assets/style.css?v=15">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Gaia DR4 Compact Object Tracker</a>
+  <nav><a href="index.html">Graph</a><a href="systems.html">Status changes</a><a href="papers.html">Papers</a><a href="impostors.html">Impostors</a><a href="catalogue.html" aria-current="page">Catalogue</a></nav>
+  <a class="home-link" href="https://alexanderlaroche.github.io/">Alexander Laroche&nbsp;<span aria-hidden="true">→</span></a>
+</div></header>
+<main><div class="wrap">
+  <h1>Catalogue</h1>
+  <p class="lede">Every black hole and neutron star candidate on the tracker, one row per system. Systems seen in several papers are matched by Gaia ID, name and position, and each status follows its papers in date order. Click a row to see its papers.</p>
+  <div class="filters controls" role="group" aria-label="Filter by type">
+    <button type="button" data-pop="all" aria-pressed="true">All</button>
+    <button type="button" data-pop="BH" aria-pressed="false">Black holes</button>
+    <button type="button" data-pop="NS" aria-pressed="false">Neutron stars</button>
+  </div>
+  <div class="filters controls" role="group" aria-label="Filter by status">
+    <button type="button" data-st="all" aria-pressed="true">Any status</button>
+    <button type="button" data-st="conf" aria-pressed="false">Confirmed</button>
+    <button type="button" data-st="cand" aria-pressed="false">Uncertain</button>
+    <button type="button" data-st="ref" aria-pressed="false">Refuted</button>
+  </div>
+  <p><input type="search" id="q" placeholder="Search a name, Gaia or SIMBAD ID" aria-label="Search systems" class="search"> <span class="small muted" id="shown"></span></p>
+  <div class="table-scroll"><table id="tbl">
+    <thead><tr><th>System</th><th>Type</th><th>Status</th><th class="num" title="Companion mass (Msun)">Mass</th><th class="num" title="Orbital period (days)">Period</th><th title="Gaia DR3 source_id (links to SIMBAD), or DR4 if there is no DR3 match">Gaia ID</th><th title="First claimed">First</th><th class="num" title="Number of papers">Papers</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+</div></main>
+<footer><div class="wrap">Built from the papers' tables and catalogues (<code>data/extract/</code>), merged by <code>scripts/build_systems.py</code>. Names from SIMBAD.</div><div class="wrap byline">Made by <a href="https://alexanderlaroche.github.io/">Alexander Laroche</a>. Research, papers and more on <a href="https://alexanderlaroche.github.io/">my website</a>.</div></footer>
+<script src="assets/data.js?v=957d1e3b"></script>
+<script src="assets/chart.js?v=12"></script>
+<script src="assets/systems.js?v=efd16732"></script>
+<script>
+(function () {
+  const S = (window.SYSTEMS || { systems: [] }).systems, { esc, sortable, sortRows } = window.Tracker;
+  const NAME = { conf: "confirmed", cand: "uncertain", ref: "refuted" };
+  const VERB = { "claim-cand": "claimed (uncertain)", "claim-conf": "claimed (confirmed)", confirm: "confirmed",
+    refute: "refuted", "reject-same-paper": "proposed and rejected", downgrade: "back to uncertain", mention: "discussed" };
+  const byId = Object.fromEntries(window.DATA.papers.map((p) => [p.arxiv, p]));
+  const who = (h) => { const p = byId[h.arxiv]; return h.who || (p ? p.authors[0].trim() + (p.authors.length > 1 ? " et al." : "") : h.arxiv); };
+  const link = (h) => h.arxiv && h.arxiv.startsWith("http") ? h.arxiv : `https://arxiv.org/abs/${h.arxiv}`;
+  const simbad = (s) => s.simbad ? `https://simbad.cds.unistra.fr/simbad/sim-id?Ident=${encodeURIComponent(s.simbad)}`
+    : s.gaia_dr3 ? `https://simbad.cds.unistra.fr/simbad/sim-id?Ident=${encodeURIComponent("Gaia DR3 " + s.gaia_dr3)}` : null;
+  const num = (v, d) => (typeof v === "number" ? v.toFixed(d) : v ?? "");
+  const KEYS = { name: (s) => s.name.toLowerCase(), pop: (s) => s.pop, status: (s) => s.status,
+    m2: (s) => (typeof s.m2 === "number" ? s.m2 : -1), period: (s) => (typeof s.period_d === "number" ? s.period_d : -1),
+    dr3: (s) => s.gaia_dr3 || s.gaia_dr4 || "", first: (s) => s.first, n: (s) => s.papers.length };
+  S.forEach((s) => { s.date = s.first; s.hay = [s.name, s.simbad, s.gaia_dr3, s.gaia_dr4, ...s.aliases].filter(Boolean).join(" ").toLowerCase(); });
+  let pop = "all", st = "all", q = "", sort, open = new Set();
+  function render() {
+    const list = sortRows(S.filter((s) => (pop === "all" || s.pop === pop) && (st === "all" || s.status === st) && (!q || s.hay.includes(q))),
+      KEYS[sort.key], sort.dir);
+    document.getElementById("shown").textContent = `${list.length} of ${S.length} systems`;
+    document.getElementById("rows").innerHTML = list.map((s) => {
+      const sim = simbad(s);
+      const row = `<tr class="sys" data-id="${esc(s.name)}" tabindex="0">
+        <td><b>${esc(s.name)}</b>${s.impostor ? ` <a class="small" href="impostors.html">impostor</a>` : ""}
+          ${s.simbad && s.simbad !== s.name ? `<div class="small muted">${esc(s.simbad)}</div>` : ""}</td>
+        <td>${s.pop}</td>
+        <td><span class="badge b-${s.status}">${NAME[s.status]}</span></td>
+        <td class="num">${esc(num(s.m2, 1))}</td>
+        <td class="num">${esc(num(s.period_d, 1))}</td>
+        <td class="small">${s.gaia_dr3 ? `<a href="${sim}">DR3 ${esc(s.gaia_dr3)}</a>` : s.gaia_dr4 ? `DR4 ${esc(s.gaia_dr4)}` : (sim ? `<a href="${sim}">SIMBAD</a>` : "")}</td>
+        <td class="date">${s.first}</td>
+        <td class="num">${s.papers.length}</td></tr>`;
+      const detail = open.has(s.name) ? `<tr class="detail"><td colspan="8">
+        ${s.aliases.length ? `<div class="small muted">Also: ${esc(s.aliases.join(", "))}</div>` : ""}
+        ${s.gaia_dr4 ? `<div class="small muted">Gaia DR4 ${esc(s.gaia_dr4)}</div>` : ""}
+        ${typeof s.ra === "number" ? `<div class="small muted">RA ${s.ra.toFixed(5)}, Dec ${s.dec.toFixed(5)}</div>` : ""}
+        <ul class="refs small">${s.papers.map((h) => `<li><span class="date">${h.date}</span> <a href="${esc(link(h))}">${esc(who(h))}</a>: ${VERB[h.verdict]}${h.note ? `. <span class="muted">${esc(h.note)}</span>` : ""}</li>`).join("")}</ul>
+      </td></tr>` : "";
+      return row + detail;
+    }).join("");
+  }
+  document.getElementById("rows").addEventListener("click", (ev) => {
+    if (ev.target.closest("a")) return;
+    const tr = ev.target.closest("tr.sys"); if (!tr) return;
+    const id = tr.dataset.id; open.has(id) ? open.delete(id) : open.add(id); render();
+  });
+  document.getElementById("rows").addEventListener("keydown", (ev) => {
+    if (ev.key === "Enter" && ev.target.matches("tr.sys")) ev.target.click();
+  });
+  document.querySelectorAll("[data-pop]").forEach((b) => b.addEventListener("click", () => {
+    pop = b.dataset.pop; document.querySelectorAll("[data-pop]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); render(); }));
+  document.querySelectorAll("[data-st]").forEach((b) => b.addEventListener("click", () => {
+    st = b.dataset.st; document.querySelectorAll("[data-st]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); render(); }));
+  document.getElementById("q").addEventListener("input", (ev) => { q = ev.target.value.trim().toLowerCase(); render(); });
+  sort = sortable(document.getElementById("tbl"),
+    [{ key: "name", dir: 1 }, { key: "pop", dir: 1 }, { key: "status", dir: 1 }, { key: "m2", dir: -1 },
+     { key: "period", dir: -1 }, { key: "dr3", dir: 1 }, { key: "first", dir: -1 }, { key: "n", dir: -1 }],
+    { key: "first", dir: -1 }, (s) => { sort = s; render(); });
+  render();
+})();
+</script>
+</body>
+</html>

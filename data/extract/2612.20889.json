@@ -1,0 +1,69 @@
+{
+ "arxiv": "2612.20889",
+ "title": "Orbital Properties of PSR J2032+4127 and PSR J2108+4516 Revealed by Gaia DR4",
+ "source": "Abstract, Table 1 (ATNF positions, DR4 ids) and Table tab:3 (adopted timing solutions: gamma-ray solution for J2032+4127, CHIME model 2 for J2108+4516) of the arXiv source. J1302-6350 DR4 id from 2612.24397 and the Gaia archive. DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "2 claim-conf (PSR J2032+4127, PSR J2108+4516) plus 1 mention (PSR J1302-6350 = PSR B1259-63). The tracker event moves 3 NSs null -> conf, so it counts one more. MISMATCH / DOUBLE COUNT: J1302-6350 is the same pulsar as PSR B1259-63, which the tracker counts again from 2612.24397 (null -> conf). This paper detects its Gaia orbit but defers to the authors' earlier paper (Li et al., arXiv 2612.15999, not on the tracker).",
+ "systems": [
+  {
+   "name": "PSR J2032+4127",
+   "pop": "NS",
+   "verdict": "claim-conf",
+   "gaia_dr3": "2067835682818358400",
+   "gaia_dr4": "2067835682818358400",
+   "ra": 308.05466,
+   "dec": 41.45675,
+   "other_ids": [
+    "PSR J2032+4127",
+    "[MT91] 213",
+    "TIC 17035611",
+    "2MASS J20321312+4127243"
+   ],
+   "m2": 1.99,
+   "m2_err": "+0.21/-0.16",
+   "period_d": 19110.5,
+   "note": "Gaia DR4 detects the orbit of the Be star MT91 213 around this known pulsar (~46-52 yr, e ~0.98); with the gamma-ray timing solution, Mp ~2.0 and Mc ~13.6 Msun."
+  },
+  {
+   "name": "PSR J2108+4516",
+   "pop": "NS",
+   "verdict": "claim-conf",
+   "gaia_dr3": "2162555482829978496",
+   "gaia_dr4": "2162555482829978496",
+   "ra": 317.09726,
+   "dec": 45.2736,
+   "other_ids": [
+    "PSR J2108+4516",
+    "EM* UHA 138",
+    "TIC 136094905",
+    "TYC 3588-11669-1",
+    "2MASS J21082334+4516250"
+   ],
+   "m2": 2.53,
+   "m2_err": "+0.30/-0.37",
+   "period_d": 269.436,
+   "note": "Gaia DR4 detects the 269 d orbit of the OBe companion of this known pulsar; with radio timing, Mp ~2.5 and Mc ~16.1 Msun."
+  },
+  {
+   "name": "PSR J1302-6350",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "5862299960127967488",
+   "gaia_dr4": "5862299960127967488",
+   "ra": 195.698482,
+   "dec": -63.835731,
+   "other_ids": [
+    "PSR B1259-63",
+    "LS 2883",
+    "CPD-63 2495",
+    "TIC 439164152",
+    "TYC 8997-1597-1",
+    "2MASS J13024765-6350085"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 1236.72,
+   "note": "Third significant Gaia DR4 orbit (Delta BIC 30.8); already analysed in the authors' earlier paper (arXiv 2612.15999), so no new masses here."
+  }
+ ]
+}

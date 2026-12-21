@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.12685",
+ "title": "Comment on \"The dark companion of J0008+0128 need not be a supermassive neutron star\"",
+ "source": "arXiv source (main.tex); abstract and text",
+ "complete": true,
+ "count_check": "1 system, verdict mention. Matches the tracker event (no moves). J0008+0128 is not counted on the tracker; this reply uses the DR4 nss_two_body_orbit inclination (94.4 deg) in a joint fit.",
+ "systems": [
+  {
+   "name": "J0008+0128",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 1.99,
+   "m2_err": "+0.09/-0.09",
+   "period_d": 1218.0,
+   "note": "Reply by the discovery team: DR4 joint astrometry + RV fit gives 1.7-2.5 Msun, best 2.0 Msun, so it remains a supermassive neutron star candidate. No source_id is given in this paper (DR3 2546630699873483008 per 2612.01367)."
+  }
+ ]
+}

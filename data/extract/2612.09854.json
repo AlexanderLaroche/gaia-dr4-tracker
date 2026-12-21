@@ -1,0 +1,65 @@
+{
+ "arxiv": "2612.09854",
+ "title": "Mapping the Gaia DR4 Black Hole Candidates with LAMOST Spectroscopic Observations",
+ "source": "arXiv source (sample701.tex): abstract, Sect. 2-3, Tables 1-2",
+ "complete": true,
+ "count_check": "4 systems: 1 refute (BHOI-027), 3 mention (BH6, BHOI-037, BHOI-059). Matches the tracker event (1 cand -> ref). BHOI-027 is a DR4 confidence-level-2 (uncertain) candidate.",
+ "systems": [
+  {
+   "name": "Gaia BHOI-027",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": null,
+   "gaia_dr4": "1375023957225438976",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 0.5,
+   "m2_err": "+0.06/-0.06",
+   "period_d": 420.1,
+   "note": "Five LAMOST RVs (2017-2026) vary by only ~30 km/s, against the catalogue K1 = 260 km/s; joint fit gives e = 0.725, K1 = 15.9 km/s and M2 ~0.5 Msun (catalogue: P = 417.7 d, M2 = 3.65 Msun)."
+  },
+  {
+   "name": "Gaia BH6",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "482419939396318208",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 9.8,
+   "m2_err": "+1.67/-1.57",
+   "period_d": 2951.0,
+   "note": "LAMOST spectrum with He II: the visible star is a hot subdwarf (Teff ~43 kK, log g 5.65); catalogue BH mass unchanged."
+  },
+  {
+   "name": "Gaia BHOI-037",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1825519537883374080",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 2546.6,
+   "note": "Single LAMOST MRS epoch agrees with the DR4 AstroSpectroSB1 orbit; red-giant LPV, needs multi-year RVs."
+  },
+  {
+   "name": "Gaia BHOI-059",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2232326539342829056",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 8.09,
+   "m2_err": "+0.48/-0.49",
+   "period_d": 141.57,
+   "note": "Single LAMOST LRS RV (B6 star) lies 6 km/s from the Gaia + HERMES prediction: a one-phase check, no status change."
+  }
+ ]
+}

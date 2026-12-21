@@ -1,0 +1,198 @@
+{
+ "arxiv": null,
+ "title": "Pre-DR4 black hole impostors (data/impostors.json)",
+ "source": "Systems in data/impostors.json. Positions and DR3 ids from Gaia DR3 gaia_source (epoch 2016.0); DR3 ids from the papers where given (LB-1: 2612.04724; HR 6819, MWC 656, V723 Mon, Giraffe, ALS 8814, BE Lyn: 2612.06390 DR4 ids, DR3 equal via gaiadr4.dr3_neighbourhood) or from Gaia cone searches at positions from the MAST name resolver (HD 96670), Saracino et al. 2111.06506 (NGC 1850 BH1) and VizieR J/A+A/456/623 (NGC 2004#115). DR4 ids from gaiadr4.dr3_neighbourhood (probable_match). TIC/2MASS/Tycho-2/HIP from the MAST TIC cone search and the Gaia DR3 best-neighbour tables; HD numbers from the papers or the MAST resolver's SIMBAD names (SIMBAD itself was down during a CDS outage). Periods from the papers (2612.04724, 2612.06390 reference orbits, 2111.06506, 2111.12173). m2 is null because each claimed mass was refuted; the claimed mass is in the note.",
+ "complete": true,
+ "count_check": "10 refute, one per entry in data/impostors.json. build_data.py adds each as claim null -> cand and refutation cand -> ref, so the tracker counts 10 BH refutations; matches.",
+ "systems": [
+  {
+   "name": "LB-1",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "3425096028968232832",
+   "gaia_dr4": "3425096028970503168",
+   "ra": 92.954484,
+   "dec": 22.825738,
+   "other_ids": [
+    "LS V +22 25",
+    "TIC 45796991",
+    "2MASS J06114907+2249326"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 78.8,
+   "note": "Claimed ~70 Msun black hole (claim 1911.11989); refuted 2004.12882: stripped star plus Be star."
+  },
+  {
+   "name": "HR 6819",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "6649357561810851328",
+   "gaia_dr4": "6649357561810851328",
+   "ra": 274.281353,
+   "dec": -56.023407,
+   "other_ids": [
+    "HD 167128",
+    "HIP 89605",
+    "TYC 8748-2276-1",
+    "TIC 118842700",
+    "2MASS J18170753-5601240"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 40.3261,
+   "note": "Claimed black hole of at least 4.2 Msun in a naked-eye triple (claim 2005.02541); refuted 2006.10770: stripped star plus Be star."
+  },
+  {
+   "name": "MWC 656",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "1982359580155628160",
+   "gaia_dr4": "1982359580155628160",
+   "ra": 340.738741,
+   "dec": 44.721725,
+   "other_ids": [
+    "HD 215227",
+    "HIP 112148",
+    "TYC 3226-1181-1",
+    "TIC 153880067",
+    "2MASS J22425730+4443183"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 59.037,
+   "note": "Claimed Be + black hole binary, 3.8-6.9 Msun (claim 1401.3711); refuted 2308.08642: companion about 1 Msun, later shown to be a hot stripped star."
+  },
+  {
+   "name": "V723 Mon (the Unicorn)",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "3104145904761393408",
+   "gaia_dr4": "3104145904761393408",
+   "ra": 97.269405,
+   "dec": -5.572215,
+   "other_ids": [
+    "V* V723 Mon",
+    "HIP 30891",
+    "TYC 4793-654-1",
+    "TIC 43077836",
+    "2MASS J06290465-0534203"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 59.9398,
+   "note": "Claimed ~3 Msun mass-gap black hole (claim 2101.02212); refuted 2203.06348: stripped giant with a luminous subgiant companion."
+  },
+  {
+   "name": "NGC 1850 BH1",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "4661271076629200256",
+   "gaia_dr4": "4661271076665918976",
+   "ra": 77.194524,
+   "dec": -68.765461,
+   "other_ids": [
+    "TIC 40343743",
+    "2MASS J05084672-6845551"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 5.0402,
+   "note": "LMC cluster star claimed to host an ~11 Msun black hole (claim 2111.06506); refuted 2111.07925: stripped star with a luminous companion. Gaia id from a 0.14 arcsec positional match to the paper's coordinates (77.1945, -68.7655) in a crowded field."
+  },
+  {
+   "name": "NGC 2004#115",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "4660132601032109824",
+   "gaia_dr4": "4660132601032109824",
+   "ra": 82.769349,
+   "dec": -67.309709,
+   "other_ids": [
+    "Cl* NGC 2004 ELS 115",
+    "TIC 391746466",
+    "2MASS J05310463-6718352"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 2.92,
+   "note": "LMC B star claimed to host a ~25 Msun black hole in a triple (claim 2111.12173); refuted 2112.05030: the unseen companion is a 2-3 Msun star. Gaia id from a 0.15 arcsec positional match to the VLT-FLAMES position (Evans et al. 2006, V = 15.44; Gaia G = 15.48)."
+  },
+  {
+   "name": "2M04123153+6738486 (the Giraffe)",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "490450875403620352",
+   "gaia_dr4": "490450875403620352",
+   "ra": 63.131407,
+   "dec": 67.646834,
+   "other_ids": [
+    "2MASS J04123153+6738486",
+    "TIC 102780470"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 81.1643,
+   "note": "Claimed 2-3 Msun mass-gap black hole or heavy neutron star in v1 (claim 2201.11131); refuted 2203.06348: stripped giant with a luminous subgiant companion."
+  },
+  {
+   "name": "HD 96670",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "5337747731560719616",
+   "gaia_dr4": "5337747731560719616",
+   "ra": 166.808,
+   "dec": -59.873098,
+   "other_ids": [
+    "HD 96670",
+    "HIP 54358",
+    "TYC 8628-3-1",
+    "TIC 306492084",
+    "2MASS J11071394-5952231"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 5.3,
+   "note": "Claimed ~6 Msun black hole X-ray binary candidate (claim 2211.04518, ApJ 2021); refuted 2503.08190: O giant with a stripped helium star. Period approximate (~5.3 d, as quoted in 2111.12173)."
+  },
+  {
+   "name": "ALS 8814",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "3425138463244391680",
+   "gaia_dr4": "3425138463244391680",
+   "ra": 93.644026,
+   "dec": 22.90951,
+   "other_ids": [
+    "HD 253754",
+    "TYC 1877-529-1",
+    "TIC 46117216",
+    "2MASS J06143457+2254343"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 176.55,
+   "note": "Claimed Be star with a black hole of at least 9.8 Msun (claim 2505.23151); refuted 2509.01545: rapidly rotating luminous companion, likely a triple."
+  },
+  {
+   "name": "BE Lyncis",
+   "pop": "BH",
+   "verdict": "refute",
+   "gaia_dr3": "819077377476613888",
+   "gaia_dr4": "819077377476613888",
+   "ra": 139.571635,
+   "dec": 46.153145,
+   "other_ids": [
+    "V* BE Lyn",
+    "HIP 45649",
+    "TYC 3425-1038-1",
+    "TIC 56914404",
+    "2MASS J09181718+4609112"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Delta Scuti star claimed to host a black hole of at least 17.5 Msun on a 15.9 yr, e = 0.9989 orbit (claim 2601.12999); refuted 2601.22071: Hipparcos and Gaia astrometry rule the orbit out, so no period is given."
+  }
+ ]
+}

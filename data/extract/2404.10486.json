@@ -1,0 +1,27 @@
+{
+ "arxiv": "2404.10486",
+ "title": "Discovery of a dormant 33 solar-mass black hole in pre-release Gaia astrometry",
+ "source": "Sect. 2.1 (identifiers), Table orbit_params (combined solution, DR4 coordinates at J2017.5) and abstract of the arXiv source. DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 claim-conf (Gaia BH3). Matches the tracker event (1 BH null -> conf).",
+ "systems": [
+  {
+   "name": "Gaia BH3",
+   "pop": "BH",
+   "verdict": "claim-conf",
+   "gaia_dr3": "4318465066420528000",
+   "gaia_dr4": "4318465066420528000",
+   "ra": 294.8278502301,
+   "dec": 14.9309190869,
+   "other_ids": [
+    "LS II +14 13",
+    "2MASS J19391872+1455542",
+    "TIC 73788466"
+   ],
+   "m2": 32.7,
+   "m2_err": "+0.82/-0.82",
+   "period_d": 4253.1,
+   "note": "Very metal-poor giant with a 32.7 Msun dark companion in an 11.6 yr orbit, from pre-release DR4 astrometry plus RVs."
+  }
+ ]
+}

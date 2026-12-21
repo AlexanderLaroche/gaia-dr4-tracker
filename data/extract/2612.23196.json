@@ -1,0 +1,25 @@
+{
+ "arxiv": "2612.23196",
+ "title": "A Mass-Gap Black Hole Candidate in a 63-Day Binary Identified with Gaia DR4",
+ "source": "arXiv source (front.tex, main.tex abstract, system_table.tex, review_selection.tex)",
+ "complete": true,
+ "count_check": "1 system, claim-cand. Matches the tracker event (1 null -> cand, pop BH). Pop is BH because the paper presents it as a mass-gap black hole candidate; at 4.6 Msun it is in the mass-gap range that CLAUDE.md otherwise puts under NS. Not in the DR4 BH list (it fails the official mass-ratio cut); no DR4 astrometric orbit.",
+ "systems": [
+  {
+   "name": "Gaia DR4 5880159842877908352",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5880159842877908352",
+   "ra": 228.147874,
+   "dec": -57.901365,
+   "other_ids": [
+    "OGLE-GD-ELL-009548"
+   ],
+   "m2": 4.62,
+   "m2_err": "+0.63/-0.56",
+   "period_d": 63.298,
+   "note": "Ellipsoidal giant (0.68 Msun) with a 4.6 Msun dark companion from a joint astrometry + RV + light-curve fit; a pair of rapidly rotating stars (4.57 Msun) remains viable."
+  }
+ ]
+}

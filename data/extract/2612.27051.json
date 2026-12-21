@@ -1,0 +1,29 @@
+{
+ "arxiv": "2612.27051",
+ "title": "HD 165353: The Nearest Known Neutron-Star Candidate Orbiting a Sun-like Star, 250 Light-Years Away",
+ "source": "Abstract, Sect. 1-2 (identifiers, sexagesimal position converted to degrees) and Table tab:orbit plus numbers.tex macros (M2 = 1.40 [1.36, 1.44], P = 3584 +64/-63 d) of the arXiv source. DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 mention (HD 165353 = Salina 1, counted from 2612.20262). Matches the tracker event (no moves). The paper also discusses pi Scl and other nearby dark-companion claims as not qualifying; they are not listed.",
+ "systems": [
+  {
+   "name": "HD 165353",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "6706374111666408960",
+   "gaia_dr4": "6706374111666408960",
+   "ra": 272.037083,
+   "dec": -48.855833,
+   "other_ids": [
+    "HD 165353",
+    "CD-48 12294",
+    "TIC 365019343",
+    "TYC 8365-476-1",
+    "2MASS J18080879-4851187"
+   ],
+   "m2": 1.4,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 3584,
+   "note": "Independent DR4 analysis of the same object as Salina 1: unseen companion of 1.40 Msun on a 9.8 yr orbit, claims priority via a Zenodo record of 11 Dec 2026."
+  }
+ ]
+}

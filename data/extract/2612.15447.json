@@ -1,0 +1,29 @@
+{
+ "arxiv": "2612.15447",
+ "title": "The environment and nature of MWC 656 in Gaia DR4",
+ "source": "Abstract, Sect. 1 and Table tab:astrometry (DR4 id, J2017.5 position) of the arXiv source; period is the adopted spectroscopic one (Mueller-Horn et al. 2026). DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 mention (MWC 656). Matches the tracker event (no moves; MWC 656 is counted as a refuted impostor). The paper also reports a likely A0V tertiary 18 arcsec away (not a compact object, not listed).",
+ "systems": [
+  {
+   "name": "MWC 656",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "1982359580155628160",
+   "gaia_dr4": "1982359580155628160",
+   "ra": 340.73873941,
+   "dec": 44.72172336,
+   "other_ids": [
+    "HD 215227",
+    "HIP 112148",
+    "TYC 3226-1181-1",
+    "TIC 153880067",
+    "2MASS J22425730+4443183"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 59.037,
+   "note": "DR4 epoch astrometry gives a 95% upper limit of 0.061 mas on the photocentre orbit, below the 0.120 mas predicted for the representative black hole model; consistent with a stripped companion (M2 ~1.5 Msun from Mueller-Horn et al.)."
+  }
+ ]
+}

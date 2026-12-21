@@ -1,0 +1,368 @@
+{
+ "arxiv": "2405.00089",
+ "title": "A population of neutron star candidates in wide orbits from Gaia astrometry",
+ "source": "Table tab:sample (names, P, M2, DR3 ids from joint Gaia + RV fits) of the arXiv source; positions are Gaia DR3 gaia_source (epoch 2016.0). DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "21 systems: 20 claim-cand plus 1 mention (J1432-1021 = Gaia NS1, counted from 2402.06722). Matches the tracker event (20 NS null -> cand). Not listed: Table tab:all_cands, which reviews ~60 earlier DR3 candidates from Andrews et al. 2022 and Shahaf et al. 2023 (about 15 ruled out by RVs); those candidates are not on the tracker. Note an inconsistency in the paper: tab:all_cands marks DR3 1581117310088807552 (P 927 d) as one of the 21 and omits 1007185297091149824, but tab:sample gives 1007185297091149824 for J0634+6256 and its 2MASS position (J06344455+6256017) matches that name, so this file follows tab:sample.",
+ "systems": [
+  {
+   "name": "J0553-1349",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "2995961897685517312",
+   "gaia_dr4": "2995961897685517312",
+   "ra": 88.471498,
+   "dec": -13.832019,
+   "other_ids": [
+    "TIC 317598798",
+    "2MASS J05535315-1349553"
+   ],
+   "m2": 1.33,
+   "m2_err": "+0.05/-0.05",
+   "period_d": 189.1,
+   "note": "Solar-type star with a 1.33 Msun dark companion in a 189.1 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J2057-4742",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "6481502062263141504",
+   "gaia_dr4": "6481502062263141504",
+   "ra": 314.4933,
+   "dec": -47.700608,
+   "other_ids": [
+    "TIC 126603543",
+    "2MASS J20575839-4742021"
+   ],
+   "m2": 1.31,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 230.15,
+   "note": "Solar-type star with a 1.31 Msun dark companion in a 230.15 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J1553-6846",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "5820382041374661888",
+   "gaia_dr4": "5820382041374661888",
+   "ra": 238.393743,
+   "dec": -68.778671,
+   "other_ids": [
+    "TIC 447047051",
+    "2MASS J15533449-6846430"
+   ],
+   "m2": 1.323,
+   "m2_err": "+0.032/-0.032",
+   "period_d": 310.17,
+   "note": "Solar-type star with a 1.323 Msun dark companion in a 310.17 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J2102+3703",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1871419337958702720",
+   "gaia_dr4": "1871419337958702720",
+   "ra": 315.619657,
+   "dec": 37.063702,
+   "other_ids": [
+    "TIC 314506494",
+    "2MASS J21022872+3703493"
+   ],
+   "m2": 1.473,
+   "m2_err": "+0.034/-0.034",
+   "period_d": 481.04,
+   "note": "Solar-type star with a 1.473 Msun dark companion in a 481.04 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0742-4749",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "5530442371304582912",
+   "gaia_dr4": "5530442371304582912",
+   "ra": 115.565454,
+   "dec": -47.824071,
+   "other_ids": [
+    "TIC 123695327",
+    "2MASS J07421572-4749270"
+   ],
+   "m2": 1.28,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 497.6,
+   "note": "Solar-type star with a 1.28 Msun dark companion in a 497.6 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0152-2049",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "5136025521527939072",
+   "gaia_dr4": "5136025521527939072",
+   "ra": 28.212043,
+   "dec": -20.818234,
+   "other_ids": [
+    "TIC 266680689",
+    "2MASS J01525070-2049051",
+    "TYC 5858-1844-1"
+   ],
+   "m2": 1.291,
+   "m2_err": "+0.024/-0.024",
+   "period_d": 536.14,
+   "note": "Solar-type star with a 1.291 Msun dark companion in a 536.14 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0003-5604",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "4922744974687373440",
+   "gaia_dr4": "4922744974687373440",
+   "ra": 0.857671,
+   "dec": -56.075554,
+   "other_ids": [
+    "TIC 201251330",
+    "2MASS J00032579-5604316"
+   ],
+   "m2": 1.34,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 561.83,
+   "note": "Solar-type star with a 1.34 Msun dark companion in a 561.83 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J1733+5808",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1434445448240677376",
+   "gaia_dr4": "1434445448240677376",
+   "ra": 263.395314,
+   "dec": 58.146272,
+   "other_ids": [
+    "TIC 423024939",
+    "2MASS J17333490+5808463"
+   ],
+   "m2": 1.362,
+   "m2_err": "+0.030/-0.030",
+   "period_d": 570.94,
+   "note": "Solar-type star with a 1.362 Msun dark companion in a 570.94 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J1150-2203",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "3494029910469026432",
+   "gaia_dr4": "3494029910469026432",
+   "ra": 177.720109,
+   "dec": -22.064034,
+   "other_ids": [
+    "TIC 22322550",
+    "2MASS J11505285-2203504"
+   ],
+   "m2": 1.39,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 631.81,
+   "note": "Solar-type star with a 1.39 Msun dark companion in a 631.81 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J1449+6919",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1694708646628402048",
+   "gaia_dr4": "1694708646628402048",
+   "ra": 222.326162,
+   "dec": 69.317292,
+   "other_ids": [
+    "TIC 219012316",
+    "2MASS J14491835+6919019"
+   ],
+   "m2": 1.258,
+   "m2_err": "+0.032/-0.032",
+   "period_d": 632.65,
+   "note": "Solar-type star with a 1.258 Msun dark companion in a 632.65 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0217-7541",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "4637171465304969216",
+   "gaia_dr4": "4637171465304969216",
+   "ra": 34.464248,
+   "dec": -75.698167,
+   "other_ids": [
+    "TIC 24693157",
+    "2MASS J02175139-7541532"
+   ],
+   "m2": 1.396,
+   "m2_err": "+0.033/-0.033",
+   "period_d": 636.1,
+   "note": "Solar-type star with a 1.396 Msun dark companion in a 636.1 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0639-3655",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "5580526947012630912",
+   "gaia_dr4": "5580526947012630912",
+   "ra": 99.949185,
+   "dec": -36.930975,
+   "other_ids": [
+    "TIC 148002918",
+    "2MASS J06394780-3655515"
+   ],
+   "m2": 1.7,
+   "m2_err": "+0.07/-0.07",
+   "period_d": 654.6,
+   "note": "Solar-type star with a 1.7 Msun dark companion in a 654.6 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J1739+4502",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1350295047363872512",
+   "gaia_dr4": "1350295047363872512",
+   "ra": 264.983589,
+   "dec": 45.038148,
+   "other_ids": [
+    "TIC 164321821",
+    "2MASS J17395605+4502162"
+   ],
+   "m2": 1.38,
+   "m2_err": "+0.04/-0.04",
+   "period_d": 657.4,
+   "note": "Solar-type star with a 1.38 Msun dark companion in a 657.4 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0036-0932",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "2426116249713980416",
+   "gaia_dr4": "2426116249713980416",
+   "ra": 9.0491,
+   "dec": -9.54392,
+   "other_ids": [
+    "TIC 38395544",
+    "2MASS J00361179-0932380"
+   ],
+   "m2": 1.362,
+   "m2_err": "+0.034/-0.034",
+   "period_d": 719.8,
+   "note": "Solar-type star with a 1.362 Msun dark companion in a 719.8 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J1432-1021 (Gaia NS1)",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "6328149636482597888",
+   "gaia_dr4": "6328149636482597888",
+   "ra": 218.086202,
+   "dec": -10.366347,
+   "other_ids": [
+    "Gaia NS1",
+    "TIC 23750040",
+    "2MASS J14322069-1021572"
+   ],
+   "m2": 1.898,
+   "m2_err": "+0.030/-0.030",
+   "period_d": 730.9,
+   "note": "Gaia NS1, analysed in its own paper (2402.06722) and counted there; refit here with more RVs."
+  },
+  {
+   "name": "J1048+6547",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1058875159778407808",
+   "gaia_dr4": "1058875159778407808",
+   "ra": 162.247684,
+   "dec": 65.798791,
+   "other_ids": [
+    "TIC 149928271",
+    "2MASS J10485944+6547558"
+   ],
+   "m2": 1.52,
+   "m2_err": "+0.07/-0.07",
+   "period_d": 827,
+   "note": "Solar-type star with a 1.52 Msun dark companion in a 827 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J2145+2837",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1801110822095134848",
+   "gaia_dr4": "1801110822095134848",
+   "ra": 326.353235,
+   "dec": 28.623778,
+   "other_ids": [
+    "TIC 452722517",
+    "2MASS J21452473+2837257"
+   ],
+   "m2": 1.396,
+   "m2_err": "+0.035/-0.035",
+   "period_d": 889.5,
+   "note": "Solar-type star with a 1.396 Msun dark companion in a 889.5 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J2244-2236",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "2397135910639986304",
+   "gaia_dr4": "2397135910639986304",
+   "ra": 341.202357,
+   "dec": -22.602093,
+   "other_ids": [
+    "TIC 399572501",
+    "2MASS J22444854-2236073"
+   ],
+   "m2": 1.443,
+   "m2_err": "+0.023/-0.023",
+   "period_d": 938.3,
+   "note": "Solar-type star with a 1.443 Msun dark companion in a 938.3 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0824+5254",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1028887114002082432",
+   "gaia_dr4": "1028887114002082432",
+   "ra": 126.153921,
+   "dec": 52.907593,
+   "other_ids": [
+    "TIC 468423595",
+    "2MASS J08243693+5254272"
+   ],
+   "m2": 1.604,
+   "m2_err": "+0.034/-0.034",
+   "period_d": 1026.7,
+   "note": "Solar-type star with a 1.604 Msun dark companion in a 1026.7 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0230+5950",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "465093354131112960",
+   "gaia_dr4": "465093354131112960",
+   "ra": 37.531509,
+   "dec": 59.8465,
+   "other_ids": [
+    "TIC 444119989",
+    "2MASS J02300752+5950476"
+   ],
+   "m2": 1.401,
+   "m2_err": "+0.034/-0.034",
+   "period_d": 1029,
+   "note": "Solar-type star with a 1.401 Msun dark companion in a 1029 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  },
+  {
+   "name": "J0634+6256",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": "1007185297091149824",
+   "gaia_dr4": "1007185297091149824",
+   "ra": 98.685669,
+   "dec": 62.933813,
+   "other_ids": [
+    "TIC 55483210",
+    "2MASS J06344455+6256017"
+   ],
+   "m2": 1.48,
+   "m2_err": "+0.09/-0.09",
+   "period_d": 1046.0,
+   "note": "Solar-type star with a 1.48 Msun dark companion in a 1046.0 d orbit; Gaia DR3 astrometry plus RV follow-up; likely neutron star, massive white dwarf not fully excluded."
+  }
+ ]
+}

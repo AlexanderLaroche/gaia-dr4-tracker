@@ -1,0 +1,26 @@
+{
+ "arxiv": "2302.07880",
+ "title": "A red giant orbiting a black hole",
+ "source": "Table 1 (physical parameters) and abstract of the arXiv source (DR3 source id in Sect. 2; TIC id in the TESS appendix). DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 claim-conf (Gaia BH2). Matches the tracker event (1 BH null -> conf).",
+ "systems": [
+  {
+   "name": "Gaia BH2",
+   "pop": "BH",
+   "verdict": "claim-conf",
+   "gaia_dr3": "5870569352746779008",
+   "gaia_dr4": "5870569352746779008",
+   "ra": 207.56971624,
+   "dec": -59.239005,
+   "other_ids": [
+    "TIC 207885877",
+    "2MASS J13501675-5914203"
+   ],
+   "m2": 8.9,
+   "m2_err": "+0.3/-0.3",
+   "period_d": 1276.7,
+   "note": "Red giant with an 8.9 Msun dark companion in a 1277 d orbit; Gaia DR3 orbit validated with RVs."
+  }
+ ]
+}

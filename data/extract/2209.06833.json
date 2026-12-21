@@ -1,0 +1,26 @@
+{
+ "arxiv": "2209.06833",
+ "title": "A Sun-like star orbiting a black hole",
+ "source": "Table 1 (physical parameters) and abstract of the arXiv source; Gaia DR3 id from the commented table row and Appendix table of candidates. DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "1 claim-conf (Gaia BH1). Matches the tracker event (1 BH null -> conf). Appendix B (tab:cands) also lists 5 other DR3 solutions screened as possible BHs (4 ruled out, Gaia BH2 left uncertain); they were never presented as candidates, so they are not listed and the tracker does not count them.",
+ "systems": [
+  {
+   "name": "Gaia BH1",
+   "pop": "BH",
+   "verdict": "claim-conf",
+   "gaia_dr3": "4373465352415301632",
+   "gaia_dr4": "4373465352415301632",
+   "ra": 262.17120816,
+   "dec": -0.58109202,
+   "other_ids": [
+    "TIC 125470397",
+    "2MASS J17284110-0034514"
+   ],
+   "m2": 9.62,
+   "m2_err": "+0.18/-0.18",
+   "period_d": 185.59,
+   "note": "G dwarf with a 9.6 Msun dark companion in a 185.6 d orbit; Gaia DR3 astrometric orbit confirmed with RVs."
+  }
+ ]
+}

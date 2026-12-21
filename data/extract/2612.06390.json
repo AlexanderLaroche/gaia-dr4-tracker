@@ -1,0 +1,268 @@
+{
+ "arxiv": "2612.06390",
+ "title": "Gaia DR4 Orbital and Mass Constraints on 14 Binaries Proposed to Host Black Holes",
+ "source": "Table tab:sample_properties (data_tables/sample_table.tex: DR4 ids, aliases, reference P), Table tab:ast_sol and tab:luminous_mass_constraints, Sects. 4-6 and abstract of the arXiv source. Periods are the paper's joint-fit values where the orbit is constrained, otherwise the reference period in tab:sample_properties. ra/dec from Gaia DR4 gaia_source (J2017.5). DR3/DR4 ids cross-matched with gaiadr4.dr3_neighbourhood (probable_match) in the ESA Gaia archive; TIC, 2MASS, Tycho-2 and HIP ids from the MAST TIC cone search (matched through gaiadr3.dr2_neighbourhood) and the Gaia DR3 best-neighbour tables. SIMBAD was unavailable (CDS outage), so names come from the papers and the MAST name resolver.",
+ "complete": true,
+ "count_check": "14 mention. Matches the tracker event (no moves). G3425 is pop NS (mass-gap, ~3.5 Msun) following CLAUDE.md and the 2612.04279 file; all others pop BH as originally presented. All 14 DR4 ids equal the DR3 ids (probable matches).",
+ "systems": [
+  {
+   "name": "J0521 (2MASS J05215658+4359220)",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "207628584632757632",
+   "gaia_dr4": "207628584632757632",
+   "ra": 80.485795,
+   "dec": 43.989415,
+   "other_ids": [
+    "2MASS J05215658+4359220",
+    "TIC 369048064"
+   ],
+   "m2": 1.55,
+   "m2_err": "+0.93/-0.25",
+   "period_d": 83.1361,
+   "note": "Proposed low-mass black hole (Thompson et al. 2019); dark and luminous joint fits give similar mass functions; luminous-companion fit gives M2 = 1.55 Msun."
+  },
+  {
+   "name": "J0412 (2MASS J04123153+6738486, the Giraffe)",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "490450875403620352",
+   "gaia_dr4": "490450875403620352",
+   "ra": 63.131407,
+   "dec": 67.646835,
+   "other_ids": [
+    "2MASS J04123153+6738486",
+    "TIC 102780470"
+   ],
+   "m2": 3.3,
+   "m2_err": "+4.2/-1.1",
+   "period_d": 81.158,
+   "note": "Neglecting companion light biases the orbit; luminous-companion joint fit with the spectroscopic mass ratio gives M2 = 3.3 Msun, poorly constrained."
+  },
+  {
+   "name": "BE Lyn",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "819077377476613888",
+   "gaia_dr4": "819077377476613888",
+   "ra": 139.57164,
+   "dec": 46.153145,
+   "other_ids": [
+    "V* BE Lyn",
+    "HIP 45649",
+    "TYC 3425-1038-1",
+    "TIC 56914404",
+    "2MASS J09181718+4609112"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 5811,
+   "note": "No reliable astrometric orbit: DR4 covers only part of the proposed 5811 d, e ~0.999 orbit; Hipparcos and Gaia proper motions challenge the massive companion."
+  },
+  {
+   "name": "MWC 656",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "1982359580155628160",
+   "gaia_dr4": "1982359580155628160",
+   "ra": 340.738739,
+   "dec": 44.721723,
+   "other_ids": [
+    "HD 215227",
+    "HIP 112148",
+    "TYC 3226-1181-1",
+    "TIC 153880067",
+    "2MASS J22425730+4443183"
+   ],
+   "m2": 0.8,
+   "m2_err": "+0.76/-0.36",
+   "period_d": 59.074,
+   "note": "Small photocentric orbit; luminous-companion joint fit gives M2 = 0.80 Msun with the spectroscopic mass-ratio prior."
+  },
+  {
+   "name": "V723 Mon",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "3104145904761393408",
+   "gaia_dr4": "3104145904761393408",
+   "ra": 97.269404,
+   "dec": -5.572208,
+   "other_ids": [
+    "V* V723 Mon",
+    "HIP 30891",
+    "TYC 4793-654-1",
+    "TIC 43077836",
+    "2MASS J06290465-0534203"
+   ],
+   "m2": 2.6,
+   "m2_err": "+0.20/-0.16",
+   "period_d": 59.93898,
+   "note": "Allowing companion light changes the orbit; luminous-companion joint fit lowers the companion to 2.60 Msun."
+  },
+  {
+   "name": "ALS 8814",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "3425138463244391680",
+   "gaia_dr4": "3425138463244391680",
+   "ra": 93.644026,
+   "dec": 22.909509,
+   "other_ids": [
+    "HD 253754",
+    "TYC 1877-529-1",
+    "TIC 46117216",
+    "2MASS J06143457+2254343"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 176.53,
+   "note": "Joint orbital solutions remain poorly constrained; no useful mass."
+  },
+  {
+   "name": "G3425",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "3425577610762832384",
+   "gaia_dr4": "3425577610762832384",
+   "ra": 94.278766,
+   "dec": 23.730217,
+   "other_ids": [
+    "Gaia DR3 3425577610762832384",
+    "TIC 426486895",
+    "2MASS J06170689+2343487"
+   ],
+   "m2": 3.556,
+   "m2_err": "+0.666/-0.448",
+   "period_d": 880.68,
+   "note": "Proposed mass-gap black hole (Wang et al. 2024); DR4 plus blue-band RVs give about 3.5 Msun for M1 = 2.66 Msun (red-band RVs: 3.44 Msun)."
+  },
+  {
+   "name": "BG Gem",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "3430457002856349952",
+   "gaia_dr4": "3430457002856349952",
+   "ra": 90.878375,
+   "dec": 27.697392,
+   "other_ids": [
+    "V* BG Gem",
+    "TIC 79963210",
+    "2MASS J06033081+2741506"
+   ],
+   "m2": 4.77,
+   "m2_err": "+0.41/-0.37",
+   "period_d": 91.639,
+   "note": "Dark-companion fit gives a 95% lower bound of 3.33 Msun; 4.77 Msun for M1 = 0.5 Msun (luminous-companion fits: 5.1-6.3 Msun)."
+  },
+  {
+   "name": "Gaia BH3",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "4318465066420528000",
+   "gaia_dr4": "4318465066420528000",
+   "ra": 294.82785,
+   "dec": 14.930919,
+   "other_ids": [
+    "LS II +14 13",
+    "TIC 73788466",
+    "2MASS J19391872+1455542"
+   ],
+   "m2": 33.5,
+   "m2_err": "+0.59/-0.54",
+   "period_d": 4309,
+   "note": "DR4 epoch astrometry plus RVs give 33.5 Msun, consistent with the published mass."
+  },
+  {
+   "name": "Gaia BH1",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "4373465352415301632",
+   "gaia_dr4": "4373465352415301632",
+   "ra": 262.171205,
+   "dec": -0.581103,
+   "other_ids": [
+    "TIC 125470397",
+    "2MASS J17284110-0034514"
+   ],
+   "m2": 9.21,
+   "m2_err": "+0.19/-0.19",
+   "period_d": 185.348,
+   "note": "DR4 epoch astrometry plus RVs give 9.21 Msun, consistent with published values."
+  },
+  {
+   "name": "VFTS 243",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "4657679968549413376",
+   "gaia_dr4": "4657679968549413376",
+   "ra": 84.535051,
+   "dec": -69.155268,
+   "other_ids": [
+    "VFTS 243",
+    "TIC 277299822",
+    "2MASS J05380840-6909190"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 10.4031,
+   "note": "LMC black hole binary; the angular orbit is too small for a reliable DR4 solution."
+  },
+  {
+   "name": "Gaia BH2",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "5870569352746779008",
+   "gaia_dr4": "5870569352746779008",
+   "ra": 207.569708,
+   "dec": -59.239007,
+   "other_ids": [
+    "TIC 207885877",
+    "2MASS J13501675-5914203"
+   ],
+   "m2": 9.52,
+   "m2_err": "+0.30/-0.31",
+   "period_d": 1276.65,
+   "note": "DR4 epoch astrometry plus RVs give 9.52 Msun, consistent with published values."
+  },
+  {
+   "name": "HD 130298",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "5881100234598293248",
+   "gaia_dr4": "5881100234598293248",
+   "ra": 222.390631,
+   "dec": -56.42736,
+   "other_ids": [
+    "HD 130298",
+    "HIP 72510",
+    "TYC 8688-1654-1",
+    "TIC 194454462",
+    "2MASS J14493376-5625384"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 14.62959,
+   "note": "Proposed black hole host (Mahy et al. 2022); angular orbit too small for a reliable DR4 solution."
+  },
+  {
+   "name": "HR 6819",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "6649357561810851328",
+   "gaia_dr4": "6649357561810851328",
+   "ra": 274.28135,
+   "dec": -56.023413,
+   "other_ids": [
+    "HD 167128",
+    "HIP 89605",
+    "TYC 8748-2276-1",
+    "TIC 118842700",
+    "2MASS J18170753-5601240"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 40.3261,
+   "note": "Joint orbital solution poorly constrained (luminous fit M2 = 3.0 +4.5/-1.7 Msun, flagged unreliable)."
+  }
+ ]
+}

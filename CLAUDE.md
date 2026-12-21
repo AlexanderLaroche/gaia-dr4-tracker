@@ -18,6 +18,12 @@ candidates from Gaia DR4 on arXiv: confirmed, uncertain and refuted, plus pre-DR
 - `scripts/check_versions.py [--update]`: prints tracked papers with a new arXiv version (v2, v3, ...), with the comment and abstract; `--update` records the latest versions.
   Read each new version. Counts follow the object, not the paper, and the site does not list withdrawn papers. Add an event only when the new version changes a result
   (a count, an orbit, a mass), or when the authors say the result itself may change; use a neutral label (e.g. "back to uncertain pending revision").
+- `data/extract/<arxiv>.json`: every system each counted paper names (format in `data/extract/README.md`), with Gaia IDs, mass, period and a verdict.
+  `impostors.json` there holds the pre-DR4 impostors. Write one for each new counted paper; the verdicts must add up to the paper's event moves.
+- `scripts/build_systems.py`: merges data/extract/ into `data/systems.json` and `assets/systems.js` for the Catalogue page (`catalogue.html`), matching systems by Gaia ID, name and position (2 arcsec).
+  It fails unless the catalogue's totals equal the counts from events.json. `scripts/simbad_names.py` caches SIMBAD names in `data/simbad.json` (run it before build_systems.py when SIMBAD is up).
+- Daily updates: the cloud task opens a `daily-update/<date>` PR and turns on auto-merge; `.github/workflows/validate.yml` runs both build scripts and merges it only if they pass.
+  `.github/workflows/daily-email.yml` emails the PR summary each morning (secrets MAIL_USERNAME, MAIL_PASSWORD, MAIL_TO).
 - `scripts/build_data.py`: validates the data and writes `assets/data.js`, stamping the HTML pages with a version and `sitemap.xml` with the newest paper's date. Run it after any data change and commit the result.
 - Each page's `<head>` has a description, canonical link and Open Graph / Twitter tags; `assets/og.png` is the social preview, built from `scripts/og_image.html` (command in that file). Rebuild it now and then so its counts stay close.
 

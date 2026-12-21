@@ -1,0 +1,957 @@
+{
+ "arxiv": "2612.30798",
+ "title": "OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry",
+ "source": "arXiv source (manuscript.tex): Table 4 (34 primary candidates, tab:bh), Table 5 (11 additional, tab:bh-extra), Appendix table tab:bright, Sects. 6-7 (spurious six, independent discovery by 2612.29369, WD + NS). The OpenOrbit catalogue itself (4 million rows) was not downloaded; coordinates are not given in the paper.",
+ "complete": true,
+ "count_check": "The first 45 entries are the 45 BH candidates: 31 mention (24 DR4 solid BHs; BH 29 = BHOI-059 and BH 37 = BHOI-039, DR4 level 2; BH 31, 32, 34, 36 and 40, the same sources as 2612.29369), 12 claim-cand (BH 28 = BHOI-079, plus BH 30, 33, 35 and BHOI-127 to 134), 2 claim-conf (BH 38 and BH 39, orbits supported by RVS spectra; the abstract calls BH 38 confirmed). After them: 18 named systems that are not among the 45 (BH4 and BH15, 2612.29369 source 1335, one WD + NS candidate, 6 likely-spurious rejects, and 8 bright-host solutions from the appendix table that are already on the tracker: 5 DR4 level-2, 2 DR4 refuted eclipsing binaries (BHOI-105, BHOI-116), and CD-54 2675 from 2612.10109). Mismatch: the tracker event moves 18 null -> cand assuming the 7 + 11 are all new, but 5 of them (BH 31, 32, 34, 36, 40) were already counted from 2612.29369, and BH 28 is BHOI-079, a DR4 confidence-level-3 (refuted/unreliable) entry already counted as ref among the 71. Correct effect: 13 null -> new (11 cand + 2 conf, or 13 cand if the tracker keeps candidates for RVS-supported orbits), plus 1 ref -> cand for BHOI-079. The 6 spurious rejects are not counted by the tracker. Note the name clash: OpenOrbit BH 28 to BH 40 and BHOI-127 to 134 are this paper's own labels, not DPAC names, and Gaia BH27 (2612.05617, withdrawn) is a different source.",
+ "systems": [
+  {
+   "name": "Gaia BH1",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4373465352415301632",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 1"
+   ],
+   "m2": 9.9,
+   "m2_err": "+1.10/-0.83",
+   "period_d": 185.45,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH1 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH2",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5870569352746779008",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 2"
+   ],
+   "m2": 8.57,
+   "m2_err": "+0.37/-0.26",
+   "period_d": 1277.4,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH2 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH3",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4318465066420528000",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 3"
+   ],
+   "m2": 32.26,
+   "m2_err": "+0.49/-0.52",
+   "period_d": 4190.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH3 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH5",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "269409795101728128",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 5"
+   ],
+   "m2": 12.2,
+   "m2_err": "+8.6/-4.1",
+   "period_d": 1171.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH5 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH6",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "482419939396318208",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 6"
+   ],
+   "m2": 10.1,
+   "m2_err": "+1.7/-1.2",
+   "period_d": 3037.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH6 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH7",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1107730481491145216",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 7"
+   ],
+   "m2": 15.2,
+   "m2_err": "+1.9/-1.6",
+   "period_d": 1818.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH7 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH8",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1857856724589659776",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 8"
+   ],
+   "m2": 11.05,
+   "m2_err": "+0.59/-0.54",
+   "period_d": 1829.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH8 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH9",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1967933059893033472",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 9"
+   ],
+   "m2": 10.0,
+   "m2_err": "+3.0/-2.0",
+   "period_d": 1335.6,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH9 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH10",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2047645660063606144",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 10"
+   ],
+   "m2": 9.7,
+   "m2_err": "+2.4/-1.8",
+   "period_d": 1809.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH10 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH11",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2078568806098099840",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 11"
+   ],
+   "m2": 8.05,
+   "m2_err": "+0.91/-0.79",
+   "period_d": 164.21,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH11 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH12",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2898663433685425024",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 12"
+   ],
+   "m2": 10.13,
+   "m2_err": "+0.18/-0.18",
+   "period_d": 1789.5,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH12 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH13",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "3454703849879783936",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 13"
+   ],
+   "m2": 6.2,
+   "m2_err": "+1.7/-1.3",
+   "period_d": 1153.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH13 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH14",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4103755493819511168",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 14"
+   ],
+   "m2": 9.45,
+   "m2_err": "+0.78/-0.69",
+   "period_d": 1235.7,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH14 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH16",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4235627310590648832",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 16"
+   ],
+   "m2": 7.81,
+   "m2_err": "+1.76/-0.70",
+   "period_d": 925.07,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH16 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH17",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4306674419080509312",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 17"
+   ],
+   "m2": 8.46,
+   "m2_err": "+0.56/-0.53",
+   "period_d": 21.648,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH17 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH18",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4631221011454900864",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 18"
+   ],
+   "m2": 17.28,
+   "m2_err": "+0.65/-0.59",
+   "period_d": 1901.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH18 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH19",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4649839827835173120",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 19"
+   ],
+   "m2": 7.34,
+   "m2_err": "+0.70/-0.59",
+   "period_d": 620.2,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH19 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH20",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4794771545020267136",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 20"
+   ],
+   "m2": 7.69,
+   "m2_err": "+0.81/-0.64",
+   "period_d": 587.1,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH20 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH21",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4967649197068254080",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 21"
+   ],
+   "m2": 9.87,
+   "m2_err": "+0.65/-0.61",
+   "period_d": 172.69,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH21 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH22",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5318768172295153664",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 22"
+   ],
+   "m2": 12.8,
+   "m2_err": "+2.5/-1.8",
+   "period_d": 104.182,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH22 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH23",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5370984769776187008",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 23"
+   ],
+   "m2": 7.9,
+   "m2_err": "+2.3/-1.4",
+   "period_d": 2108.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH23 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH24",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5599968713481553664",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 24"
+   ],
+   "m2": 9.1,
+   "m2_err": "+1.3/-1.1",
+   "period_d": 2075.0,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH24 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH25",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5842914917272391424",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 25"
+   ],
+   "m2": 7.49,
+   "m2_err": "+0.57/-0.48",
+   "period_d": 1405.1,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH25 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BH26",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "6905816175086865792",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 26"
+   ],
+   "m2": 8.52,
+   "m2_err": "+0.10/-0.10",
+   "period_d": 1990.5,
+   "note": "OpenOrbit recovers DR4 solid Gaia BH26 (one of the 34 primary candidates); listed under its DR4 name."
+  },
+  {
+   "name": "Gaia BHOI-079",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4254464831022874240",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 28"
+   ],
+   "m2": 8.77,
+   "m2_err": "+0.96/-0.87",
+   "period_d": 83.662,
+   "note": "OpenOrbit BH 28 = Gaia BHOI-079 (one of the 34 primary candidates). DR4 called it potentially unreliable (RV amplitude 7 km/s vs 42 predicted); OpenOrbit fits a nearly face-on orbit (i = 4.7 deg, K1 = 7.4 km/s) consistent with a dark companion. BHOI-079 is DR4 confidence level 3 (not in the level-2 list of 2612.09953; level 3 in the archive table per data/extract/2612.04279.json), so the tracker counts it as refuted: this is a revival (ref -> cand)."
+  },
+  {
+   "name": "Gaia BHOI-059",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2232326539342829056",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 29"
+   ],
+   "m2": 8.32,
+   "m2_err": "+0.68/-0.63",
+   "period_d": 141.51,
+   "note": "OpenOrbit BH 29 = Gaia BHOI-059, a DR4 confidence-level-2 candidate already on the tracker (one of the 34 primary candidates); OpenOrbit supports a dark companion (mass-ratio function too large for luminous companions)."
+  },
+  {
+   "name": "OpenOrbit BH 30",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5861156055765390080",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 8.33,
+   "m2_err": "+0.69/-0.67",
+   "period_d": 480.5,
+   "note": "New BH candidate (one of the 34 primary candidates), astrometry only; not in the DR4 BH catalogue or in 2612.29369."
+  },
+  {
+   "name": "Gaia DR4 2041023954339515648",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2041023954339515648",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 31"
+   ],
+   "m2": 11.8,
+   "m2_err": "+2.9/-2.1",
+   "period_d": 602.9,
+   "note": "OpenOrbit BH 31; the same source is 2041 (Megalosaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates). RVS spectra (61, joint fit) support the orbit."
+  },
+  {
+   "name": "Gaia DR4 1960994248163670912",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1960994248163670912",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 32"
+   ],
+   "m2": 9.6,
+   "m2_err": "+1.4/-1.2",
+   "period_d": 684.5,
+   "note": "OpenOrbit BH 32; the same source is 1960 (Ceratosaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates)."
+  },
+  {
+   "name": "OpenOrbit BH 33",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5926663687170359168",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 7.9,
+   "m2_err": "+3.9/-2.2",
+   "period_d": 965.0,
+   "note": "New BH candidate (one of the 34 primary candidates), astrometry only; not in the DR4 BH catalogue or in 2612.29369."
+  },
+  {
+   "name": "Gaia DR4 5255027490392587136",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5255027490392587136",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 34"
+   ],
+   "m2": 13.1,
+   "m2_err": "+4.1/-2.8",
+   "period_d": 1071.6,
+   "note": "OpenOrbit BH 34; the same source is 5255 (Ankylosaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates)."
+  },
+  {
+   "name": "OpenOrbit BH 35",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2039913962995878784",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 12.2,
+   "m2_err": "+5.8/-2.8",
+   "period_d": 1293.0,
+   "note": "New BH candidate (one of the 34 primary candidates), astrometry only; not in the DR4 BH catalogue or in 2612.29369."
+  },
+  {
+   "name": "Gaia DR4 1823058487259243392",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1823058487259243392",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 36"
+   ],
+   "m2": 8.3,
+   "m2_err": "+3.4/-1.4",
+   "period_d": 1739.5,
+   "note": "OpenOrbit BH 36; the same source is 1823 (Carnotaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates)."
+  },
+  {
+   "name": "Gaia BHOI-039",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2008025716301531392",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 37"
+   ],
+   "m2": 7.87,
+   "m2_err": "+0.55/-0.62",
+   "period_d": 2381.0,
+   "note": "OpenOrbit BH 37 = Gaia BHOI-039, a DR4 confidence-level-2 candidate already on the tracker (one of the 34 primary candidates); OpenOrbit supports a dark companion (mass-ratio function too large for luminous companions)."
+  },
+  {
+   "name": "OpenOrbit BH 38",
+   "pop": "BH",
+   "verdict": "claim-conf",
+   "gaia_dr3": null,
+   "gaia_dr4": "4477619404565816448",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 9.44,
+   "m2_err": "+0.47/-0.43",
+   "period_d": 1.312553,
+   "note": "New (one of the 11 additional candidates (fails at least one primary cut)); Gaia DR4 epoch RVS spectra, fitted jointly with the astrometry, show the predicted motion. G dwarf at 380 pc, P = 1.31 d, K1 = 384 km/s; the abstract calls it confirmed by Gaia RVS spectra."
+  },
+  {
+   "name": "OpenOrbit BH 39",
+   "pop": "BH",
+   "verdict": "claim-conf",
+   "gaia_dr3": null,
+   "gaia_dr4": "5356853193518329984",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 13.7,
+   "m2_err": "+2.3/-2.0",
+   "period_d": 59.599,
+   "note": "New (one of the 11 additional candidates (fails at least one primary cut)); Gaia DR4 epoch RVS spectra, fitted jointly with the astrometry, show the predicted motion."
+  },
+  {
+   "name": "Gaia DR4 5853116770338187392",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5853116770338187392",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "BH 40"
+   ],
+   "m2": 8.6,
+   "m2_err": "+1.2/-1.1",
+   "period_d": 1989.0,
+   "note": "OpenOrbit BH 40; the same source is 5853 (Oviraptor) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 11 additional candidates (fails at least one primary cut)). 21 DR4 epoch RVs follow the orbit; e = 0.966, passes ~10 stellar radii from the BH."
+  },
+  {
+   "name": "OpenOrbit BHOI-129",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3078918125854244352",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 5.7,
+   "m2_err": "+2.5/-1.6",
+   "period_d": 236.0,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "OpenOrbit BHOI-130",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5834075599733217792",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 12.1,
+   "m2_err": "+8.9/-4.6",
+   "period_d": 259.0,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "OpenOrbit BHOI-131",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1926359322647000448",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 7.1,
+   "m2_err": "+3.0/-1.9",
+   "period_d": 288.4,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "OpenOrbit BHOI-133",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "6357208968594899584",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 14.8,
+   "m2_err": "+12.5/-6.1",
+   "period_d": 315.8,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "OpenOrbit BHOI-127",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5721956474857982080",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 10.8,
+   "m2_err": "+2.7/-1.6",
+   "period_d": 44.243,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "OpenOrbit BHOI-128",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3154731789054592768",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 12.5,
+   "m2_err": "+13.6/-4.7",
+   "period_d": 136.47,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "OpenOrbit BHOI-132",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "440426424941846656",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 9.5,
+   "m2_err": "+10.5/-3.8",
+   "period_d": 300.8,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "OpenOrbit BHOI-134",
+   "pop": "BH",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1948186342148942336",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 54.0,
+   "m2_err": "+188/-33",
+   "period_d": 494.5,
+   "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+  },
+  {
+   "name": "Gaia BH4",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "6081751760764752640",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: DR4 solid BH not in OpenOrbit (SB1 orbit, predicted photocentre orbit only 0.07 mas)."
+  },
+  {
+   "name": "Gaia BH15",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4144158418573343744",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: DR4 solid BH not in OpenOrbit (orbit well constrained only with RVs)."
+  },
+  {
+   "name": "Gaia DR4 1335844921954753024",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "1335844921954753024",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: the sixth candidate of 2612.29369 (1335, Titanosaurus); a0/sigma = 3.2 in OpenOrbit fits, below the catalogue threshold, but \"seems quite solid\"."
+  },
+  {
+   "name": "Gaia DR4 2909342818326298112",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2909342818326298112",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 1.44,
+   "m2_err": "+0.03/-0.03",
+   "period_d": null,
+   "note": "Not one of the 45: white dwarf with M2 = 1.44 Msun at 84 pc, a WD + NS (or WD + WD) candidate, first found in DR3 (arXiv 2611.36976) and also in Nelemans et al.; one of four such OpenOrbit WD systems, the other three unnamed."
+  },
+  {
+   "name": "Gaia DR4 4065673938560094848",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4065673938560094848",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: passed cuts 10-11 (M2 and luminosity) but judged likely spurious at inspection: P = 54.3 d near scanning-law frequency combinations. Judged likely spurious; never claimed, so not counted."
+  },
+  {
+   "name": "Gaia DR4 2866258592630724480",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2866258592630724480",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: passed cuts 10-11 (M2 and luminosity) but judged likely spurious at inspection: P = 47.3 d near scanning-law frequency combinations. Judged likely spurious; never claimed, so not counted."
+  },
+  {
+   "name": "Gaia DR4 2641938906094184448",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2641938906094184448",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: passed cuts 10-11 (M2 and luminosity) but judged likely spurious at inspection: P = 61.1 d near scanning-law frequency combinations. Judged likely spurious; never claimed, so not counted."
+  },
+  {
+   "name": "Gaia DR4 6757443987239962624",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "6757443987239962624",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: passed cuts 10-11 (M2 and luminosity) but judged likely spurious at inspection: P = 10.5 d, where spurious solutions are common. Judged likely spurious; never claimed, so not counted."
+  },
+  {
+   "name": "Gaia DR4 4263985257359572736",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4263985257359572736",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: passed cuts 10-11 (M2 and luminosity) but judged likely spurious at inspection: close neighbour; orbit rests on a few epochs near periastron. Judged likely spurious; never claimed, so not counted."
+  },
+  {
+   "name": "Gaia DR4 5350828522636862976",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5350828522636862976",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Not one of the 45: passed cuts 10-11 (M2 and luminosity) but judged likely spurious at inspection: likely a luminous giant (extinction is a lower limit). Judged likely spurious; never claimed, so not counted."
+  },
+  {
+   "name": "Gaia DR4 5310275716308939264",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5310275716308939264",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "CD-54 2675"
+   ],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 79.93,
+   "note": "Not one of the 45: fails the luminosity cut (M_G0 = -3.7); this is CD-54 2675, one of the 23 OB + BH candidates of 2612.10109."
+  },
+  {
+   "name": "Gaia BHOI-116",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "6071092098645364224",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 198.69,
+   "note": "Not one of the 45: fails the luminosity cut; OpenOrbit notes DR4 classified it as refuted because it is eclipsing (BHOI number from the DR4 archive table, not given in this paper)."
+  },
+  {
+   "name": "Gaia BHOI-107",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5858879379518839168",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 242.66,
+   "note": "Not one of the 45: in Appendix table of solutions with f_m > 3 Msun that fail the luminosity cut (M_G0 < -1.5), so the host is too luminous to judge; DR4 level-2 candidate."
+  },
+  {
+   "name": "Gaia BHOI-105",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5593826360487373696",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 299.29,
+   "note": "Not one of the 45: fails the luminosity cut; OpenOrbit notes DR4 classified it as refuted because it is eclipsing (BHOI number from the DR4 archive table, not given in this paper)."
+  },
+  {
+   "name": "Gaia BHOI-096",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5334418414698679936",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 1187.6,
+   "note": "Not one of the 45: in Appendix table of solutions with f_m > 3 Msun that fail the luminosity cut (M_G0 < -1.5), so the host is too luminous to judge; DR4 level-2 candidate."
+  },
+  {
+   "name": "Gaia BHOI-057",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "2164495910384216064",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 1350.5,
+   "note": "Not one of the 45: in Appendix table of solutions with f_m > 3 Msun that fail the luminosity cut (M_G0 < -1.5), so the host is too luminous to judge; DR4 level-2 candidate."
+  },
+  {
+   "name": "Gaia BHOI-109",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5865791558052015872",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 1692.0,
+   "note": "Not one of the 45: in Appendix table of solutions with f_m > 3 Msun that fail the luminosity cut (M_G0 < -1.5), so the host is too luminous to judge; DR4 level-2 candidate."
+  },
+  {
+   "name": "Gaia BHOI-104",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "5523827331394385536",
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": 1856.0,
+   "note": "Not one of the 45: in Appendix table of solutions with f_m > 3 Msun that fail the luminosity cut (M_G0 < -1.5), so the host is too luminous to judge; DR4 level-2 candidate."
+  }
+ ]
+}
