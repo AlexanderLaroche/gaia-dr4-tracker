@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Catalogue · Gaia DR4 Compact Object Tracker">
 <meta name="twitter:description" content="Every black hole and neutron star claimed with Gaia DR4, one row per system: Gaia and SIMBAD names, mass, period, status and the papers behind it.">
 <meta name="twitter:image" content="https://alexanderlaroche.github.io/gaia-dr4-tracker/assets/og.png">
-<link rel="stylesheet" href="assets/style.css?v=15">
+<link rel="stylesheet" href="assets/style.css?v=16">
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -42,6 +42,7 @@
     <button type="button" data-st="ref" aria-pressed="false">Refuted</button>
   </div>
   <p><input type="search" id="q" placeholder="Search a name, Gaia or SIMBAD ID" aria-label="Search systems" class="search"> <span class="small muted" id="shown"></span></p>
+  <p class="downloads small">Download: <a href="data/catalogue.csv" download>Catalogue (CSV)</a> · <a href="data/systems.json" download>Catalogue (JSON)</a></p>
   <div class="table-scroll"><table id="tbl">
     <thead><tr><th>System</th><th>Type</th><th>Status</th><th class="num" title="Companion mass (Msun)">Mass</th><th class="num" title="Orbital period (days)">Period</th><th title="Gaia DR3 source_id (links to SIMBAD), or DR4 if there is no DR3 match">Gaia ID</th><th title="First claimed">First</th><th class="num" title="Number of papers">Papers</th></tr></thead>
     <tbody id="rows"></tbody>

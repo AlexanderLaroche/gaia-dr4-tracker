@@ -24,7 +24,7 @@ candidates from Gaia DR4 on arXiv: confirmed, uncertain and refuted, plus pre-DR
   It fails unless the catalogue's totals equal the counts from events.json. `scripts/simbad_names.py` caches SIMBAD names in `data/simbad.json` (run it before build_systems.py when SIMBAD is up).
 - Daily updates: the cloud task opens a `daily-update/<date>` PR and turns on auto-merge; `.github/workflows/validate.yml` runs both build scripts and merges it only if they pass.
   `.github/workflows/daily-email.yml` emails the PR summary each morning (secrets MAIL_USERNAME, MAIL_PASSWORD, MAIL_TO).
-- `scripts/build_data.py`: validates the data and writes `assets/data.js`, stamping the HTML pages with a version and `sitemap.xml` with the newest paper's date. Run it after any data change and commit the result.
+- `scripts/build_data.py`: validates the data and writes `assets/data.js` and the CSV downloads (`data/papers.csv`, `data/events.csv`, `data/impostors.csv`; build_systems.py writes `data/catalogue.csv`), stamping the HTML pages with a version and `sitemap.xml` with the newest paper's date. Run it after any data change and commit the result.
 - Each page's `<head>` has a description, canonical link and Open Graph / Twitter tags; `assets/og.png` is the social preview, built from `scripts/og_image.html` (command in that file). Rebuild it now and then so its counts stay close.
 
 ## Counting rules

@@ -19,4 +19,4 @@ jobs:
           python3 scripts/build_data.py
           if [ -n "$(ls data/extract/*.json 2>/dev/null)" ]; then python3 scripts/build_systems.py; fi
       - name: Generated files must be committed
-        run: git diff --exit-code -- assets/ '*.html' sitemap.xml data/systems.json
+        run: git diff --exit-code -- assets/ '*.html' sitemap.xml data/systems.json 'data/*.csv'

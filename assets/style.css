@@ -142,3 +142,4 @@ input.search { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px
 tr.sys { cursor: pointer; }
 tr.sys:hover td { background: var(--surface-0); }
 tr.detail td { background: var(--surface-0); }
+p.downloads { margin: 8px 0 12px; }

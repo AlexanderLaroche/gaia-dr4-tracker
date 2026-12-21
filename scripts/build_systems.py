@@ -12,6 +12,8 @@ SIMBAD main identifiers come from data/simbad.json (see scripts/simbad_names.py)
 
     python3 scripts/build_systems.py
 """
+import csv
+import io
 import json
 import math
 import re
@@ -175,6 +177,18 @@ def main():
     out = {"generated_from": sorted(p.name for p in EXTRACT.glob("*.json")), "systems": systems}
     (ROOT / "data/systems.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
     (ROOT / "assets/systems.js").write_text("window.SYSTEMS = " + json.dumps(out, ensure_ascii=False) + ";\n")
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(["name", "type", "status", "gaia_dr3", "gaia_dr4", "simbad", "ra_deg", "dec_deg", "m2_msun",
+                "m2_err", "period_d", "first_claimed", "impostor", "papers", "aliases"])
+    for s in systems:
+        w.writerow([s["name"], s["pop"], {"conf": "confirmed", "cand": "uncertain", "ref": "refuted"}[s["status"]],
+                    s["gaia_dr3"] or "", s["gaia_dr4"] or "", s["simbad"] or "", s["ra"] if s["ra"] is not None else "",
+                    s["dec"] if s["dec"] is not None else "", s["m2"] if s["m2"] is not None else "",
+                    s["m2_err"] if s["m2_err"] is not None else "", s["period_d"] if s["period_d"] is not None else "",
+                    s["first"], "yes" if s["impostor"] else "",
+                    "; ".join(f"{h['date']} {h['arxiv']} {h['verdict']}" for h in s["papers"]), "; ".join(s["aliases"])])
+    (ROOT / "data/catalogue.csv").write_text(buf.getvalue())
     js = (ROOT / "assets/systems.js").read_text()
     ver = __import__("hashlib").sha1(js.encode()).hexdigest()[:8]
     page = ROOT / "catalogue.html"
