@@ -540,6 +540,20 @@
     }
    ],
    "note": "Unseen companions > 5.4 Msun at 99%; one with e = 0.96 and one host with [Fe/H] ~ -3."
+  },
+  {
+   "date": "2026-12-18",
+   "arxiv": "2612.30798",
+   "pop": "BH",
+   "label": "OpenOrbit: 18 new BH candidates",
+   "moves": [
+    {
+     "n": 18,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "New open-source orbit pipeline. Primary search gives 34 BH candidates: 24 of the 26 published in DR4, 3 DR4 uncertain ones and 7 others. A broader search adds 11 more. Our assumption: the 7 + 11 are new and not already on the tracker, since the abstract does not give their DR4 or other-paper status; the 27 overlapping DR4 systems are not counted again."
   }
  ]
 }
