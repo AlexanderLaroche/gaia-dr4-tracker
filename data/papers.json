@@ -1123,7 +1123,7 @@
  {
   "arxiv": "2612.27051",
   "date": "2026-12-16",
-  "title": "HD 165353: The Nearest Known Neutron-Star Candidate in a Binary, 250 Light-Years Away",
+  "title": "HD 165353: The Nearest Known Neutron-Star Candidate Orbiting a Sun-like Star, 250 Light-Years Away",
   "authors": [
    "Varun Mathur"
   ],
@@ -1189,6 +1189,15 @@
    "Tatiana Mouzykantskii",
    "Zofia Kaczmarek",
    "Vasily Belokurov"
+  ],
+  "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.30798",
+  "date": "2026-12-18",
+  "title": "OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry",
+  "authors": [
+   "Kareem El-Badry et al."
   ],
   "category": "Discovery / catalogue"
  }
