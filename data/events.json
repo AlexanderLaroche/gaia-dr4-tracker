@@ -583,6 +583,94 @@
     }
    ],
    "note": "New open-source orbit pipeline, 45 BH candidates. 26 are DR4 systems and 5 are from 2612.29369. BHOI-079, rejected by DR4, is recovered as a candidate. Of the 13 new, BH 38 and BH 39 have orbits supported by RVS spectra."
+  },
+  {
+   "date": "2026-12-20",
+   "arxiv": "2612.33098",
+   "pop": "BH",
+   "label": "Gaia BH4: TESS sees the orbit",
+   "moves": [],
+   "note": "Ellipsoidal (5.6 ppt) and Doppler beaming (3.3 ppt) modulations in eight TESS sectors, consistent with the Gaia orbit. The beaming amplitude gives a mass function of 5.5 Msun."
+  },
+  {
+   "date": "2026-12-20",
+   "arxiv": "2612.33435",
+   "pop": "BH",
+   "label": "Gaia's Eleven: 3 new BH candidates",
+   "moves": [
+    {
+     "n": 3,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "Search of DR4 epoch astrometry and re-measured RVs. Djoua (1.31 d, 9.4 Msun) is OpenOrbit BH 38 and is already counted. Of the 10 further candidates, 5 overlap with 2612.29369 and BH33 and BH34 with 2612.30798, so 3 are new (BH28, BH32, BH37)."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.33854",
+   "pop": "NS",
+   "label": "APOGEE giants: 70 massive dark companions (not yet counted)",
+   "moves": [],
+   "note": "70 candidates with M2 > 2 Msun from 12,228 evolved-star binaries, 11 in the 3-5 Msun gap. Only 5 IDs are printed; the full list is in the journal's machine-readable table, so none are counted yet. Some overlap with the 26 DR4 BHs."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.34326",
+   "pop": "NS",
+   "label": "X-ray binaries: 4 neutron stars weighed",
+   "moves": [
+    {
+     "n": 4,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "Gaia DR4 orbits of known neutron star X-ray binaries: 1RXS J161933 (1.34 Msun), X Per (2.15), 4U 1954+31 (1.60, our assumption: a 9 Msun donor) and HD 153295 (2.20)."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.34326",
+   "pop": "BH",
+   "label": "X-ray binaries: 5 new BH candidates",
+   "moves": [
+    {
+     "n": 5,
+     "from": null,
+     "to": "cand"
+    }
+   ],
+   "note": "V572 Pup (31 Msun), UCAC4 779-021043 (5.3), BD+47 3129 (6.5, depends on the donor mass), plus two with uncertain Gaia matches: [ZGV2011] 1 (>3.5) and CXO J003738 (48, poor orbit fit)."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.35229",
+   "pop": "NS",
+   "label": "V934 Her weighed: 1.36 Msun neutron star",
+   "moves": [
+    {
+     "n": 1,
+     "from": null,
+     "to": "conf"
+    }
+   ],
+   "note": "Five instruments' RVs plus Hipparcos and Gaia DR4 astrometry: P = 4564 d, i = 167.5 deg (near pole-on), NS mass 1.36 (+0.15/-0.11) Msun."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.34977",
+   "pop": "BH",
+   "label": "Gaia-BHOI-074 may have a wide tertiary",
+   "moves": [],
+   "note": "A comoving star 4.8 arcsec away (9655 au); chance alignment probability 2.7e-4. Binding needs an RV difference under about 3 km/s, which is not yet measured. The ~17 Msun companion is still a candidate."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.04724",
+   "pop": "BH",
+   "label": "LB-1 again (v3): companion masses revised",
+   "moves": [],
+   "note": "Revised version: dark-companion mass about 6.96 Msun (was 7.22). With the spectroscopic mass ratio, primary 0.66 and companion 3.09 Msun (was 3.25), consistent with a stripped star. LB-1 stays a refuted impostor."
   }
  ]
 }

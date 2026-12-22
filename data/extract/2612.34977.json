@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.34977",
+ "title": "The Gaia-BHOI-074 triple system with a wide outer orbit",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "1 mention (Gaia BHOI-074), no moves.",
+ "systems": [
+  {
+   "name": "Gaia BHOI-074",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "4104288482014341760",
+   "gaia_dr4": "4104288482014341760",
+   "ra": 275.946988,
+   "dec": -14.331011,
+   "other_ids": [],
+   "m2": 17,
+   "m2_err": null,
+   "period_d": 546.6,
+   "note": "A comoving star 4.8 arcsec away may be a wide tertiary; the ~17 Msun companion is still a candidate."
+  }
+ ]
+}

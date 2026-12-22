@@ -1200,5 +1200,68 @@
    "Kareem El-Badry et al."
   ],
   "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.32759",
+  "date": "2026-12-20",
+  "title": "A binary's life: Gaia reveals the origin of the first black hole--white dwarf binary",
+  "authors": [
+   "Ataru Tanikawa et al."
+  ],
+  "category": "Theory & population"
+ },
+ {
+  "arxiv": "2612.33098",
+  "date": "2026-12-20",
+  "title": "Periodic Photometric Variation of Gaia BH4: Ellipsoidal and Doppler Beaming Modulations",
+  "authors": [
+   "Avraham Binnenfeld et al."
+  ],
+  "category": "Follow-up / vetting"
+ },
+ {
+  "arxiv": "2612.33435",
+  "date": "2026-12-20",
+  "title": "Gaia's Eleven: A 1.31-Day Black Hole Binary and Ten Further Dormant Black Holes discovered through Joint Astrometric and Spectroscopic Modeling of Gaia DR4",
+  "authors": [
+   "Wassim Tenachi et al."
+  ],
+  "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.33854",
+  "date": "2026-12-21",
+  "title": "Massive Companions to APOGEE Evolved Stars: Joint Orbital Constraints from Gaia Astrometry and Radial Velocities",
+  "authors": [
+   "Xianjin Shen et al."
+  ],
+  "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.34326",
+  "date": "2026-12-21",
+  "title": "Orbital Elements and Component Masses of X-Ray Binaries from Gaia DR4",
+  "authors": [
+   "Ying-jie Li et al."
+  ],
+  "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.34977",
+  "date": "2026-12-21",
+  "title": "The Gaia-BHOI-074 triple system with a wide outer orbit",
+  "authors": [
+   "Yunlang Guo et al."
+  ],
+  "category": "Follow-up / vetting"
+ },
+ {
+  "arxiv": "2612.35229",
+  "date": "2026-12-21",
+  "title": "The symbiotic X-ray binary V934 Her: A precise orbital characterization with Gaia DR4 and Doppler data",
+  "authors": [
+   "S. Y. Stefanov et al."
+  ],
+  "category": "Follow-up / vetting"
  }
 ]

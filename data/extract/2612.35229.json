@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.35229",
+ "title": "The symbiotic X-ray binary V934 Her: A precise orbital characterization with Gaia DR4 and Doppler data",
+ "source": "Abstract only (no table of ids).",
+ "complete": true,
+ "count_check": "1 claim-conf NS (V934 Her), matching the event (1 NS null -> conf).",
+ "systems": [
+  {
+   "name": "V934 Her",
+   "pop": "NS",
+   "verdict": "claim-conf",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 1.36,
+   "m2_err": "+0.15/-0.11",
+   "period_d": 4564,
+   "note": "NS in a symbiotic X-ray binary with an M giant; i = 167.5 deg gives a canonical NS mass."
+  }
+ ]
+}
