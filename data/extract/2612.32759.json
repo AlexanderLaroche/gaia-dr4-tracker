@@ -1,0 +1,51 @@
+{
+ "arxiv": "2612.32759",
+ "title": "A binary's life: Gaia reveals the origin of the first black hole--white dwarf binary",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "3 mentions, no moves (event-free theory paper).",
+ "systems": [
+  {
+   "name": "Gaia BH21",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "4967649197068254080",
+   "gaia_dr4": "4967649197068254080",
+   "ra": 32.14816,
+   "dec": -37.375847,
+   "other_ids": [],
+   "m2": 9.87,
+   "m2_err": "+0.65/-0.61",
+   "period_d": 172.69,
+   "note": "First BH-white dwarf binary; formed in a model through a Gaia BH4-like stage."
+  },
+  {
+   "name": "Gaia BH4",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "6081751760764752640",
+   "gaia_dr4": "6081751760764752640",
+   "ra": 199.560751,
+   "dec": -49.645904,
+   "other_ids": [],
+   "m2": 8.76,
+   "m2_err": "+1.29/-0.18",
+   "period_d": 1.877802,
+   "note": "Population model matches its detection; companion may show chemical anomalies."
+  },
+  {
+   "name": "Gaia BH17",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "4306674419080509312",
+   "gaia_dr4": "4306674419080509312",
+   "ra": 285.45537,
+   "dec": 6.676714,
+   "other_ids": [],
+   "m2": 8.46,
+   "m2_err": "+0.56/-0.53",
+   "period_d": 21.648,
+   "note": "Companion may show chemical anomalies from BH collapse."
+  }
+ ]
+}

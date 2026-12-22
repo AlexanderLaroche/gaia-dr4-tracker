@@ -18,10 +18,10 @@
     "TIC 45796991",
     "2MASS J06114907+2249326"
    ],
-   "m2": 3.25,
-   "m2_err": "+1.52/-0.62",
+   "m2": 3.09,
+   "m2_err": null,
    "period_d": 78.807,
-   "note": "DR4 astrometry plus RVs: a dark companion would be 7.22 +/- 0.40 Msun, but with the spectroscopic mass ratio M2 = 3.25 Msun, consistent with a stripped primary and a Be star."
+   "note": "DR4 astrometry plus RVs (v3): a dark companion would be about 6.96 Msun, but with the spectroscopic mass ratio M2 = 3.09 Msun, consistent with a stripped primary and a Be star."
   }
  ]
 }

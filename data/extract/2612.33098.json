@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.33098",
+ "title": "Periodic Photometric Variation of Gaia BH4: Ellipsoidal and Doppler Beaming Modulations",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "1 mention (Gaia BH4), no moves.",
+ "systems": [
+  {
+   "name": "Gaia BH4",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "6081751760764752640",
+   "gaia_dr4": "6081751760764752640",
+   "ra": 199.560751,
+   "dec": -49.645904,
+   "other_ids": [],
+   "m2": 8.76,
+   "m2_err": "+1.29/-0.18",
+   "period_d": 1.877802,
+   "note": "TESS shows ellipsoidal (5.59 ppt) and beaming (3.29 ppt) modulations consistent with the Gaia orbit."
+  }
+ ]
+}

@@ -36,6 +36,13 @@
   "2612.29017.json",
   "2612.29369.json",
   "2612.30798.json",
+  "2612.32759.json",
+  "2612.33098.json",
+  "2612.33435.json",
+  "2612.33854.json",
+  "2612.34326.json",
+  "2612.34977.json",
+  "2612.35229.json",
   "impostors.json"
  ],
  "systems": [
@@ -103,8 +110,8 @@
    ],
    "ra": 92.954484,
    "dec": 22.825737,
-   "m2": 3.25,
-   "m2_err": "+1.52/-0.62",
+   "m2": 3.09,
+   "m2_err": null,
    "period_d": 78.807,
    "impostor": true,
    "first": "2019-11-27",
@@ -127,7 +134,7 @@
      "date": "2026-12-02",
      "arxiv": "2612.04724",
      "verdict": "mention",
-     "note": "DR4 astrometry plus RVs: a dark companion would be 7.22 +/- 0.40 Msun, but with the spectroscopic mass ratio M2 = 3.25 Msun, consistent with a stripped primary and a Be star."
+     "note": "DR4 astrometry plus RVs (v3): a dark companion would be about 6.96 Msun, but with the spectroscopic mass ratio M2 = 3.09 Msun, consistent with a stripped primary and a Be star."
     }
    ]
   },
@@ -1791,6 +1798,12 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "OpenOrbit recovers DR4 solid Gaia BH17 (one of the 34 primary candidates); listed under its DR4 name."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.32759",
+     "verdict": "mention",
+     "note": "Companion may show chemical anomalies from BH collapse."
     }
    ]
   },
@@ -1931,6 +1944,12 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "OpenOrbit recovers DR4 solid Gaia BH21 (one of the 34 primary candidates); listed under its DR4 name."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.32759",
+     "verdict": "mention",
+     "note": "First BH-white dwarf binary; formed in a model through a Gaia BH4-like stage."
     }
    ]
   },
@@ -2152,6 +2171,18 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "Not one of the 45: DR4 solid BH not in OpenOrbit (SB1 orbit, predicted photocentre orbit only 0.07 mas)."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.32759",
+     "verdict": "mention",
+     "note": "Population model matches its detection; companion may show chemical anomalies."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33098",
+     "verdict": "mention",
+     "note": "TESS shows ellipsoidal (5.59 ppt) and beaming (3.29 ppt) modulations consistent with the Gaia orbit."
     }
    ]
   },
@@ -3594,7 +3625,7 @@
    "aliases": [],
    "ra": 275.946988,
    "dec": -14.331011,
-   "m2": null,
+   "m2": 17,
    "m2_err": null,
    "period_d": 546.6,
    "impostor": false,
@@ -3611,6 +3642,12 @@
      "arxiv": "2612.09953",
      "verdict": "mention",
      "note": "Exploratory RV fit only (noisy). (DR4 confidence level 2; P and M2 are catalogue values.)"
+    },
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34977",
+     "verdict": "mention",
+     "note": "A comoving star 4.8 arcsec away may be a wide tertiary; the ~17 Msun companion is still a candidate."
     }
    ]
   },
@@ -3724,13 +3761,14 @@
    "gaia_dr4": "4254464831022874240",
    "simbad": null,
    "aliases": [
-    "BH 28"
+    "BH 28",
+    "Eleven BH33"
    ],
    "ra": 286.06395,
    "dec": -4.615935,
-   "m2": 8.77,
-   "m2_err": "+0.96/-0.87",
-   "period_d": 83.662,
+   "m2": 8.0,
+   "m2_err": "+1.1/-0.9",
+   "period_d": 83.7,
    "impostor": false,
    "first": "2026-12-02",
    "papers": [
@@ -3745,6 +3783,12 @@
      "arxiv": "2612.30798",
      "verdict": "claim-cand",
      "note": "OpenOrbit BH 28 = Gaia BHOI-079 (one of the 34 primary candidates). DR4 called it potentially unreliable (RV amplitude 7 km/s vs 42 predicted); OpenOrbit fits a nearly face-on orbit (i = 4.7 deg, K1 = 7.4 km/s) consistent with a dark companion. BHOI-079 is DR4 confidence level 3 (not in the level-2 list of 2612.09953; level 3 in the archive table per data/extract/2612.04279.json), so the tracker counts it as refuted: this is a revival (ref -> cand)."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
     }
    ]
   },
@@ -15089,13 +15133,14 @@
    "simbad": null,
    "aliases": [
     "BH 36",
+    "Eleven BH36 (Carnotaurus)",
     "Gaia DR4 1823058487259243392"
    ],
    "ra": 300.06743,
    "dec": 19.48485,
    "m2": 8.3,
-   "m2_err": "+3.4/-1.4",
-   "period_d": 1739.5,
+   "m2_err": "+2.4/-1.6",
+   "period_d": 1735.5,
    "impostor": false,
    "first": "2026-12-17",
    "papers": [
@@ -15110,6 +15155,12 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "OpenOrbit BH 36; the same source is 1823 (Carnotaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates)."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
     }
    ]
   },
@@ -15122,13 +15173,14 @@
    "simbad": null,
    "aliases": [
     "BH 32",
+    "Eleven BH30 (Ceratosaurus)",
     "Gaia DR4 1960994248163670912"
    ],
    "ra": 329.93599,
    "dec": 43.56832,
-   "m2": 9.6,
-   "m2_err": "+1.4/-1.2",
-   "period_d": 684.5,
+   "m2": 9.8,
+   "m2_err": "+1.7/-1.4",
+   "period_d": 683.7,
    "impostor": false,
    "first": "2026-12-17",
    "papers": [
@@ -15143,6 +15195,12 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "OpenOrbit BH 32; the same source is 1960 (Ceratosaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates)."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
     }
    ]
   },
@@ -15155,13 +15213,14 @@
    "simbad": null,
    "aliases": [
     "BH 31",
+    "Eleven BH29 (Megalosaurus)",
     "Gaia DR4 2041023954339515648"
    ],
    "ra": 285.21233,
    "dec": 29.98798,
-   "m2": 11.8,
-   "m2_err": "+2.9/-2.1",
-   "period_d": 602.9,
+   "m2": 14.5,
+   "m2_err": "+3.6/-2.8",
+   "period_d": 601.1,
    "impostor": false,
    "first": "2026-12-17",
    "papers": [
@@ -15176,6 +15235,12 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "OpenOrbit BH 31; the same source is 2041 (Megalosaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates). RVS spectra (61, joint fit) support the orbit."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
     }
    ]
   },
@@ -15188,13 +15253,14 @@
    "simbad": null,
    "aliases": [
     "BH 34",
+    "Eleven BH35 (Ankylosaurus)",
     "Gaia DR4 5255027490392587136"
    ],
    "ra": 155.03257,
    "dec": -59.81581,
-   "m2": 13.1,
-   "m2_err": "+4.1/-2.8",
-   "period_d": 1071.6,
+   "m2": 10.3,
+   "m2_err": "+3.8/-2.4",
+   "period_d": 1077.1,
    "impostor": false,
    "first": "2026-12-17",
    "papers": [
@@ -15209,6 +15275,12 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "OpenOrbit BH 34; the same source is 5255 (Ankylosaurus) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 34 primary candidates)."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
     }
    ]
   },
@@ -15221,13 +15293,14 @@
    "simbad": null,
    "aliases": [
     "BH 40",
+    "Eleven BH31 (Oviraptor)",
     "Gaia DR4 5853116770338187392"
    ],
    "ra": 217.33711,
    "dec": -63.81944,
-   "m2": 8.6,
-   "m2_err": "+1.2/-1.1",
-   "period_d": 1989.0,
+   "m2": 7.5,
+   "m2_err": "+1.0/-0.9",
+   "period_d": 1964.8,
    "impostor": false,
    "first": "2026-12-17",
    "papers": [
@@ -15242,6 +15315,12 @@
      "arxiv": "2612.30798",
      "verdict": "mention",
      "note": "OpenOrbit BH 40; the same source is 5853 (Oviraptor) of Mouzykantskii et al. (2612.29369, one day earlier), whom OpenOrbit credits with independent discovery (one of the 11 additional candidates (fails at least one primary cut)). 21 DR4 epoch RVs follow the orbit; e = 0.966, passes ~10 stellar radii from the BH."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
     }
    ]
   },
@@ -15300,12 +15379,14 @@
    "gaia_dr3": null,
    "gaia_dr4": "5861156055765390080",
    "simbad": null,
-   "aliases": [],
+   "aliases": [
+    "Eleven BH34"
+   ],
    "ra": null,
    "dec": null,
-   "m2": 8.33,
-   "m2_err": "+0.69/-0.67",
-   "period_d": 480.5,
+   "m2": 6.4,
+   "m2_err": "+0.7/-0.6",
+   "period_d": 480.4,
    "impostor": false,
    "first": "2026-12-18",
    "papers": [
@@ -15314,6 +15395,12 @@
      "arxiv": "2612.30798",
      "verdict": "claim-cand",
      "note": "New BH candidate (one of the 34 primary candidates), astrometry only; not in the DR4 BH catalogue or in 2612.29369."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
     }
    ]
   },
@@ -15372,12 +15459,14 @@
    "gaia_dr3": null,
    "gaia_dr4": "4477619404565816448",
    "simbad": null,
-   "aliases": [],
+   "aliases": [
+    "Djoua (Gaia DR4 4477619404565816448)"
+   ],
    "ra": null,
    "dec": null,
-   "m2": 9.44,
+   "m2": 9.4,
    "m2_err": "+0.47/-0.43",
-   "period_d": 1.312553,
+   "period_d": 1.31,
    "impostor": false,
    "first": "2026-12-18",
    "papers": [
@@ -15386,6 +15475,12 @@
      "arxiv": "2612.30798",
      "verdict": "claim-conf",
      "note": "New (one of the 11 additional candidates (fails at least one primary cut)); Gaia DR4 epoch RVS spectra, fitted jointly with the astrometry, show the predicted motion. G dwarf at 380 pc, P = 1.31 d, K1 = 384 km/s; the abstract calls it confirmed by Gaia RVS spectra."
+    },
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "mention",
+     "note": "Shortest-period detached BH binary known (1.31 d); same source as OpenOrbit BH 38 (2612.30798), already counted."
     }
    ]
   },
@@ -15602,6 +15697,318 @@
      "arxiv": "2612.30798",
      "verdict": "claim-cand",
      "note": "New BH candidate (one of the 11 additional candidates (fails at least one primary cut)), astrometry only; not in the DR4 BH catalogue or in 2612.29369. OpenOrbit continues the DR4 BHOI numbering, so this BHOI number is OpenOrbit's, not DPAC's."
+    }
+   ]
+  },
+  {
+   "name": "Eleven BH28",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4513533478750877184",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 8.8,
+   "m2_err": null,
+   "period_d": 60.3,
+   "impostor": false,
+   "first": "2026-12-20",
+   "papers": [
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "claim-cand",
+     "note": "New candidate from the relaxed selection."
+    }
+   ]
+  },
+  {
+   "name": "Eleven BH32",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4072369144058313216",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 11.4,
+   "m2_err": "+4.6/-2.2",
+   "period_d": 3.96,
+   "impostor": false,
+   "first": "2026-12-20",
+   "papers": [
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "claim-cand",
+     "note": "New candidate from the relaxed selection."
+    }
+   ]
+  },
+  {
+   "name": "Eleven BH37",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4117171940872075520",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 4.4,
+   "m2_err": "+/-0.8",
+   "period_d": 1300.3,
+   "impostor": false,
+   "first": "2026-12-20",
+   "papers": [
+    {
+     "date": "2026-12-20",
+     "arxiv": "2612.33435",
+     "verdict": "claim-cand",
+     "note": "New candidate from the relaxed selection."
+    }
+   ]
+  },
+  {
+   "name": "1RXS J161933.6-280736",
+   "pop": "NS",
+   "status": "conf",
+   "gaia_dr3": null,
+   "gaia_dr4": "6039227323926220544",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 1.34,
+   "m2_err": "+/-0.03",
+   "period_d": 192.46,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-conf",
+     "note": "Known NS low-mass X-ray binary; new Gaia orbit and NS mass."
+    }
+   ]
+  },
+  {
+   "name": "4U 1954+31",
+   "pop": "NS",
+   "status": "conf",
+   "gaia_dr3": null,
+   "gaia_dr4": "2034031438383765760",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 1.6,
+   "m2_err": "+0.43/-0.27",
+   "period_d": 1424.45,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-conf",
+     "note": "Known pulsar; mass assumes a donor of about 9 Msun."
+    }
+   ]
+  },
+  {
+   "name": "BD+47 3129",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2083644392294059520",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 6.52,
+   "m2_err": "+/-0.11",
+   "period_d": 1880.58,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-cand",
+     "note": "Mass depends on the adopted donor mass."
+    }
+   ]
+  },
+  {
+   "name": "CXO J003738.3-334308",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5006952069132684288",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 47.63,
+   "m2_err": "+/-4.55",
+   "period_d": 31.46,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-cand",
+     "note": "Possible counterpart; large orbit residuals (reduced chi2 about 10), needs confirmation."
+    }
+   ]
+  },
+  {
+   "name": "HD 153295",
+   "pop": "NS",
+   "status": "conf",
+   "gaia_dr3": null,
+   "gaia_dr4": "5966213219190201856",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 2.2,
+   "m2_err": "+/-0.11",
+   "period_d": 2043.41,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-conf",
+     "note": "New Gaia orbit and masses; compact object taken as a NS."
+    }
+   ]
+  },
+  {
+   "name": "UCAC4 779-021043",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1089778926942542592",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 5.27,
+   "m2_err": "+/-0.50",
+   "period_d": 31.45,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-cand",
+     "note": "Previously thought a single foreground K dwarf."
+    }
+   ]
+  },
+  {
+   "name": "V* V572 Pup",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5548261400354128768",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 31.12,
+   "m2_err": "+/-5.58",
+   "period_d": 53.71,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-cand",
+     "note": "Orbital period 53.7 d; the earlier 81.3 d was an outburst interval."
+    }
+   ]
+  },
+  {
+   "name": "V* X Per",
+   "pop": "NS",
+   "status": "conf",
+   "gaia_dr3": null,
+   "gaia_dr4": "168450545792009600",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 2.15,
+   "m2_err": "+0.28/-0.22",
+   "period_d": 253.51,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-conf",
+     "note": "Known pulsar; Gaia plus timing gives 2.15 Msun."
+    }
+   ]
+  },
+  {
+   "name": "V934 Her",
+   "pop": "NS",
+   "status": "conf",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 1.36,
+   "m2_err": "+0.15/-0.11",
+   "period_d": 4564,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.35229",
+     "verdict": "claim-conf",
+     "note": "NS in a symbiotic X-ray binary with an M giant; i = 167.5 deg gives a canonical NS mass."
+    }
+   ]
+  },
+  {
+   "name": "[ZGV2011] 1",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4055453741774416128",
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 3.54,
+   "m2_err": "lower bound (1 sigma)",
+   "period_d": 404.57,
+   "impostor": false,
+   "first": "2026-12-21",
+   "papers": [
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.34326",
+     "verdict": "claim-cand",
+     "note": "Possible Gaia counterpart outside the X-ray position error."
     }
    ]
   }
