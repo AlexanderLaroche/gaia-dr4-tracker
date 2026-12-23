@@ -43,6 +43,8 @@
   "2612.34326.json",
   "2612.34977.json",
   "2612.35229.json",
+  "2612.35582.json",
+  "2612.35671.json",
   "impostors.json"
  ],
  "systems": [
@@ -13702,8 +13704,8 @@
    ],
    "ra": 195.698493129,
    "dec": -63.8357311855,
-   "m2": 1.37,
-   "m2_err": "+0.15/-0.14",
+   "m2": 1.46,
+   "m2_err": "+0.16/-0.15",
    "period_d": 1236.724526,
    "impostor": false,
    "first": "2026-12-13",
@@ -13719,6 +13721,12 @@
      "arxiv": "2612.24397",
      "verdict": "claim-conf",
      "note": "Joint fit of Gaia DR4 epoch astrometry of LS 2883 and VLBI pulsar positions gives Mp = 1.37 Msun and M* = 13.8 Msun at 2.23 kpc."
+    },
+    {
+     "date": "2026-12-21",
+     "arxiv": "2612.35671",
+     "verdict": "mention",
+     "note": "Joint Gaia DR4, timing and VLBI fit: NS 1.46 Msun, companion 14.4 Msun."
     }
    ]
   },
