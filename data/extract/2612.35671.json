@@ -1,0 +1,42 @@
+{
+ "arxiv": "2612.35671",
+ "title": "",
+ "source": "Abstract only",
+ "complete": true,
+ "count_check": "2 mention (both pulsars already counted via 2612.24397 and 2612.20889). Event has no moves.",
+ "systems": [
+  {
+   "name": "PSR B1259-63 / LS 2883",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": "5862299960127967488",
+   "gaia_dr4": "5862299960127967488",
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "PSR J1302-6350",
+    "LS 2883"
+   ],
+   "m2": 1.46,
+   "m2_err": "+0.16/-0.15",
+   "period_d": null,
+   "note": "Joint Gaia DR4, timing and VLBI fit: NS 1.46 Msun, companion 14.4 Msun."
+  },
+  {
+   "name": "PSR J2032+4127 / MT91 213",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [
+    "MT91 213"
+   ],
+   "m2": 1.94,
+   "m2_err": "+0.29/-0.19",
+   "period_d": null,
+   "note": "Gaia DR4 plus timing: NS 1.94 Msun, companion 16.6 Msun."
+  }
+ ]
+}

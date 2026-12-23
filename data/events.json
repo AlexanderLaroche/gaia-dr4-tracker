@@ -671,6 +671,22 @@
    "label": "LB-1 again (v3): companion masses revised",
    "moves": [],
    "note": "Revised version: dark-companion mass about 6.96 Msun (was 7.22). With the spectroscopic mass ratio, primary 0.66 and companion 3.09 Msun (was 3.25), consistent with a stripped star. LB-1 stays a refuted impostor."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.35671",
+   "pop": "NS",
+   "label": "Two young pulsars weighed again: 1.46 and 1.94 Msun",
+   "moves": [],
+   "note": "Gaia DR4 epoch astrometry plus pulsar timing: PSR B1259-63 neutron star 1.46 (+0.16/-0.15) Msun, PSR J2032+4127 1.94 (+0.29/-0.19) Msun. Both pulsars are already counted (2612.24397, 2612.20889)."
+  },
+  {
+   "date": "2026-12-21",
+   "arxiv": "2612.35582",
+   "pop": "NS",
+   "label": "Astrometric masses for accreting neutron stars",
+   "moves": [],
+   "note": "Gaia epoch astrometry of 14 wide accreting binaries gives masses near 1.3-1.4 Msun for the best-measured neutron stars. The abstract names no systems, so no count changes; some may already be on the tracker (e.g. V934 Her)."
   }
  ]
 }
