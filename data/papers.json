@@ -1281,5 +1281,41 @@
    "Johanna Müller-Horn et al."
   ],
   "category": "Follow-up / vetting"
+ },
+ {
+  "arxiv": "2612.39784",
+  "date": "2026-12-23",
+  "title": "Wide unseen companions to white dwarfs within 500pc from joint Gaia DR4 and multi-epoch archival astrometry",
+  "authors": [
+   "Simone Scaringi et al."
+  ],
+  "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.41210",
+  "date": "2026-12-24",
+  "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
+  "authors": [
+   "You Wu et al."
+  ],
+  "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.41239",
+  "date": "2026-12-24",
+  "title": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
+  "authors": [
+   "Kareem El-Badry et al."
+  ],
+  "category": "Discovery / catalogue"
+ },
+ {
+  "arxiv": "2612.41350",
+  "date": "2026-12-24",
+  "title": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+  "authors": [
+   "S. Shahaf et al."
+  ],
+  "category": "Follow-up / vetting"
  }
 ]
