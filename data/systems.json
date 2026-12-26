@@ -45,6 +45,10 @@
   "2612.35229.json",
   "2612.35582.json",
   "2612.35671.json",
+  "2612.39784.json",
+  "2612.41210.json",
+  "2612.41239.json",
+  "2612.41350.json",
   "impostors.json"
  ],
  "systems": [
@@ -5974,10 +5978,10 @@
    "gaia_dr4": "4557629495620225792",
    "simbad": null,
    "aliases": [],
-   "ra": 264.28527987,
-   "dec": 24.33983412,
-   "m2": 8.88,
-   "m2_err": "+0.26/-0.26",
+   "ra": 264.28528,
+   "dec": 24.33983,
+   "m2": 8.1,
+   "m2_err": "+1.1/-0.9",
    "period_d": 5945.0,
    "impostor": false,
    "first": "2026-12-03",
@@ -5987,6 +5991,12 @@
      "arxiv": "2612.05617",
      "verdict": "claim-conf",
      "note": "16.3-yr orbit of a magnetic DQ white dwarf (1.1 Msun) at 129 pc from Gaia + 26 yr of ground astrometry; WD spin timing independently confirms the orbit (7.7 Msun from ground + timing alone). Coordinates J2017.5."
+    },
+    {
+     "date": "2026-12-23",
+     "arxiv": "2612.39784",
+     "verdict": "mention",
+     "note": "Recovered as the only white dwarf companion that requires a black hole; already counted (2612.05617)."
     }
    ]
   },
@@ -15101,38 +15111,6 @@
    ]
   },
   {
-   "name": "1335 (Titanosaurus)",
-   "pop": "BH",
-   "status": "cand",
-   "gaia_dr3": null,
-   "gaia_dr4": "1335844921954753024",
-   "simbad": null,
-   "aliases": [
-    "Gaia DR4 1335844921954753024"
-   ],
-   "ra": 261.20718,
-   "dec": 35.28699,
-   "m2": 26.88,
-   "m2_err": "+57.03/-14.21",
-   "period_d": 3533.0,
-   "impostor": false,
-   "first": "2026-12-17",
-   "papers": [
-    {
-     "date": "2026-12-17",
-     "arxiv": "2612.29369",
-     "verdict": "claim-cand",
-     "note": "Astrometry only; unseen companion > 7.06 Msun at 99%. Halo giant with [Fe/H] ~ -3 at ~9-11 kpc; orbit like the LMS-1/Wukong debris; long period poorly constrained. Not in OpenOrbit (a0/sigma = 3.2 there). No DR4 orbital solution."
-    },
-    {
-     "date": "2026-12-18",
-     "arxiv": "2612.30798",
-     "verdict": "mention",
-     "note": "Not one of the 45: the sixth candidate of 2612.29369 (1335, Titanosaurus); a0/sigma = 3.2 in OpenOrbit fits, below the catalogue threshold, but \"seems quite solid\"."
-    }
-   ]
-  },
-  {
    "name": "1823 (Carnotaurus)",
    "pop": "BH",
    "status": "cand",
@@ -15329,6 +15307,45 @@
      "arxiv": "2612.33435",
      "verdict": "mention",
      "note": "Already on the tracker from an earlier paper (2612.29369 or 2612.30798); this paper recovers it."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH51",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1335844921954753024",
+   "simbad": null,
+   "aliases": [
+    "1335 (Titanosaurus)",
+    "Gaia DR4 1335844921954753024"
+   ],
+   "ra": 261.20717,
+   "dec": 35.287,
+   "m2": 21.0,
+   "m2_err": "+57.03/-14.21",
+   "period_d": 4397.6,
+   "impostor": false,
+   "first": "2026-12-17",
+   "papers": [
+    {
+     "date": "2026-12-17",
+     "arxiv": "2612.29369",
+     "verdict": "claim-cand",
+     "note": "Astrometry only; unseen companion > 7.06 Msun at 99%. Halo giant with [Fe/H] ~ -3 at ~9-11 kpc; orbit like the LMS-1/Wukong debris; long period poorly constrained. Not in OpenOrbit (a0/sigma = 3.2 there). No DR4 orbital solution."
+    },
+    {
+     "date": "2026-12-18",
+     "arxiv": "2612.30798",
+     "verdict": "mention",
+     "note": "Not one of the 45: the sixth candidate of 2612.29369 (1335, Titanosaurus); a0/sigma = 3.2 in OpenOrbit fits, below the catalogue threshold, but \"seems quite solid\"."
+    },
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "mention",
+     "note": "Already counted as Titanosaurus (2612.29369). Median companion mass 21.0 Msun, P = 12.04 yr."
     }
    ]
   },
@@ -16017,6 +16034,300 @@
      "arxiv": "2612.34326",
      "verdict": "claim-cand",
      "note": "Possible Gaia counterpart outside the X-ray position error."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH41",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4570685268486095744",
+   "simbad": null,
+   "aliases": [],
+   "ra": 261.04612,
+   "dec": 25.31281,
+   "m2": 31.8,
+   "m2_err": null,
+   "period_d": 7268.5,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 31.8 Msun, P = 19.9 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH42",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4782697464239167232",
+   "simbad": null,
+   "aliases": [],
+   "ra": 65.02108,
+   "dec": -49.30975,
+   "m2": 17.2,
+   "m2_err": null,
+   "period_d": 1687.5,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "Gaia BH42; was in OpenOrbit but not identified as a BH there. Median companion mass 17.2 Msun, P = 4.62 yr."
+    },
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41350",
+     "verdict": "mention",
+     "note": "A faint star 358 mas away is most likely a bound tertiary, about 400 au. Counted via 2612.41239."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH43",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "2283891946759932032",
+   "simbad": null,
+   "aliases": [],
+   "ra": 330.62771,
+   "dec": 77.02469,
+   "m2": 6.9,
+   "m2_err": null,
+   "period_d": 2732.1,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 6.9 Msun, P = 7.48 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH44",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3018133201765350528",
+   "simbad": null,
+   "aliases": [],
+   "ra": 91.96883,
+   "dec": -7.59964,
+   "m2": 9.3,
+   "m2_err": null,
+   "period_d": 3440.7,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 9.3 Msun, P = 9.42 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH45",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5717548807626661632",
+   "simbad": null,
+   "aliases": [],
+   "ra": 118.28304,
+   "dec": -18.32197,
+   "m2": 6.9,
+   "m2_err": null,
+   "period_d": 5332.6,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 6.9 Msun, P = 14.6 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH46",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "3010351889256486656",
+   "simbad": null,
+   "aliases": [],
+   "ra": 85.30196,
+   "dec": -10.51719,
+   "m2": 18.1,
+   "m2_err": null,
+   "period_d": 2538.5,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 18.1 Msun, P = 6.95 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH47",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "5614271989676116352",
+   "simbad": null,
+   "aliases": [],
+   "ra": 115.38525,
+   "dec": -25.04878,
+   "m2": 16.5,
+   "m2_err": null,
+   "period_d": 3970.3,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 16.5 Msun, P = 10.87 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH48",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1373474607902965248",
+   "simbad": null,
+   "aliases": [],
+   "ra": 239.23854,
+   "dec": 37.69989,
+   "m2": 12.2,
+   "m2_err": null,
+   "period_d": 9642.6,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 12.2 Msun, P = 26.4 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH49",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4360749599221880320",
+   "simbad": null,
+   "aliases": [],
+   "ra": 257.41596,
+   "dec": -7.2585,
+   "m2": 38.1,
+   "m2_err": null,
+   "period_d": 4828.6,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 38.1 Msun, P = 13.22 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH50",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "1798953893815034752",
+   "simbad": null,
+   "aliases": [],
+   "ra": 323.32317,
+   "dec": 25.92592,
+   "m2": 36.4,
+   "m2_err": null,
+   "period_d": 2249.9,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 36.4 Msun, P = 6.16 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "Gaia BH52",
+   "pop": "BH",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": "4099043708473732992",
+   "simbad": null,
+   "aliases": [],
+   "ra": 283.85196,
+   "dec": -16.82617,
+   "m2": 41.4,
+   "m2_err": null,
+   "period_d": 1643.6,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41239",
+     "verdict": "claim-cand",
+     "note": "3-sigma lower mass limit in the abstract's 3.2-18.9 Msun range; median companion mass 41.4 Msun, P = 4.5 yr. New candidate."
+    }
+   ]
+  },
+  {
+   "name": "PG 0812+482",
+   "pop": "NS",
+   "status": "cand",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "simbad": null,
+   "aliases": [],
+   "ra": null,
+   "dec": null,
+   "m2": 1.44,
+   "m2_err": "+0.17/-0.15",
+   "period_d": 1003.89,
+   "impostor": false,
+   "first": "2026-12-24",
+   "papers": [
+    {
+     "date": "2026-12-24",
+     "arxiv": "2612.41210",
+     "verdict": "claim-cand",
+     "note": "sdB star with a 1004 d DR4 orbit; no IR excess implies a compact companion of 1.14-1.44 Msun. A massive white dwarf is still allowed."
     }
    ]
   }

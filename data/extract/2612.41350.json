@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.41350",
+ "title": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "1 mention (Gaia BH42), no moves.",
+ "systems": [
+  {
+   "name": "Gaia BH42",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4782697464239167232",
+   "ra": 65.02108,
+   "dec": -49.30975,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "A faint star 358 mas away is most likely a bound tertiary, about 400 au. Counted via 2612.41239."
+  }
+ ]
+}

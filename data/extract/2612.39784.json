@@ -1,0 +1,37 @@
+{
+ "arxiv": "2612.39784",
+ "title": "Wide unseen companions to white dwarfs within 500pc from joint Gaia DR4 and multi-epoch archival astrometry",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "2 mentions (Gaia BH27, WD J1203-0351), no moves.",
+ "systems": [
+  {
+   "name": "Gaia BH27",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4557629495620225792",
+   "ra": 264.28528,
+   "dec": 24.33983,
+   "other_ids": [],
+   "m2": 8.1,
+   "m2_err": "+1.1/-0.9",
+   "period_d": null,
+   "note": "Recovered as the only white dwarf companion that requires a black hole; already counted (2612.05617)."
+  },
+  {
+   "name": "WD J1203-0351",
+   "pop": "NS",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 1.35,
+   "m2_err": "+0.27/-0.19",
+   "period_d": null,
+   "note": "Companion is a neutron star or a massive white dwarf; not counted."
+  }
+ ]
+}

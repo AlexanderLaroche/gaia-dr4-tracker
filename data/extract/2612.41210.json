@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.41210",
+ "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "1 claim-cand (NS), matches the event (1 null -> cand).",
+ "systems": [
+  {
+   "name": "PG 0812+482",
+   "pop": "NS",
+   "verdict": "claim-cand",
+   "gaia_dr3": null,
+   "gaia_dr4": null,
+   "ra": null,
+   "dec": null,
+   "other_ids": [],
+   "m2": 1.44,
+   "m2_err": "+0.17/-0.15",
+   "period_d": 1003.89,
+   "note": "sdB star with a 1004 d DR4 orbit; no IR excess implies a compact companion of 1.14-1.44 Msun. A massive white dwarf is still allowed."
+  }
+ ]
+}
