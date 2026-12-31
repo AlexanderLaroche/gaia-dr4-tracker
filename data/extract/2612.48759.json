@@ -1,0 +1,25 @@
+{
+ "arxiv": "2612.48759",
+ "title": "Orbital orientation and black hole mass of Cygnus X-1 with Gaia DR4 and VLBA",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "1 mention (Cygnus X-1), no moves.",
+ "systems": [
+  {
+   "name": "Cygnus X-1",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": "2059383668236814720",
+   "gaia_dr4": "2059383668236814720",
+   "ra": 299.590293,
+   "dec": 35.201576,
+   "other_ids": [
+    "Cyg X-1"
+   ],
+   "m2": 14.7,
+   "m2_err": "+8.3/-5.9",
+   "period_d": 5.6,
+   "note": "Gaia-only dynamical mass 14.7 Msun, 19.5 Msun with photometry. Known black hole, not counted."
+  }
+ ]
+}

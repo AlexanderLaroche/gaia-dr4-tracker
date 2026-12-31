@@ -1,0 +1,23 @@
+{
+ "arxiv": "2612.47442",
+ "title": "The nearest black hole in interstellar gas of measured density",
+ "source": "Abstract only.",
+ "complete": true,
+ "count_check": "1 mention (Gaia BH27), no moves.",
+ "systems": [
+  {
+   "name": "Gaia BH27",
+   "pop": "BH",
+   "verdict": "mention",
+   "gaia_dr3": null,
+   "gaia_dr4": "4557629495620225792",
+   "ra": 264.28528,
+   "dec": 24.33983,
+   "other_ids": [],
+   "m2": null,
+   "m2_err": null,
+   "period_d": null,
+   "note": "Accretion simulations at 129 pc; already counted (2612.05617)."
+  }
+ ]
+}
