@@ -731,6 +731,22 @@
    "label": "Gaia BH42 may have a bound tertiary",
    "moves": [],
    "note": "A faint star 358 mas away is most likely bound, at about 400 au, from DR4 epoch images and Euclid. The system is a hierarchical triple. Gaia BH42 is counted via 2612.41239."
+  },
+  {
+   "date": "2026-12-29",
+   "arxiv": "2612.47442",
+   "pop": "BH",
+   "label": "Gaia BH27 accretion is too faint for the ngVLA",
+   "moves": [],
+   "note": "Simulations with a gas density of 0.13 cm^-3 at 129 pc give a horizon accretion rate of 0.6% of the Bondi-Hoyle-Lyttleton rate. The radio flux is about 10 times below the ngVLA 100 h limit. Gaia BH27 is already counted (2612.05617)."
+  },
+  {
+   "date": "2026-12-30",
+   "arxiv": "2612.48759",
+   "pop": "BH",
+   "label": "Cygnus X-1 mass from Gaia DR4 and VLBA",
+   "moves": [],
+   "note": "Gaia DR4 astrometry and RVs give a dynamical mass of 14.7 (+8.3/-5.9) Msun, or 19.5 +/- 1.0 Msun with photometric constraints. Cygnus X-1 is a known black hole, not a Gaia candidate, so no count changes."
   }
  ]
 }

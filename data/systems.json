@@ -49,6 +49,8 @@
   "2612.41210.json",
   "2612.41239.json",
   "2612.41350.json",
+  "2612.47442.json",
+  "2612.48759.json",
   "impostors.json"
  ],
  "systems": [
@@ -5997,6 +5999,12 @@
      "arxiv": "2612.39784",
      "verdict": "mention",
      "note": "Recovered as the only white dwarf companion that requires a black hole; already counted (2612.05617)."
+    },
+    {
+     "date": "2026-12-29",
+     "arxiv": "2612.47442",
+     "verdict": "mention",
+     "note": "Accretion simulations at 129 pc; already counted (2612.05617)."
     }
    ]
   },
